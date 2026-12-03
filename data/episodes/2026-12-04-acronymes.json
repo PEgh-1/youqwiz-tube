@@ -1,0 +1,5646 @@
+{
+ "id": "2026-12-04-acronymes",
+ "pillar": "culture",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 3,
+ "style": {
+  "pattern": "stripes",
+  "timer": "ring",
+  "reveal": "pop",
+  "card": "round",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Appelle la famille, on joue ensemble !",
+   "voice": "Content de te revoir sur YouQwiz ! Appelle la famille, on joue ensemble !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🏆 Compte tes points, dis ton score en commentaire",
+  "subscribe": {
+   "title": "Abonne-toi et active la cloche",
+   "sub": "pour être prévenu gratuitement du prochain quiz 🎁",
+   "voice": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !"
+  },
+  "levels": {
+   "facile": {
+    "card": "Tranquille pour commencer ☕",
+    "voice": "Niveau facile. Tranquille pour commencer."
+   },
+   "moyen": {
+    "card": "Ça se corse 👀",
+    "voice": "Niveau moyen. Ça se corse !"
+   },
+   "difficile": {
+    "card": "Concentration maximale 🧠",
+    "voice": "Niveau difficile. Concentration maximale."
+   },
+   "impossible": {
+    "card": "Seuls les génies 🧠",
+    "voice": "Niveau impossible. Seuls les génies…"
+   }
+  },
+  "scoreVoice": "Compte tes points, écris ton score juste en dessous : le meilleur score est félicité dès demain !",
+  "outro": {
+   "title": "Merci d'avoir joué 🙏",
+   "voice": "Merci d'avoir joué. Le prochain quiz arrive demain à la même heure."
+  },
+  "packshot": {
+   "headline": "Qui est le plus cultivé de ta bande ?",
+   "sub": "lance le quiz du jour sur youqwiz.com 🧠",
+   "cta": "👉 youqwiz.com",
+   "voice": "Qui est le plus cultivé de ta bande ? Lance le quiz du jour sur youqwiz point com."
+  },
+  "rule": "4 réponses, une seule bonne 🧠 Réponds avant la fin du chrono ⭐",
+  "ruleVoice": "Quatre réponses, une seule bonne. Réponds avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !"
+ },
+ "title": "Peux-tu réussir ce quiz de ACRONYMES ? 💬🔤🤔 35 questions, 4 niveaux",
+ "question": "",
+ "intro": {
+  "hook": "35 ACRONYMES & ABRÉVIATIONS : tu les connais ?",
+  "sub": "4 réponses, une seule bonne 🧠"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « SDF » ?",
+    "choices": [
+     "Sans dette fiscale",
+     "Sans domicile fixe",
+     "Service de santé familial",
+     "Sans diplôme final"
+    ],
+    "correct": 1
+   },
+   "answer": "Sans domicile fixe",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/0-q.mp3",
+     "sec": 1.700023,
+     "text": "Que veut dire « SDF » ?",
+     "words": [
+      [
+       "Que",
+       0.11,
+       0.138
+      ],
+      [
+       "veut",
+       0.183,
+       0.365
+      ],
+      [
+       "dire",
+       0.41,
+       0.591
+      ],
+      [
+       "«",
+       0.666,
+       0.742
+      ],
+      [
+       "SDF",
+       0.893,
+       1.421
+      ],
+      [
+       "»",
+       1.459,
+       1.497
+      ],
+      [
+       "?",
+       1.874,
+       2.251
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/0-a.mp3",
+     "sec": 2.120204,
+     "text": "Réponse : Sans domicile fixe !",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.528
+      ],
+      [
+       ":",
+       0.755,
+       0.981
+      ],
+      [
+       "Sans",
+       1.026,
+       1.208
+      ],
+      [
+       "domicile",
+       1.249,
+       1.585
+      ],
+      [
+       "fixe",
+       1.66,
+       1.962
+      ],
+      [
+       "!",
+       2.038,
+       2.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « LOL » ?",
+    "choices": [
+     "Lire en ligne",
+     "Rire à voix haute",
+     "Là où l'on loge",
+     "Lettre ouverte en ligne"
+    ],
+    "correct": 1
+   },
+   "answer": "Rire à voix haute",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/1-q.mp3",
+     "sec": 2.842404,
+     "text": "Question suivante. Que veut dire « LOL » ?",
+     "words": [
+      [
+       "Question",
+       0.204,
+       0.271
+      ],
+      [
+       "suivante.",
+       0.316,
+       1.063
+      ],
+      [
+       "Que",
+       1.11,
+       1.252
+      ],
+      [
+       "veut",
+       1.282,
+       1.403
+      ],
+      [
+       "dire",
+       1.478,
+       1.78
+      ],
+      [
+       "«",
+       2.006,
+       2.233
+      ],
+      [
+       "LOL",
+       2.346,
+       2.686
+      ],
+      [
+       "»",
+       2.723,
+       2.761
+      ],
+      [
+       "?",
+       2.799,
+       2.837
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/1-a.mp3",
+     "sec": 2.558299,
+     "text": "Bravo si tu avais dit Rire à voix haute.",
+     "words": [
+      [
+       "Bravo",
+       0.301,
+       0.364
+      ],
+      [
+       "si",
+       0.414,
+       0.515
+      ],
+      [
+       "tu",
+       0.565,
+       0.666
+      ],
+      [
+       "avais",
+       0.692,
+       0.893
+      ],
+      [
+       "dit",
+       0.93,
+       1.044
+      ],
+      [
+       "Rire",
+       1.232,
+       1.723
+      ],
+      [
+       "à",
+       1.798,
+       1.874
+      ],
+      [
+       "voix",
+       1.924,
+       2.1
+      ],
+      [
+       "haute.",
+       2.163,
+       2.553
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « km/h » ?",
+    "choices": [
+     "Kilos par hectare",
+     "Kilomètres par jour",
+     "Kilos par heure",
+     "Kilomètres par heure"
+    ],
+    "correct": 3
+   },
+   "answer": "Kilomètres par heure",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/2-q.mp3",
+     "sec": 3.184898,
+     "text": "On continue. Que veut dire « km/h » ?",
+     "words": [
+      [
+       "On",
+       0.065,
+       0.075
+      ],
+      [
+       "continue.",
+       0.125,
+       0.906
+      ],
+      [
+       "Que",
+       1,
+       1.283
+      ],
+      [
+       "veut",
+       1.313,
+       1.434
+      ],
+      [
+       "dire",
+       1.509,
+       1.811
+      ],
+      [
+       "«",
+       1.962,
+       2.113
+      ],
+      [
+       "km/h",
+       2.239,
+       3.094
+      ],
+      [
+       "»",
+       3.132,
+       3.17
+      ],
+      [
+       "?",
+       3.17,
+       3.17
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/2-a.mp3",
+     "sec": 2.115329,
+     "text": "Kilomètres par heure, évidemment !",
+     "words": [
+      [
+       "Kilomètres",
+       0.128,
+       0.528
+      ],
+      [
+       "par",
+       0.585,
+       0.755
+      ],
+      [
+       "heure,",
+       0.805,
+       1.132
+      ],
+      [
+       "évidemment",
+       1.321,
+       1.962
+      ],
+      [
+       "!",
+       2.038,
+       2.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « MDR » (SMS) ?",
+    "choices": [
+     "Mort de rire",
+     "Merci de répondre",
+     "Mon dîner est rapide",
+     "Mal de reins"
+    ],
+    "correct": 0
+   },
+   "answer": "Mort de rire",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/3-q.mp3",
+     "sec": 4.812381,
+     "text": "Réfléchis bien avant de répondre. Que veut dire « MDR » (SMS) ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.096,
+       0.575
+      ],
+      [
+       "bien",
+       0.605,
+       0.725
+      ],
+      [
+       "avant",
+       0.775,
+       1.027
+      ],
+      [
+       "de",
+       1.053,
+       1.103
+      ],
+      [
+       "répondre.",
+       1.157,
+       1.631
+      ],
+      [
+       "Que",
+       1.782,
+       2.235
+      ],
+      [
+       "veut",
+       2.28,
+       2.461
+      ],
+      [
+       "dire",
+       2.522,
+       2.763
+      ],
+      [
+       "«",
+       2.876,
+       2.99
+      ],
+      [
+       "MDR",
+       3.103,
+       3.669
+      ],
+      [
+       "»",
+       3.858,
+       4.046
+      ],
+      [
+       "(SMS)",
+       4.084,
+       4.763
+      ],
+      [
+       "?",
+       4.782,
+       4.801
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/3-a.mp3",
+     "sec": 1.471293,
+     "text": "C'était Mort de rire.",
+     "words": [
+      [
+       "C'était",
+       0.067,
+       0.557
+      ],
+      [
+       "Mort",
+       0.618,
+       0.859
+      ],
+      [
+       "de",
+       0.909,
+       1.01
+      ],
+      [
+       "rire.",
+       1.048,
+       1.463
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « OMS » ?",
+    "choices": [
+     "Office médical suisse",
+     "Ordre des maisons de soins",
+     "Organisme mondial du sport",
+     "Organisation mondiale de la santé"
+    ],
+    "correct": 3
+   },
+   "answer": "Organisation mondiale de la santé",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/4-q.mp3",
+     "sec": 1.547732,
+     "text": "Que veut dire « OMS » ?",
+     "words": [
+      [
+       "Que",
+       0.015,
+       0.026
+      ],
+      [
+       "veut",
+       0.071,
+       0.252
+      ],
+      [
+       "dire",
+       0.298,
+       0.479
+      ],
+      [
+       "«",
+       0.63,
+       0.781
+      ],
+      [
+       "OMS",
+       0.856,
+       1.309
+      ],
+      [
+       "»",
+       1.347,
+       1.385
+      ],
+      [
+       "?",
+       1.611,
+       1.837
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/4-a.mp3",
+     "sec": 3.306825,
+     "text": "Bravo si tu avais dit Organisation mondiale de la santé.",
+     "words": [
+      [
+       "Bravo",
+       0.359,
+       0.435
+      ],
+      [
+       "si",
+       0.536,
+       0.737
+      ],
+      [
+       "tu",
+       0.787,
+       0.888
+      ],
+      [
+       "avais",
+       0.913,
+       1.039
+      ],
+      [
+       "dit",
+       1.095,
+       1.265
+      ],
+      [
+       "Organisation",
+       1.335,
+       2.171
+      ],
+      [
+       "mondiale",
+       2.231,
+       2.623
+      ],
+      [
+       "de",
+       2.649,
+       2.699
+      ],
+      [
+       "la",
+       2.749,
+       2.85
+      ],
+      [
+       "santé.",
+       2.913,
+       3.303
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « DIY » ?",
+    "choices": [
+     "Dîner immédiat en yoga",
+     "Donne-moi un yaourt",
+     "Do it yourself (fais-le toi-même)",
+     "Dessine ton yacht"
+    ],
+    "correct": 2
+   },
+   "answer": "Do it yourself (fais-le toi-même)",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/5-q.mp3",
+     "sec": 1.883492,
+     "text": "Que veut dire « DIY » ?",
+     "words": [
+      [
+       "Que",
+       0.064,
+       0.075
+      ],
+      [
+       "veut",
+       0.106,
+       0.226
+      ],
+      [
+       "dire",
+       0.287,
+       0.528
+      ],
+      [
+       "«",
+       0.642,
+       0.755
+      ],
+      [
+       "DIY",
+       0.906,
+       1.358
+      ],
+      [
+       "»",
+       1.377,
+       1.396
+      ],
+      [
+       "?",
+       1.415,
+       1.434
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/5-a.mp3",
+     "sec": 3.62229,
+     "text": "La bonne réponse, c'est Do it yourself (fais-le toi-même).",
+     "words": [
+      [
+       "La",
+       0.139,
+       0.151
+      ],
+      [
+       "bonne",
+       0.176,
+       0.302
+      ],
+      [
+       "réponse,",
+       0.358,
+       0.83
+      ],
+      [
+       "c'est",
+       0.868,
+       1.057
+      ],
+      [
+       "Do",
+       1.208,
+       1.509
+      ],
+      [
+       "it",
+       1.559,
+       1.66
+      ],
+      [
+       "yourself",
+       1.736,
+       2.34
+      ],
+      [
+       "(fais-le",
+       2.528,
+       2.943
+      ],
+      [
+       "toi-même).",
+       3,
+       3.623
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « SMIC » ?",
+    "choices": [
+     "Somme minimale des caisses",
+     "Service des impôts communs",
+     "Salaire minimum de croissance",
+     "Salaire moyen des cadres"
+    ],
+    "correct": 2
+   },
+   "answer": "Salaire minimum de croissance",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/6-q.mp3",
+     "sec": 1.667528,
+     "text": "Que veut dire « SMIC » ?",
+     "words": [
+      [
+       "Que",
+       0.064,
+       0.075
+      ],
+      [
+       "veut",
+       0.106,
+       0.226
+      ],
+      [
+       "dire",
+       0.272,
+       0.453
+      ],
+      [
+       "«",
+       0.566,
+       0.679
+      ],
+      [
+       "SMIC",
+       0.729,
+       1.057
+      ],
+      [
+       "»",
+       1.094,
+       1.132
+      ],
+      [
+       "?",
+       1.17,
+       1.208
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/6-a.mp3",
+     "sec": 2.625624,
+     "text": "C'était Salaire minimum de croissance.",
+     "words": [
+      [
+       "C'était",
+       0.311,
+       0.424
+      ],
+      [
+       "Salaire",
+       0.5,
+       0.877
+      ],
+      [
+       "minimum",
+       0.943,
+       1.405
+      ],
+      [
+       "de",
+       1.531,
+       1.783
+      ],
+      [
+       "croissance.",
+       1.82,
+       2.613
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « VTT » ?",
+    "choices": [
+     "Vélo tout terrain",
+     "Vélo de tourisme total",
+     "Voiture tout terrain",
+     "Véhicule tout-temps"
+    ],
+    "correct": 0
+   },
+   "answer": "Vélo tout terrain",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/7-q.mp3",
+     "sec": 1.445397,
+     "text": "Que veut dire « VTT » ?",
+     "words": [
+      [
+       "Que",
+       0.137,
+       0.151
+      ],
+      [
+       "veut",
+       0.196,
+       0.377
+      ],
+      [
+       "dire",
+       0.423,
+       0.604
+      ],
+      [
+       "«",
+       0.679,
+       0.755
+      ],
+      [
+       "VTT",
+       0.83,
+       1.283
+      ],
+      [
+       "»",
+       1.321,
+       1.358
+      ],
+      [
+       "?",
+       1.396,
+       1.434
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/7-a.mp3",
+     "sec": 2.3439,
+     "text": "La bonne réponse, c'est Vélo tout terrain.",
+     "words": [
+      [
+       "La",
+       0.054,
+       0.067
+      ],
+      [
+       "bonne",
+       0.104,
+       0.293
+      ],
+      [
+       "réponse,",
+       0.359,
+       1.048
+      ],
+      [
+       "c'est",
+       1.085,
+       1.199
+      ],
+      [
+       "Vélo",
+       1.35,
+       1.651
+      ],
+      [
+       "tout",
+       1.697,
+       1.878
+      ],
+      [
+       "terrain.",
+       1.925,
+       2.331
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « PDG » ?",
+    "choices": [
+     "Président-directeur général",
+     "Petit déjeuner gratuit",
+     "Prix de gros",
+     "Poste de direction générale"
+    ],
+    "correct": 0
+   },
+   "answer": "Président-directeur général",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/8-q.mp3",
+     "sec": 3.212381,
+     "text": "Celle-ci est pour les experts. Que veut dire « PDG » ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.072,
+       0.487
+      ],
+      [
+       "est",
+       0.544,
+       0.714
+      ],
+      [
+       "pour",
+       0.744,
+       0.865
+      ],
+      [
+       "les",
+       0.884,
+       0.94
+      ],
+      [
+       "experts.",
+       1.006,
+       1.77
+      ],
+      [
+       "Que",
+       1.789,
+       1.846
+      ],
+      [
+       "veut",
+       1.891,
+       2.072
+      ],
+      [
+       "dire",
+       2.118,
+       2.299
+      ],
+      [
+       "«",
+       2.45,
+       2.601
+      ],
+      [
+       "PDG",
+       2.701,
+       3.053
+      ],
+      [
+       "»",
+       3.091,
+       3.129
+      ],
+      [
+       "?",
+       3.167,
+       3.204
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/8-a.mp3",
+     "sec": 3.152177,
+     "text": "Bravo si tu avais dit Président-directeur général.",
+     "words": [
+      [
+       "Bravo",
+       0.348,
+       0.423
+      ],
+      [
+       "si",
+       0.473,
+       0.574
+      ],
+      [
+       "tu",
+       0.624,
+       0.725
+      ],
+      [
+       "avais",
+       0.775,
+       0.951
+      ],
+      [
+       "dit",
+       0.989,
+       1.102
+      ],
+      [
+       "Président-directeur",
+       1.228,
+       2.461
+      ],
+      [
+       "général.",
+       2.536,
+       3.14
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « OVNI » ?",
+    "choices": [
+     "Oiseau voyageur non invité",
+     "Orbite vers notre île",
+     "Objet venu de nulle part",
+     "Objet volant non identifié"
+    ],
+    "correct": 3
+   },
+   "answer": "Objet volant non identifié",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/9-q.mp3",
+     "sec": 1.74966,
+     "text": "Que veut dire « OVNI » ?",
+     "words": [
+      [
+       "Que",
+       0,
+       0.022
+      ],
+      [
+       "veut",
+       0.067,
+       0.248
+      ],
+      [
+       "dire",
+       0.308,
+       0.55
+      ],
+      [
+       "«",
+       0.663,
+       0.776
+      ],
+      [
+       "OVNI",
+       0.877,
+       1.229
+      ],
+      [
+       "»",
+       1.267,
+       1.305
+      ],
+      [
+       "?",
+       1.531,
+       1.757
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/9-a.mp3",
+     "sec": 2.372517,
+     "text": "C'était Objet volant non identifié.",
+     "words": [
+      [
+       "C'était",
+       0.063,
+       0.478
+      ],
+      [
+       "Objet",
+       0.579,
+       0.931
+      ],
+      [
+       "volant",
+       0.988,
+       1.308
+      ],
+      [
+       "non",
+       1.384,
+       1.61
+      ],
+      [
+       "identifié.",
+       1.66,
+       2.365
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « TGV » ?",
+    "choices": [
+     "Train à grande vitesse",
+     "Transport grand voyageur",
+     "Train général voyageurs",
+     "Tram grande ville"
+    ],
+    "correct": 0
+   },
+   "answer": "Train à grande vitesse",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/10-q.mp3",
+     "sec": 3.76288,
+     "text": "Beaucoup se trompent ici. Que veut dire « TGV » ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.133,
+       0.372
+      ],
+      [
+       "se",
+       0.422,
+       0.523
+      ],
+      [
+       "trompent",
+       0.568,
+       0.9
+      ],
+      [
+       "ici.",
+       0.994,
+       1.542
+      ],
+      [
+       "Que",
+       1.608,
+       1.806
+      ],
+      [
+       "veut",
+       1.836,
+       1.957
+      ],
+      [
+       "dire",
+       2.002,
+       2.183
+      ],
+      [
+       "«",
+       2.334,
+       2.485
+      ],
+      [
+       "TGV",
+       2.56,
+       3.013
+      ],
+      [
+       "»",
+       3.051,
+       3.089
+      ],
+      [
+       "?",
+       3.466,
+       3.843
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/10-a.mp3",
+     "sec": 2.256168,
+     "text": "Eh oui : Train à grande vitesse !",
+     "words": [
+      [
+       "Eh",
+       0.11,
+       0.13
+      ],
+      [
+       "oui",
+       0.187,
+       0.357
+      ],
+      [
+       ":",
+       0.508,
+       0.659
+      ],
+      [
+       "Train",
+       0.709,
+       0.96
+      ],
+      [
+       "à",
+       1.074,
+       1.187
+      ],
+      [
+       "grande",
+       1.241,
+       1.564
+      ],
+      [
+       "vitesse",
+       1.602,
+       2.093
+      ],
+      [
+       "!",
+       2.168,
+       2.243
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « RER » (en Île-de-France) ?",
+    "choices": [
+     "Route en ligne rapide",
+     "Rail express rural",
+     "Réseau express régional",
+     "Réseau européen routier"
+    ],
+    "correct": 2
+   },
+   "answer": "Réseau express régional",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/11-q.mp3",
+     "sec": 2.836803,
+     "text": "Que veut dire « RER » (en Île-de-France) ?",
+     "words": [
+      [
+       "Que",
+       0.018,
+       0.029
+      ],
+      [
+       "veut",
+       0.059,
+       0.18
+      ],
+      [
+       "dire",
+       0.241,
+       0.482
+      ],
+      [
+       "«",
+       0.633,
+       0.784
+      ],
+      [
+       "RER",
+       0.935,
+       1.463
+      ],
+      [
+       "»",
+       1.614,
+       1.765
+      ],
+      [
+       "(en",
+       1.784,
+       1.841
+      ],
+      [
+       "Île-de-France)",
+       1.878,
+       2.746
+      ],
+      [
+       "?",
+       2.784,
+       2.822
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/11-a.mp3",
+     "sec": 2.805646,
+     "text": "La bonne réponse, c'est Réseau express régional.",
+     "words": [
+      [
+       "La",
+       0.131,
+       0.151
+      ],
+      [
+       "bonne",
+       0.176,
+       0.302
+      ],
+      [
+       "réponse,",
+       0.349,
+       0.755
+      ],
+      [
+       "c'est",
+       0.792,
+       0.981
+      ],
+      [
+       "Réseau",
+       1.107,
+       1.585
+      ],
+      [
+       "express",
+       1.642,
+       2.038
+      ],
+      [
+       "régional.",
+       2.094,
+       2.792
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « PV » (de stationnement) ?",
+    "choices": [
+     "Procès-verbal",
+     "Petite violation",
+     "Paiement vite",
+     "Permis valide"
+    ],
+    "correct": 0
+   },
+   "answer": "Procès-verbal",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/12-q.mp3",
+     "sec": 2.7178,
+     "text": "Que veut dire « PV » (de stationnement) ?",
+     "words": [
+      [
+       "Que",
+       0.124,
+       0.147
+      ],
+      [
+       "veut",
+       0.192,
+       0.373
+      ],
+      [
+       "dire",
+       0.434,
+       0.675
+      ],
+      [
+       "«",
+       0.826,
+       0.977
+      ],
+      [
+       "PV",
+       1.128,
+       1.43
+      ],
+      [
+       "»",
+       1.619,
+       1.807
+      ],
+      [
+       "(de",
+       1.845,
+       1.958
+      ],
+      [
+       "stationnement)",
+       2.005,
+       2.638
+      ],
+      [
+       "?",
+       2.675,
+       2.713
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/12-a.mp3",
+     "sec": 1.900045,
+     "text": "Procès-verbal, évidemment !",
+     "words": [
+      [
+       "Procès-verbal,",
+       0.254,
+       0.83
+      ],
+      [
+       "évidemment",
+       0.943,
+       1.434
+      ],
+      [
+       "!",
+       1.509,
+       1.585
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « RSVP » (sur une invitation) ?",
+    "choices": [
+     "Rendez-vous sur place",
+     "Répondez s'il vous plaît",
+     "Rien sans votre présence",
+     "Retour sur vos projets"
+    ],
+    "correct": 1
+   },
+   "answer": "Répondez s'il vous plaît",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/13-q.mp3",
+     "sec": 3.27771,
+     "text": "Que veut dire « RSVP » (sur une invitation) ?",
+     "words": [
+      [
+       "Que",
+       0.011,
+       0.022
+      ],
+      [
+       "veut",
+       0.068,
+       0.249
+      ],
+      [
+       "dire",
+       0.309,
+       0.551
+      ],
+      [
+       "«",
+       0.702,
+       0.853
+      ],
+      [
+       "RSVP",
+       1.019,
+       1.683
+      ],
+      [
+       "»",
+       1.777,
+       1.871
+      ],
+      [
+       "(sur",
+       1.966,
+       2.211
+      ],
+      [
+       "une",
+       2.249,
+       2.362
+      ],
+      [
+       "invitation)",
+       2.417,
+       3.117
+      ],
+      [
+       "?",
+       3.192,
+       3.268
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/13-a.mp3",
+     "sec": 2.039841,
+     "text": "Réponse : Répondez s'il vous plaît !",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.453
+      ],
+      [
+       ":",
+       0.717,
+       0.981
+      ],
+      [
+       "Répondez",
+       1.031,
+       1.434
+      ],
+      [
+       "s'il",
+       1.472,
+       1.585
+      ],
+      [
+       "vous",
+       1.615,
+       1.736
+      ],
+      [
+       "plaît",
+       1.755,
+       1.887
+      ],
+      [
+       "!",
+       1.962,
+       2.038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « HT » (sur un devis) ?",
+    "choices": [
+     "Haute tension",
+     "Heures de travail",
+     "Hors temps",
+     "Hors taxes"
+    ],
+    "correct": 3
+   },
+   "answer": "Hors taxes",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/14-q.mp3",
+     "sec": 2.265964,
+     "text": "Que veut dire « HT » (sur un devis) ?",
+     "words": [
+      [
+       "Que",
+       0.128,
+       0.151
+      ],
+      [
+       "veut",
+       0.181,
+       0.302
+      ],
+      [
+       "dire",
+       0.347,
+       0.528
+      ],
+      [
+       "«",
+       0.642,
+       0.755
+      ],
+      [
+       "HT",
+       0.956,
+       1.358
+      ],
+      [
+       "»",
+       1.472,
+       1.585
+      ],
+      [
+       "(sur",
+       1.623,
+       1.736
+      ],
+      [
+       "un",
+       1.761,
+       1.811
+      ],
+      [
+       "devis)",
+       1.861,
+       2.189
+      ],
+      [
+       "?",
+       2.226,
+       2.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/14-a.mp3",
+     "sec": 2.265283,
+     "text": "La bonne réponse, c'est Hors taxes.",
+     "words": [
+      [
+       "La",
+       0.108,
+       0.138
+      ],
+      [
+       "bonne",
+       0.176,
+       0.364
+      ],
+      [
+       "réponse,",
+       0.43,
+       0.968
+      ],
+      [
+       "c'est",
+       1.006,
+       1.119
+      ],
+      [
+       "Hors",
+       1.308,
+       1.647
+      ],
+      [
+       "taxes.",
+       1.723,
+       2.251
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « PME » ?",
+    "choices": [
+     "Plan municipal d'emploi",
+     "Petite et moyenne entreprise",
+     "Petite machine électrique",
+     "Prime moyenne d'épargne"
+    ],
+    "correct": 1
+   },
+   "answer": "Petite et moyenne entreprise",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/15-q.mp3",
+     "sec": 1.793288,
+     "text": "Que veut dire « PME » ?",
+     "words": [
+      [
+       "Que",
+       0.042,
+       0.071
+      ],
+      [
+       "veut",
+       0.116,
+       0.297
+      ],
+      [
+       "dire",
+       0.342,
+       0.524
+      ],
+      [
+       "«",
+       0.637,
+       0.75
+      ],
+      [
+       "PME",
+       0.901,
+       1.278
+      ],
+      [
+       "»",
+       1.354,
+       1.429
+      ],
+      [
+       "?",
+       1.618,
+       1.807
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/15-a.mp3",
+     "sec": 3.163401,
+     "text": "Bravo si tu avais dit Petite et moyenne entreprise.",
+     "words": [
+      [
+       "Bravo",
+       0.109,
+       0.361
+      ],
+      [
+       "si",
+       0.411,
+       0.512
+      ],
+      [
+       "tu",
+       0.562,
+       0.663
+      ],
+      [
+       "avais",
+       0.688,
+       0.814
+      ],
+      [
+       "dit",
+       0.852,
+       0.965
+      ],
+      [
+       "Petite",
+       1.072,
+       1.719
+      ],
+      [
+       "et",
+       1.769,
+       1.87
+      ],
+      [
+       "moyenne",
+       1.965,
+       2.323
+      ],
+      [
+       "entreprise.",
+       2.378,
+       3.229
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Sur une voiture, que mesure le « cv » ?",
+    "choices": [
+     "La vitesse maximale",
+     "La consommation",
+     "Le poids",
+     "La puissance du moteur"
+    ],
+    "correct": 3
+   },
+   "answer": "La puissance du moteur",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/16-q.mp3",
+     "sec": 2.185397,
+     "text": "Sur une voiture, que mesure le « cv » ?",
+     "words": [
+      [
+       "Sur",
+       0.192,
+       0.221
+      ],
+      [
+       "une",
+       0.239,
+       0.296
+      ],
+      [
+       "voiture,",
+       0.353,
+       1.051
+      ],
+      [
+       "que",
+       1.089,
+       1.202
+      ],
+      [
+       "mesure",
+       1.256,
+       1.579
+      ],
+      [
+       "le",
+       1.605,
+       1.655
+      ],
+      [
+       "«",
+       1.692,
+       1.73
+      ],
+      [
+       "cv",
+       1.856,
+       2.107
+      ],
+      [
+       "»",
+       2.126,
+       2.145
+      ],
+      [
+       "?",
+       2.164,
+       2.183
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/16-a.mp3",
+     "sec": 3.179773,
+     "text": "La bonne réponse, c'est La puissance du moteur.",
+     "words": [
+      [
+       "La",
+       0.201,
+       0.226
+      ],
+      [
+       "bonne",
+       0.264,
+       0.453
+      ],
+      [
+       "réponse,",
+       0.509,
+       0.981
+      ],
+      [
+       "c'est",
+       1.019,
+       1.208
+      ],
+      [
+       "La",
+       1.384,
+       1.736
+      ],
+      [
+       "puissance",
+       1.811,
+       2.415
+      ],
+      [
+       "du",
+       2.441,
+       2.491
+      ],
+      [
+       "moteur.",
+       2.566,
+       3.17
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « TNT » (à la télé) ?",
+    "choices": [
+     "Télé nationale de tous",
+     "Télévision numérique terrestre",
+     "Transmission naturelle des télés",
+     "Tarif national télévisé"
+    ],
+    "correct": 1
+   },
+   "answer": "Télévision numérique terrestre",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/17-q.mp3",
+     "sec": 2.215465,
+     "text": "Que veut dire « TNT » (à la télé) ?",
+     "words": [
+      [
+       "Que",
+       0.01,
+       0.021
+      ],
+      [
+       "veut",
+       0.066,
+       0.248
+      ],
+      [
+       "dire",
+       0.293,
+       0.474
+      ],
+      [
+       "«",
+       0.587,
+       0.7
+      ],
+      [
+       "TNT",
+       0.87,
+       1.38
+      ],
+      [
+       "»",
+       1.493,
+       1.606
+      ],
+      [
+       "(à",
+       1.644,
+       1.719
+      ],
+      [
+       "la",
+       1.732,
+       1.757
+      ],
+      [
+       "télé)",
+       1.833,
+       2.21
+      ],
+      [
+       "?",
+       2.21,
+       2.21
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/17-a.mp3",
+     "sec": 2.619796,
+     "text": "Eh oui : Télévision numérique terrestre !",
+     "words": [
+      [
+       "Eh",
+       0.027,
+       0.037
+      ],
+      [
+       "oui",
+       0.094,
+       0.264
+      ],
+      [
+       ":",
+       0.453,
+       0.641
+      ],
+      [
+       "Télévision",
+       0.702,
+       1.245
+      ],
+      [
+       "numérique",
+       1.302,
+       1.849
+      ],
+      [
+       "terrestre",
+       1.905,
+       2.528
+      ],
+      [
+       "!",
+       2.566,
+       2.604
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « BD » (en librairie) ?",
+    "choices": [
+     "Beau dessin",
+     "Base de données",
+     "Boîte dorée",
+     "Bande dessinée"
+    ],
+    "correct": 3
+   },
+   "answer": "Bande dessinée",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/18-q.mp3",
+     "sec": 2.375329,
+     "text": "Que veut dire « BD » (en librairie) ?",
+     "words": [
+      [
+       "Que",
+       0.018,
+       0.03
+      ],
+      [
+       "veut",
+       0.075,
+       0.256
+      ],
+      [
+       "dire",
+       0.317,
+       0.558
+      ],
+      [
+       "«",
+       0.709,
+       0.86
+      ],
+      [
+       "BD",
+       1.011,
+       1.313
+      ],
+      [
+       "»",
+       1.464,
+       1.615
+      ],
+      [
+       "(en",
+       1.633,
+       1.69
+      ],
+      [
+       "librairie)",
+       1.747,
+       2.332
+      ],
+      [
+       "?",
+       2.35,
+       2.369
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/18-a.mp3",
+     "sec": 1.364308,
+     "text": "C'était Bande dessinée.",
+     "words": [
+      [
+       "C'était",
+       0.283,
+       0.377
+      ],
+      [
+       "Bande",
+       0.468,
+       0.906
+      ],
+      [
+       "dessinée.",
+       0.951,
+       1.358
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « USB » (sur un ordinateur) ?",
+    "choices": [
+     "Ultra Speed Box",
+     "Universal Serial Bus",
+     "United System Block",
+     "Unité de stockage bleue"
+    ],
+    "correct": 1
+   },
+   "answer": "Universal Serial Bus",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/19-q.mp3",
+     "sec": 4.731837,
+     "text": "Beaucoup se trompent ici. Que veut dire « USB » (sur un ordinateur) ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.035,
+       0.362
+      ],
+      [
+       "se",
+       0.412,
+       0.513
+      ],
+      [
+       "trompent",
+       0.559,
+       0.891
+      ],
+      [
+       "ici.",
+       0.966,
+       1.419
+      ],
+      [
+       "Que",
+       1.476,
+       1.645
+      ],
+      [
+       "veut",
+       1.691,
+       1.872
+      ],
+      [
+       "dire",
+       1.932,
+       2.174
+      ],
+      [
+       "«",
+       2.362,
+       2.551
+      ],
+      [
+       "USB",
+       2.683,
+       3.079
+      ],
+      [
+       "»",
+       3.268,
+       3.457
+      ],
+      [
+       "(sur",
+       3.495,
+       3.608
+      ],
+      [
+       "un",
+       3.658,
+       3.759
+      ],
+      [
+       "ordinateur)",
+       3.796,
+       4.589
+      ],
+      [
+       "?",
+       4.664,
+       4.74
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/19-a.mp3",
+     "sec": 2.204739,
+     "text": "Eh oui : Universal Serial Bus !",
+     "words": [
+      [
+       "Eh",
+       0.065,
+       0.075
+      ],
+      [
+       "oui",
+       0.132,
+       0.302
+      ],
+      [
+       ":",
+       0.415,
+       0.528
+      ],
+      [
+       "Universal",
+       0.596,
+       1.208
+      ],
+      [
+       "Serial",
+       1.273,
+       1.66
+      ],
+      [
+       "Bus",
+       1.755,
+       2.038
+      ],
+      [
+       "!",
+       2.113,
+       2.189
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « AOC » (sur un fromage) ?",
+    "choices": [
+     "Aliment d'origine certifiée",
+     "Agriculture de qualité",
+     "Appellation d'origine contrôlée",
+     "Association des ouvriers cultivateurs"
+    ],
+    "correct": 2
+   },
+   "answer": "Appellation d'origine contrôlée",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/20-q.mp3",
+     "sec": 3.347098,
+     "text": "Que veut dire « AOC » (sur un fromage) ?",
+     "words": [
+      [
+       "Que",
+       0.135,
+       0.164
+      ],
+      [
+       "veut",
+       0.209,
+       0.39
+      ],
+      [
+       "dire",
+       0.45,
+       0.692
+      ],
+      [
+       "«",
+       0.843,
+       0.994
+      ],
+      [
+       "AOC",
+       1.069,
+       1.522
+      ],
+      [
+       "»",
+       1.635,
+       1.749
+      ],
+      [
+       "(sur",
+       1.786,
+       1.9
+      ],
+      [
+       "un",
+       1.95,
+       2.05
+      ],
+      [
+       "fromage)",
+       2.096,
+       2.579
+      ],
+      [
+       "?",
+       2.918,
+       3.258
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/20-a.mp3",
+     "sec": 3.454921,
+     "text": "La bonne réponse, c'est Appellation d'origine contrôlée.",
+     "words": [
+      [
+       "La",
+       0.073,
+       0.123
+      ],
+      [
+       "bonne",
+       0.16,
+       0.349
+      ],
+      [
+       "réponse,",
+       0.424,
+       1.104
+      ],
+      [
+       "c'est",
+       1.179,
+       1.33
+      ],
+      [
+       "Appellation",
+       1.424,
+       2.085
+      ],
+      [
+       "d'origine",
+       2.16,
+       2.689
+      ],
+      [
+       "contrôlée.",
+       2.764,
+       3.443
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Le RGPD est un règlement européen sur…",
+    "choices": [
+     "l'eau potable",
+     "les transports",
+     "les retraites",
+     "les données personnelles"
+    ],
+    "correct": 3
+   },
+   "answer": "les données personnelles",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/21-q.mp3",
+     "sec": 3.400658,
+     "text": "Le RGPD est un règlement européen sur…",
+     "words": [
+      [
+       "Le",
+       0.044,
+       0.144
+      ],
+      [
+       "RGPD",
+       0.27,
+       0.899
+      ],
+      [
+       "est",
+       0.994,
+       1.277
+      ],
+      [
+       "un",
+       1.327,
+       1.427
+      ],
+      [
+       "règlement",
+       1.453,
+       1.88
+      ],
+      [
+       "européen",
+       1.966,
+       2.635
+      ],
+      [
+       "sur…",
+       2.786,
+       3.39
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/21-a.mp3",
+     "sec": 2.293764,
+     "text": "Bravo si tu avais dit les données personnelles.",
+     "words": [
+      [
+       "Bravo",
+       0.374,
+       0.468
+      ],
+      [
+       "si",
+       0.544,
+       0.695
+      ],
+      [
+       "tu",
+       0.745,
+       0.846
+      ],
+      [
+       "avais",
+       0.871,
+       1.072
+      ],
+      [
+       "dit",
+       1.091,
+       1.147
+      ],
+      [
+       "les",
+       1.185,
+       1.298
+      ],
+      [
+       "données",
+       1.327,
+       1.525
+      ],
+      [
+       "personnelles.",
+       1.578,
+       2.28
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un EHPAD est un établissement pour…",
+    "choices": [
+     "enfants malades",
+     "sportifs",
+     "personnes âgées dépendantes",
+     "animaux abandonnés"
+    ],
+    "correct": 2
+   },
+   "answer": "personnes âgées dépendantes",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/22-q.mp3",
+     "sec": 2.493878,
+     "text": "Un EHPAD est un établissement pour…",
+     "words": [
+      [
+       "Un",
+       0.052,
+       0.064
+      ],
+      [
+       "EHPAD",
+       0.139,
+       0.592
+      ],
+      [
+       "est",
+       0.649,
+       0.819
+      ],
+      [
+       "un",
+       0.869,
+       0.97
+      ],
+      [
+       "établissement",
+       1.045,
+       1.724
+      ],
+      [
+       "pour…",
+       1.86,
+       2.479
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/22-a.mp3",
+     "sec": 2.049161,
+     "text": "C'était personnes âgées dépendantes.",
+     "words": [
+      [
+       "C'était",
+       0.226,
+       0.302
+      ],
+      [
+       "personnes",
+       0.355,
+       0.83
+      ],
+      [
+       "âgées",
+       0.906,
+       1.132
+      ],
+      [
+       "dépendantes.",
+       1.233,
+       2.038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « ZAC » (en urbanisme) ?",
+    "choices": [
+     "Zone d'accès contrôlé",
+     "Zone d'aménagement concerté",
+     "Zone d'activité commune",
+     "Zone d'achat et de commerce"
+    ],
+    "correct": 1
+   },
+   "answer": "Zone d'aménagement concerté",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/23-q.mp3",
+     "sec": 2.476825,
+     "text": "Que veut dire « ZAC » (en urbanisme) ?",
+     "words": [
+      [
+       "Que",
+       0.113,
+       0.135
+      ],
+      [
+       "veut",
+       0.18,
+       0.362
+      ],
+      [
+       "dire",
+       0.407,
+       0.588
+      ],
+      [
+       "«",
+       0.777,
+       0.965
+      ],
+      [
+       "ZAC",
+       1.003,
+       1.343
+      ],
+      [
+       "»",
+       1.456,
+       1.569
+      ],
+      [
+       "(en",
+       1.607,
+       1.72
+      ],
+      [
+       "urbanisme)",
+       1.77,
+       2.399
+      ],
+      [
+       "?",
+       2.437,
+       2.475
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/23-a.mp3",
+     "sec": 2.356712,
+     "text": "Eh oui : Zone d'aménagement concerté !",
+     "words": [
+      [
+       "Eh",
+       0.131,
+       0.151
+      ],
+      [
+       "oui",
+       0.189,
+       0.302
+      ],
+      [
+       ":",
+       0.453,
+       0.604
+      ],
+      [
+       "Zone",
+       0.649,
+       0.83
+      ],
+      [
+       "d'aménagement",
+       0.906,
+       1.585
+      ],
+      [
+       "concerté",
+       1.651,
+       2.264
+      ],
+      [
+       "!",
+       2.302,
+       2.34
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "La CNIL veille à la protection des…",
+    "choices": [
+     "monuments",
+     "forêts",
+     "données personnelles",
+     "frontières"
+    ],
+    "correct": 2
+   },
+   "answer": "données personnelles",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/24-q.mp3",
+     "sec": 2.099138,
+     "text": "La CNIL veille à la protection des…",
+     "words": [
+      [
+       "La",
+       0.114,
+       0.134
+      ],
+      [
+       "CNIL",
+       0.184,
+       0.511
+      ],
+      [
+       "veille",
+       0.612,
+       0.888
+      ],
+      [
+       "à",
+       0.926,
+       0.964
+      ],
+      [
+       "la",
+       0.989,
+       1.039
+      ],
+      [
+       "protection",
+       1.094,
+       1.643
+      ],
+      [
+       "des…",
+       1.737,
+       2.096
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/24-a.mp3",
+     "sec": 1.898209,
+     "text": "Réponse : données personnelles !",
+     "words": [
+      [
+       "Réponse",
+       0.201,
+       0.604
+      ],
+      [
+       ":",
+       0.792,
+       0.981
+      ],
+      [
+       "données",
+       1.019,
+       1.283
+      ],
+      [
+       "personnelles",
+       1.321,
+       1.811
+      ],
+      [
+       "!",
+       1.849,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « LED » ?",
+    "choices": [
+     "Diode électroluminescente",
+     "Lumière à énergie directe",
+     "Lampe économe durable",
+     "Lueur électrique douce"
+    ],
+    "correct": 0
+   },
+   "answer": "Diode électroluminescente",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/25-q.mp3",
+     "sec": 2.311293,
+     "text": "On continue. Que veut dire « LED » ?",
+     "words": [
+      [
+       "On",
+       0.024,
+       0.035
+      ],
+      [
+       "continue.",
+       0.076,
+       0.488
+      ],
+      [
+       "Que",
+       0.601,
+       0.94
+      ],
+      [
+       "veut",
+       0.986,
+       1.167
+      ],
+      [
+       "dire",
+       1.227,
+       1.469
+      ],
+      [
+       "«",
+       1.657,
+       1.846
+      ],
+      [
+       "LED",
+       1.94,
+       2.223
+      ],
+      [
+       "»",
+       2.261,
+       2.299
+      ],
+      [
+       "?",
+       2.299,
+       2.299
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/25-a.mp3",
+     "sec": 3.01941,
+     "text": "Bravo si tu avais dit Diode électroluminescente.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.453,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "avais",
+       0.805,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "Diode",
+       1.283,
+       1.736
+      ],
+      [
+       "électroluminescente.",
+       1.799,
+       3.019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "L'UNICEF est le fonds de l'ONU pour…",
+    "choices": [
+     "l'agriculture",
+     "l'énergie",
+     "l'enfance",
+     "la culture"
+    ],
+    "correct": 2
+   },
+   "answer": "l'enfance",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/26-q.mp3",
+     "sec": 2.797664,
+     "text": "L'UNICEF est le fonds de l'ONU pour…",
+     "words": [
+      [
+       "L'UNICEF",
+       0.124,
+       0.75
+      ],
+      [
+       "est",
+       0.825,
+       1.052
+      ],
+      [
+       "le",
+       1.077,
+       1.127
+      ],
+      [
+       "fonds",
+       1.203,
+       1.542
+      ],
+      [
+       "de",
+       1.555,
+       1.58
+      ],
+      [
+       "l'ONU",
+       1.618,
+       1.958
+      ],
+      [
+       "pour…",
+       2.093,
+       2.788
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/26-a.mp3",
+     "sec": 2.241066,
+     "text": "La bonne réponse, c'est l'enfance.",
+     "words": [
+      [
+       "La",
+       0.158,
+       0.188
+      ],
+      [
+       "bonne",
+       0.238,
+       0.49
+      ],
+      [
+       "réponse,",
+       0.556,
+       1.244
+      ],
+      [
+       "c'est",
+       1.282,
+       1.395
+      ],
+      [
+       "l'enfance.",
+       1.471,
+       2.226
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « FMI » ?",
+    "choices": [
+     "Front mondial des industries",
+     "Fonds monétaire international",
+     "Fédération des marchés internationaux",
+     "Fonds mutuel immobilier"
+    ],
+    "correct": 1
+   },
+   "answer": "Fonds monétaire international",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/27-q.mp3",
+     "sec": 3.025261,
+     "text": "Beaucoup se trompent ici. Que veut dire « FMI » ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.065,
+       0.304
+      ],
+      [
+       "se",
+       0.354,
+       0.455
+      ],
+      [
+       "trompent",
+       0.5,
+       0.832
+      ],
+      [
+       "ici.",
+       0.908,
+       1.21
+      ],
+      [
+       "Que",
+       1.342,
+       1.738
+      ],
+      [
+       "veut",
+       1.783,
+       1.964
+      ],
+      [
+       "dire",
+       2.025,
+       2.266
+      ],
+      [
+       "«",
+       2.379,
+       2.493
+      ],
+      [
+       "FMI",
+       2.606,
+       2.946
+      ],
+      [
+       "»",
+       2.964,
+       2.983
+      ],
+      [
+       "?",
+       3.002,
+       3.021
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/27-a.mp3",
+     "sec": 3.079524,
+     "text": "La bonne réponse, c'est Fonds monétaire international.",
+     "words": [
+      [
+       "La",
+       0.11,
+       0.135
+      ],
+      [
+       "bonne",
+       0.161,
+       0.286
+      ],
+      [
+       "réponse,",
+       0.333,
+       0.814
+      ],
+      [
+       "c'est",
+       0.852,
+       1.041
+      ],
+      [
+       "Fonds",
+       1.154,
+       1.418
+      ],
+      [
+       "monétaire",
+       1.475,
+       2.022
+      ],
+      [
+       "international.",
+       2.092,
+       3.079
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Une SCPI sert à investir dans…",
+    "choices": [
+     "l'or",
+     "le pétrole",
+     "l'immobilier",
+     "les œuvres d'art"
+    ],
+    "correct": 2
+   },
+   "answer": "l'immobilier",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/28-q.mp3",
+     "sec": 3.843356,
+     "text": "Beaucoup se trompent ici. Une SCPI sert à investir dans…",
+     "words": [
+      [
+       "Beaucoup",
+       0.125,
+       0.377
+      ],
+      [
+       "se",
+       0.427,
+       0.528
+      ],
+      [
+       "trompent",
+       0.589,
+       0.906
+      ],
+      [
+       "ici.",
+       0.981,
+       1.585
+      ],
+      [
+       "Une",
+       1.623,
+       1.736
+      ],
+      [
+       "SCPI",
+       1.837,
+       2.264
+      ],
+      [
+       "sert",
+       2.325,
+       2.566
+      ],
+      [
+       "à",
+       2.604,
+       2.642
+      ],
+      [
+       "investir",
+       2.695,
+       3.245
+      ],
+      [
+       "dans…",
+       3.306,
+       3.849
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/28-a.mp3",
+     "sec": 2.31102,
+     "text": "La bonne réponse, c'est l'immobilier.",
+     "words": [
+      [
+       "La",
+       0.1,
+       0.112
+      ],
+      [
+       "bonne",
+       0.15,
+       0.338
+      ],
+      [
+       "réponse,",
+       0.414,
+       1.169
+      ],
+      [
+       "c'est",
+       1.206,
+       1.319
+      ],
+      [
+       "l'immobilier.",
+       1.395,
+       2.301
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Le CCAS d'une mairie s'occupe de…",
+    "choices": [
+     "l'état civil",
+     "la voirie",
+     "les écoles",
+     "l'action sociale"
+    ],
+    "correct": 3
+   },
+   "answer": "l'action sociale",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/29-q.mp3",
+     "sec": 3.450045,
+     "text": "Question suivante. Le CCAS d'une mairie s'occupe de…",
+     "words": [
+      [
+       "Question",
+       0.21,
+       0.277
+      ],
+      [
+       "suivante.",
+       0.322,
+       1.107
+      ],
+      [
+       "Le",
+       1.182,
+       1.333
+      ],
+      [
+       "CCAS",
+       1.459,
+       1.937
+      ],
+      [
+       "d'une",
+       1.975,
+       2.163
+      ],
+      [
+       "mairie",
+       2.201,
+       2.541
+      ],
+      [
+       "s'occupe",
+       2.579,
+       2.994
+      ],
+      [
+       "de…",
+       3.119,
+       3.446
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/29-a.mp3",
+     "sec": 2.005964,
+     "text": "Eh oui : l'action sociale !",
+     "words": [
+      [
+       "Eh",
+       0.06,
+       0.11
+      ],
+      [
+       "oui",
+       0.166,
+       0.336
+      ],
+      [
+       ":",
+       0.449,
+       0.562
+      ],
+      [
+       "l'action",
+       0.638,
+       1.242
+      ],
+      [
+       "sociale",
+       1.317,
+       1.845
+      ],
+      [
+       "!",
+       1.921,
+       1.996
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Le numéro SIRET identifie…",
+    "choices": [
+     "un établissement d'entreprise",
+     "un salarié",
+     "un véhicule",
+     "une rue"
+    ],
+    "correct": 0
+   },
+   "answer": "un établissement d'entreprise",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/30-q.mp3",
+     "sec": 2.043537,
+     "text": "Le numéro SIRET identifie…",
+     "words": [
+      [
+       "Le",
+       0.135,
+       0.148
+      ],
+      [
+       "numéro",
+       0.213,
+       0.6
+      ],
+      [
+       "SIRET",
+       0.676,
+       1.204
+      ],
+      [
+       "identifie…",
+       1.254,
+       2.034
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/30-a.mp3",
+     "sec": 3.108231,
+     "text": "Bravo si tu avais dit un établissement d'entreprise.",
+     "words": [
+      [
+       "Bravo",
+       0.375,
+       0.453
+      ],
+      [
+       "si",
+       0.528,
+       0.679
+      ],
+      [
+       "tu",
+       0.729,
+       0.83
+      ],
+      [
+       "avais",
+       0.856,
+       0.981
+      ],
+      [
+       "dit",
+       1.038,
+       1.208
+      ],
+      [
+       "un",
+       1.333,
+       1.585
+      ],
+      [
+       "établissement",
+       1.66,
+       2.264
+      ],
+      [
+       "d'entreprise.",
+       2.283,
+       3.094
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un GAEC regroupe des…",
+    "choices": [
+     "enseignants",
+     "agriculteurs",
+     "médecins",
+     "boulangers"
+    ],
+    "correct": 1
+   },
+   "answer": "agriculteurs",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/31-q.mp3",
+     "sec": 2.57229,
+     "text": "On continue. Un GAEC regroupe des…",
+     "words": [
+      [
+       "On",
+       0.065,
+       0.075
+      ],
+      [
+       "continue.",
+       0.117,
+       0.528
+      ],
+      [
+       "Un",
+       0.705,
+       1.057
+      ],
+      [
+       "GAEC",
+       1.132,
+       1.509
+      ],
+      [
+       "regroupe",
+       1.604,
+       2.113
+      ],
+      [
+       "des…",
+       2.189,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/31-a.mp3",
+     "sec": 2.116984,
+     "text": "Réponse : agriculteurs !",
+     "words": [
+      [
+       "Réponse",
+       0.201,
+       0.528
+      ],
+      [
+       ":",
+       0.792,
+       1.057
+      ],
+      [
+       "agriculteurs",
+       1.124,
+       1.962
+      ],
+      [
+       "!",
+       2.038,
+       2.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « DTU » (dans le bâtiment) ?",
+    "choices": [
+     "Dossier des travaux urbains",
+     "Document technique unifié",
+     "Directive technique universelle",
+     "Devis de travaux unique"
+    ],
+    "correct": 1
+   },
+   "answer": "Document technique unifié",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/32-q.mp3",
+     "sec": 2.596485,
+     "text": "Que veut dire « DTU » (dans le bâtiment) ?",
+     "words": [
+      [
+       "Que",
+       0.013,
+       0.025
+      ],
+      [
+       "veut",
+       0.07,
+       0.251
+      ],
+      [
+       "dire",
+       0.311,
+       0.553
+      ],
+      [
+       "«",
+       0.704,
+       0.855
+      ],
+      [
+       "DTU",
+       1.006,
+       1.459
+      ],
+      [
+       "»",
+       1.61,
+       1.76
+      ],
+      [
+       "(dans",
+       1.798,
+       1.911
+      ],
+      [
+       "le",
+       1.937,
+       1.987
+      ],
+      [
+       "bâtiment)",
+       2.025,
+       2.515
+      ],
+      [
+       "?",
+       2.553,
+       2.591
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/32-a.mp3",
+     "sec": 2.793424,
+     "text": "Bravo si tu avais dit Document technique unifié.",
+     "words": [
+      [
+       "Bravo",
+       0.423,
+       0.517
+      ],
+      [
+       "si",
+       0.567,
+       0.668
+      ],
+      [
+       "tu",
+       0.718,
+       0.819
+      ],
+      [
+       "avais",
+       0.869,
+       1.046
+      ],
+      [
+       "dit",
+       1.083,
+       1.197
+      ],
+      [
+       "Document",
+       1.264,
+       1.8
+      ],
+      [
+       "technique",
+       1.846,
+       2.253
+      ],
+      [
+       "unifié.",
+       2.303,
+       2.782
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que veut dire « SCOT » (en urbanisme) ?",
+    "choices": [
+     "Schéma de cohérence territoriale",
+     "Service de conception des travaux",
+     "Schéma des communes et transports",
+     "Plan de sécurité des collectivités"
+    ],
+    "correct": 0
+   },
+   "answer": "Schéma de cohérence territoriale",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/33-q.mp3",
+     "sec": 2.570431,
+     "text": "Que veut dire « SCOT » (en urbanisme) ?",
+     "words": [
+      [
+       "Que",
+       0.064,
+       0.075
+      ],
+      [
+       "veut",
+       0.121,
+       0.302
+      ],
+      [
+       "dire",
+       0.362,
+       0.604
+      ],
+      [
+       "«",
+       0.792,
+       0.981
+      ],
+      [
+       "SCOT",
+       1.057,
+       1.509
+      ],
+      [
+       "»",
+       1.623,
+       1.736
+      ],
+      [
+       "(en",
+       1.774,
+       1.887
+      ],
+      [
+       "urbanisme)",
+       1.937,
+       2.528
+      ],
+      [
+       "?",
+       2.547,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/33-a.mp3",
+     "sec": 3.312132,
+     "text": "Bravo si tu avais dit Schéma de cohérence territoriale.",
+     "words": [
+      [
+       "Bravo",
+       0.297,
+       0.36
+      ],
+      [
+       "si",
+       0.41,
+       0.511
+      ],
+      [
+       "tu",
+       0.537,
+       0.587
+      ],
+      [
+       "avais",
+       0.637,
+       0.813
+      ],
+      [
+       "dit",
+       0.87,
+       1.04
+      ],
+      [
+       "Schéma",
+       1.153,
+       1.719
+      ],
+      [
+       "de",
+       1.769,
+       1.87
+      ],
+      [
+       "cohérence",
+       1.926,
+       2.474
+      ],
+      [
+       "territoriale.",
+       2.515,
+       3.304
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "EBITDA : dans ce sigle anglais, le T signifie…",
+    "choices": [
+     "Temps",
+     "Travail",
+     "Taxes",
+     "Transfert"
+    ],
+    "correct": 2
+   },
+   "answer": "Taxes",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/34-q.mp3",
+     "sec": 6.179524,
+     "text": "Celle-ci est pour les experts. EBITDA : dans ce sigle anglais, le T signifie…",
+     "words": [
+      [
+       "Celle-ci",
+       0.064,
+       0.525
+      ],
+      [
+       "est",
+       0.619,
+       0.902
+      ],
+      [
+       "pour",
+       0.917,
+       0.978
+      ],
+      [
+       "les",
+       1.034,
+       1.204
+      ],
+      [
+       "experts.",
+       1.27,
+       1.808
+      ],
+      [
+       "EBITDA",
+       2.185,
+       3.015
+      ],
+      [
+       ":",
+       3.242,
+       3.468
+      ],
+      [
+       "dans",
+       3.498,
+       3.619
+      ],
+      [
+       "ce",
+       3.694,
+       3.845
+      ],
+      [
+       "sigle",
+       3.921,
+       4.223
+      ],
+      [
+       "anglais,",
+       4.261,
+       4.902
+      ],
+      [
+       "le",
+       4.978,
+       5.128
+      ],
+      [
+       "T",
+       5.317,
+       5.506
+      ],
+      [
+       "signifie…",
+       5.566,
+       6.185
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/34-a.mp3",
+     "sec": 1.829637,
+     "text": "Bravo si tu avais dit Taxes.",
+     "words": [
+      [
+       "Bravo",
+       0.434,
+       0.528
+      ],
+      [
+       "si",
+       0.578,
+       0.679
+      ],
+      [
+       "tu",
+       0.705,
+       0.755
+      ],
+      [
+       "avais",
+       0.805,
+       0.981
+      ],
+      [
+       "dit",
+       1,
+       1.057
+      ],
+      [
+       "Taxes.",
+       1.158,
+       1.811
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "OVNI veut dire objet volant non identifié.",
+   "answer": true,
+   "fact": "Ce sigle se prononce comme un mot, c'est pourquoi on l'écrit souvent en minuscules : ovni.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/i0-q.mp3",
+     "sec": 6.038095,
+     "text": "Une question à côté, pour le plaisir : Vrai ou faux : OVNI veut dire objet volant non identifié.",
+     "words": [
+      [
+       "Une",
+       0.128,
+       0.151
+      ],
+      [
+       "question",
+       0.185,
+       0.453
+      ],
+      [
+       "à",
+       0.491,
+       0.528
+      ],
+      [
+       "côté,",
+       0.589,
+       0.906
+      ],
+      [
+       "pour",
+       0.921,
+       0.981
+      ],
+      [
+       "le",
+       1.031,
+       1.132
+      ],
+      [
+       "plaisir",
+       1.189,
+       1.585
+      ],
+      [
+       ":",
+       1.811,
+       2.038
+      ],
+      [
+       "Vrai",
+       2.113,
+       2.34
+      ],
+      [
+       "ou",
+       2.365,
+       2.415
+      ],
+      [
+       "faux",
+       2.475,
+       2.717
+      ],
+      [
+       ":",
+       2.868,
+       3.019
+      ],
+      [
+       "OVNI",
+       3.094,
+       3.396
+      ],
+      [
+       "veut",
+       3.442,
+       3.623
+      ],
+      [
+       "dire",
+       3.668,
+       3.849
+      ],
+      [
+       "objet",
+       3.95,
+       4.453
+      ],
+      [
+       "volant",
+       4.528,
+       4.906
+      ],
+      [
+       "non",
+       4.981,
+       5.208
+      ],
+      [
+       "identifié.",
+       5.258,
+       6.038
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/i0-a.mp3",
+     "sec": 0.604172,
+     "text": "C'est vrai !",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "vrai",
+       0.272,
+       0.453
+      ],
+      [
+       "!",
+       0.604,
+       0.755
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-04-acronymes/i0-f.mp3",
+     "sec": 7.401995,
+     "text": "Pour briller en société : Ce sigle se prononce comme un mot, c'est pourquoi on l'écrit souvent en minuscules : ovni.",
+     "words": [
+      [
+       "Pour",
+       0.126,
+       0.151
+      ],
+      [
+       "briller",
+       0.201,
+       0.528
+      ],
+      [
+       "en",
+       0.554,
+       0.604
+      ],
+      [
+       "société",
+       0.67,
+       1.132
+      ],
+      [
+       ":",
+       1.434,
+       1.736
+      ],
+      [
+       "Ce",
+       1.786,
+       1.887
+      ],
+      [
+       "sigle",
+       1.943,
+       2.264
+      ],
+      [
+       "se",
+       2.34,
+       2.491
+      ],
+      [
+       "prononce",
+       2.536,
+       2.943
+      ],
+      [
+       "comme",
+       2.981,
+       3.17
+      ],
+      [
+       "un",
+       3.22,
+       3.321
+      ],
+      [
+       "mot,",
+       3.396,
+       3.925
+      ],
+      [
+       "c'est",
+       3.943,
+       4
+      ],
+      [
+       "pourquoi",
+       4.034,
+       4.302
+      ],
+      [
+       "on",
+       4.327,
+       4.377
+      ],
+      [
+       "l'écrit",
+       4.415,
+       4.755
+      ],
+      [
+       "souvent",
+       4.792,
+       5.057
+      ],
+      [
+       "en",
+       5.107,
+       5.208
+      ],
+      [
+       "minuscules",
+       5.245,
+       5.887
+      ],
+      [
+       ":",
+       6.151,
+       6.415
+      ],
+      [
+       "ovni.",
+       6.491,
+       7.396
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel sigle désigne l'agence spatiale américaine ?",
+   "choices": [
+    "ESA",
+    "CNES",
+    "NASA"
+   ],
+   "correct": 2,
+   "fact": "Ce sigle se prononce comme un mot, nasa, et non lettre par lettre.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/i1-q.mp3",
+     "sec": 7.07873,
+     "text": "Intermède ! Quel sigle désigne l'agence spatiale américaine : ESA, CNES, ou NASA ?",
+     "words": [
+      [
+       "Intermède",
+       0.101,
+       0.501
+      ],
+      [
+       "!",
+       0.765,
+       1.03
+      ],
+      [
+       "Quel",
+       1.055,
+       1.181
+      ],
+      [
+       "sigle",
+       1.275,
+       1.633
+      ],
+      [
+       "désigne",
+       1.709,
+       2.237
+      ],
+      [
+       "l'agence",
+       2.275,
+       2.765
+      ],
+      [
+       "spatiale",
+       2.841,
+       3.294
+      ],
+      [
+       "américaine",
+       3.319,
+       3.973
+      ],
+      [
+       ":",
+       4.237,
+       4.501
+      ],
+      [
+       "ESA,",
+       4.633,
+       5.105
+      ],
+      [
+       "CNES,",
+       5.306,
+       6.086
+      ],
+      [
+       "ou",
+       6.237,
+       6.539
+      ],
+      [
+       "NASA",
+       6.614,
+       6.916
+      ],
+      [
+       "?",
+       6.992,
+       7.067
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/i1-a.mp3",
+     "sec": 1.477098,
+     "text": "Réponse : NASA.",
+     "words": [
+      [
+       "Réponse",
+       0.159,
+       0.491
+      ],
+      [
+       ":",
+       0.679,
+       0.868
+      ],
+      [
+       "NASA.",
+       0.943,
+       1.472
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-04-acronymes/i1-f.mp3",
+     "sec": 5.512902,
+     "text": "Et pour la culture : Ce sigle se prononce comme un mot, nasa, et non lettre par lettre.",
+     "words": [
+      [
+       "Et",
+       0.057,
+       0.069
+      ],
+      [
+       "pour",
+       0.099,
+       0.22
+      ],
+      [
+       "la",
+       0.245,
+       0.295
+      ],
+      [
+       "culture",
+       0.352,
+       0.748
+      ],
+      [
+       ":",
+       0.974,
+       1.201
+      ],
+      [
+       "Ce",
+       1.251,
+       1.352
+      ],
+      [
+       "sigle",
+       1.408,
+       1.729
+      ],
+      [
+       "se",
+       1.779,
+       1.88
+      ],
+      [
+       "prononce",
+       1.925,
+       2.408
+      ],
+      [
+       "comme",
+       2.434,
+       2.559
+      ],
+      [
+       "un",
+       2.609,
+       2.71
+      ],
+      [
+       "mot,",
+       2.748,
+       2.937
+      ],
+      [
+       "nasa,",
+       3.201,
+       3.842
+      ],
+      [
+       "et",
+       3.993,
+       4.295
+      ],
+      [
+       "non",
+       4.352,
+       4.522
+      ],
+      [
+       "lettre",
+       4.575,
+       4.899
+      ],
+      [
+       "par",
+       4.937,
+       5.05
+      ],
+      [
+       "lettre.",
+       5.104,
+       5.503
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Radar veut dire radio detecting and rotating.",
+   "answer": false,
+   "fact": "Il veut dire radio detection and ranging : il envoie des ondes qui rebondissent sur les objets.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/i2-q.mp3",
+     "sec": 6.192086,
+     "text": "Intermède ! Vrai ou faux : Radar veut dire radio detecting and rotating.",
+     "words": [
+      [
+       "Intermède",
+       0.111,
+       0.517
+      ],
+      [
+       "!",
+       0.932,
+       1.347
+      ],
+      [
+       "Vrai",
+       1.385,
+       1.574
+      ],
+      [
+       "ou",
+       1.649,
+       1.8
+      ],
+      [
+       "faux",
+       1.86,
+       2.102
+      ],
+      [
+       ":",
+       2.404,
+       2.706
+      ],
+      [
+       "Radar",
+       2.793,
+       3.234
+      ],
+      [
+       "veut",
+       3.279,
+       3.46
+      ],
+      [
+       "dire",
+       3.521,
+       3.762
+      ],
+      [
+       "radio",
+       3.863,
+       4.366
+      ],
+      [
+       "detecting",
+       4.426,
+       4.97
+      ],
+      [
+       "and",
+       5.064,
+       5.347
+      ],
+      [
+       "rotating.",
+       5.423,
+       6.177
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/i2-a.mp3",
+     "sec": 1.52229,
+     "text": "Eh non, c'est faux.",
+     "words": [
+      [
+       "Eh",
+       0.139,
+       0.164
+      ],
+      [
+       "non,",
+       0.24,
+       0.541
+      ],
+      [
+       "c'est",
+       0.617,
+       0.843
+      ],
+      [
+       "faux.",
+       0.874,
+       1.523
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-04-acronymes/i2-f.mp3",
+     "sec": 7.246032,
+     "text": "Petit bonus : Il veut dire radio detection and ranging : il envoie des ondes qui rebondissent sur les objets.",
+     "words": [
+      [
+       "Petit",
+       0.125,
+       0.151
+      ],
+      [
+       "bonus",
+       0.226,
+       0.604
+      ],
+      [
+       ":",
+       0.792,
+       0.981
+      ],
+      [
+       "Il",
+       1.031,
+       1.132
+      ],
+      [
+       "veut",
+       1.162,
+       1.283
+      ],
+      [
+       "dire",
+       1.343,
+       1.585
+      ],
+      [
+       "radio",
+       1.71,
+       2.34
+      ],
+      [
+       "detection",
+       2.415,
+       3.094
+      ],
+      [
+       "and",
+       3.17,
+       3.396
+      ],
+      [
+       "ranging",
+       3.472,
+       4
+      ],
+      [
+       ":",
+       4.264,
+       4.528
+      ],
+      [
+       "il",
+       4.578,
+       4.679
+      ],
+      [
+       "envoie",
+       4.755,
+       5.057
+      ],
+      [
+       "des",
+       5.075,
+       5.132
+      ],
+      [
+       "ondes",
+       5.233,
+       5.585
+      ],
+      [
+       "qui",
+       5.623,
+       5.736
+      ],
+      [
+       "rebondissent",
+       5.811,
+       6.566
+      ],
+      [
+       "sur",
+       6.585,
+       6.642
+      ],
+      [
+       "les",
+       6.679,
+       6.792
+      ],
+      [
+       "objets.",
+       6.849,
+       7.245
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel sigle désigne le patron d'une entreprise ?",
+   "choices": [
+    "DRH",
+    "PDG",
+    "CDI"
+   ],
+   "correct": 1,
+   "fact": "Le président dirige le conseil et le directeur gère l'entreprise, mais c'est parfois la même personne.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-04-acronymes/i3-q.mp3",
+     "sec": 6.936009,
+     "text": "Petite pause ! Quel sigle désigne le patron d'une entreprise : DRH, PDG, ou CDI ?",
+     "words": [
+      [
+       "Petite",
+       0.176,
+       0.214
+      ],
+      [
+       "pause",
+       0.277,
+       0.592
+      ],
+      [
+       "!",
+       0.629,
+       0.667
+      ],
+      [
+       "Quel",
+       0.893,
+       1.497
+      ],
+      [
+       "sigle",
+       1.573,
+       1.875
+      ],
+      [
+       "désigne",
+       1.931,
+       2.327
+      ],
+      [
+       "le",
+       2.353,
+       2.403
+      ],
+      [
+       "patron",
+       2.457,
+       2.78
+      ],
+      [
+       "d'une",
+       2.818,
+       2.931
+      ],
+      [
+       "entreprise",
+       2.993,
+       3.61
+      ],
+      [
+       ":",
+       3.875,
+       4.139
+      ],
+      [
+       "DRH,",
+       4.264,
+       4.818
+      ],
+      [
+       "PDG,",
+       5.044,
+       5.724
+      ],
+      [
+       "ou",
+       5.875,
+       6.177
+      ],
+      [
+       "CDI",
+       6.327,
+       6.78
+      ],
+      [
+       "?",
+       6.856,
+       6.931
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-04-acronymes/i3-a.mp3",
+     "sec": 1.740703,
+     "text": "Eh oui : PDG !",
+     "words": [
+      [
+       "Eh",
+       0.139,
+       0.151
+      ],
+      [
+       "oui",
+       0.208,
+       0.377
+      ],
+      [
+       ":",
+       0.566,
+       0.755
+      ],
+      [
+       "PDG",
+       0.88,
+       1.283
+      ],
+      [
+       "!",
+       1.66,
+       1.736
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-04-acronymes/i3-f.mp3",
+     "sec": 7.106372,
+     "text": "Petit bonus : Le président dirige le conseil et le directeur gère l'entreprise, mais c'est parfois la même personne.",
+     "words": [
+      [
+       "Petit",
+       0.125,
+       0.151
+      ],
+      [
+       "bonus",
+       0.239,
+       0.679
+      ],
+      [
+       ":",
+       0.906,
+       1.132
+      ],
+      [
+       "Le",
+       1.158,
+       1.208
+      ],
+      [
+       "président",
+       1.26,
+       1.736
+      ],
+      [
+       "dirige",
+       1.792,
+       2.113
+      ],
+      [
+       "le",
+       2.139,
+       2.189
+      ],
+      [
+       "conseil",
+       2.264,
+       2.792
+      ],
+      [
+       "et",
+       2.893,
+       3.094
+      ],
+      [
+       "le",
+       3.12,
+       3.17
+      ],
+      [
+       "directeur",
+       3.224,
+       3.698
+      ],
+      [
+       "gère",
+       3.811,
+       4.075
+      ],
+      [
+       "l'entreprise,",
+       4.094,
+       5.132
+      ],
+      [
+       "mais",
+       5.162,
+       5.283
+      ],
+      [
+       "c'est",
+       5.321,
+       5.434
+      ],
+      [
+       "parfois",
+       5.472,
+       5.811
+      ],
+      [
+       "la",
+       5.937,
+       6.189
+      ],
+      [
+       "même",
+       6.249,
+       6.491
+      ],
+      [
+       "personne.",
+       6.549,
+       7.094
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 3,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Défie tes proches sur youqwiz.com"
+ },
+ "meta": {
+  "description": "35 questions de ACRONYMES, 4 réponses, une seule bonne. Compte tes points. Niveaux : 11 facile, 9 moyens, 8 difficiles, 7 impossible. Compte tes points et dis ton score en commentaire 👇 Le meilleur score est félicité dès le lendemain 🏆\n\n🎮 Le même quiz, en version jouable : https://youqwiz.com/quiz-du-jour/2026-12-04-acronymes\n🔔 Nouveau quiz tous les jours, active la cloche.\n\n#quiz #acronymes #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n03:31 Niveau moyen\n06:29 Niveau difficile\n09:24 Niveau impossible\n12:10 Ton score\n12:21 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "acronymes",
+   "abréviations",
+   "argot",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Ton niveau ?",
+   "line2": "35 ACRONYMES",
+   "emoji": "💬",
+   "sticker": "5 SECONDES !",
+   "layouts": [
+    1,
+    3
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "La 8e est impossible 😱 35 ACRONYMES & ABRÉVIATIONS : tu les connais ? #Shorts",
+  "shortDescription": "Tu veux la réponse ? Elle est dans la vidéo complète (35 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "99 % ÉCHOUENT",
+   "line": "à la 8e question 😱"
+  },
+  "short2": {
+   "title": "Mode EXPERT activé 🧠🔥 35 ACRONYMES & ABRÉVIATIONS : tu les connais ? #Shorts",
+   "description": "Vidéo complète avec les 35 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "PERSONNE N'Y ARRIVE",
+   "line": "sur les 8 plus dures 🧠"
+  },
+  "short3": {
+   "title": "acronymes : le milieu fait mal 😅 #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (35 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU TIENS ?",
+   "line": "le milieu fait mal 😅"
+  },
+  "social": {
+   "caption": "35 ACRONYMES & ABRÉVIATIONS : tu les connais ? 🧠 Tu tiens combien de questions ? Réponds en commentaire 👇",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "acronymes",
+    "abréviations"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 211.96666666666667,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 389.1333333333333,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 564.8666666666667,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 730.4666666666667,
+    "title": "Ton score"
+   },
+   {
+    "at": 741.6666666666666,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/1dc6cc820acd47d2.mp3",
+   "sec": 2.192313,
+   "text": "Niveau facile. Tranquille pour commencer.",
+   "words": [
+    [
+     "Niveau",
+     0.221,
+     0.289
+    ],
+    [
+     "facile.",
+     0.354,
+     1.044
+    ],
+    [
+     "Tranquille",
+     1.104,
+     1.497
+    ],
+    [
+     "pour",
+     1.542,
+     1.723
+    ],
+    [
+     "commencer.",
+     1.738,
+     2.176
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/74ae1232019170eb.mp3",
+   "sec": 1.949456,
+   "text": "Niveau moyen. Ça se corse !",
+   "words": [
+    [
+     "Niveau",
+     0.117,
+     0.359
+    ],
+    [
+     "moyen.",
+     0.422,
+     0.812
+    ],
+    [
+     "Ça",
+     1.038,
+     1.34
+    ],
+    [
+     "se",
+     1.365,
+     1.415
+    ],
+    [
+     "corse",
+     1.472,
+     1.868
+    ],
+    [
+     "!",
+     1.906,
+     1.944
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ed6a26488dfa87ab.mp3",
+   "sec": 3.107596,
+   "text": "Niveau difficile. Concentration maximale.",
+   "words": [
+    [
+     "Niveau",
+     0.234,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.377,
+     1.434
+    ],
+    [
+     "Concentration",
+     1.481,
+     2.189
+    ],
+    [
+     "maximale.",
+     2.29,
+     3.094
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/978dc0ef4036d7a4.mp3",
+   "sec": 3.086417,
+   "text": "Niveau impossible. Seuls les génies…",
+   "words": [
+    [
+     "Niveau",
+     0.051,
+     0.436
+    ],
+    [
+     "impossible.",
+     0.539,
+     1.832
+    ],
+    [
+     "Seuls",
+     1.92,
+     2.247
+    ],
+    [
+     "les",
+     2.304,
+     2.474
+    ],
+    [
+     "génies…",
+     2.568,
+     3.077
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/ef37813bbe80df17.mp3",
+   "sec": 5.349977,
+   "text": "Compte tes points, écris ton score juste en dessous : le meilleur score est félicité dès demain !",
+   "words": [
+    [
+     "Compte",
+     0.046,
+     0.133
+    ],
+    [
+     "tes",
+     0.171,
+     0.284
+    ],
+    [
+     "points,",
+     0.327,
+     0.812
+    ],
+    [
+     "écris",
+     0.888,
+     1.114
+    ],
+    [
+     "ton",
+     1.152,
+     1.265
+    ],
+    [
+     "score",
+     1.328,
+     1.642
+    ],
+    [
+     "juste",
+     1.692,
+     1.944
+    ],
+    [
+     "en",
+     1.97,
+     2.02
+    ],
+    [
+     "dessous",
+     2.065,
+     2.397
+    ],
+    [
+     ":",
+     2.586,
+     2.774
+    ],
+    [
+     "le",
+     2.824,
+     2.925
+    ],
+    [
+     "meilleur",
+     2.967,
+     3.303
+    ],
+    [
+     "score",
+     3.366,
+     3.68
+    ],
+    [
+     "est",
+     3.774,
+     4.057
+    ],
+    [
+     "félicité",
+     4.083,
+     4.661
+    ],
+    [
+     "dès",
+     4.737,
+     4.963
+    ],
+    [
+     "demain",
+     5.001,
+     5.265
+    ],
+    [
+     "!",
+     5.303,
+     5.34
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/7ee645b26936998d.mp3",
+   "sec": 4.160771,
+   "text": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !",
+   "words": [
+    [
+     "Abonne-toi",
+     0.064,
+     0.461
+    ],
+    [
+     "et",
+     0.511,
+     0.612
+    ],
+    [
+     "active",
+     0.666,
+     0.989
+    ],
+    [
+     "la",
+     1.015,
+     1.065
+    ],
+    [
+     "cloche,",
+     1.121,
+     1.518
+    ],
+    [
+     "pour",
+     1.548,
+     1.669
+    ],
+    [
+     "être",
+     1.729,
+     1.97
+    ],
+    [
+     "prévenu",
+     2.008,
+     2.348
+    ],
+    [
+     "gratuitement",
+     2.406,
+     3.102
+    ],
+    [
+     "du",
+     3.152,
+     3.253
+    ],
+    [
+     "prochain",
+     3.31,
+     3.631
+    ],
+    [
+     "quiz",
+     3.721,
+     4.084
+    ],
+    [
+     "!",
+     4.121,
+     4.159
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/d40eeb5c30cabbde.mp3",
+   "sec": 3.446077,
+   "text": "Merci d'avoir joué. Le prochain quiz arrive demain à la même heure.",
+   "words": [
+    [
+     "Merci",
+     0.157,
+     0.231
+    ],
+    [
+     "d'avoir",
+     0.25,
+     0.495
+    ],
+    [
+     "joué.",
+     0.533,
+     0.797
+    ],
+    [
+     "Le",
+     0.922,
+     1.174
+    ],
+    [
+     "prochain",
+     1.212,
+     1.476
+    ],
+    [
+     "quiz",
+     1.567,
+     1.929
+    ],
+    [
+     "arrive",
+     1.983,
+     2.306
+    ],
+    [
+     "demain",
+     2.344,
+     2.608
+    ],
+    [
+     "à",
+     2.722,
+     2.835
+    ],
+    [
+     "la",
+     2.885,
+     2.986
+    ],
+    [
+     "même",
+     3.016,
+     3.137
+    ],
+    [
+     "heure.",
+     3.174,
+     3.438
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/4eebf4c192667d60.mp3",
+   "sec": 3.843175,
+   "text": "Content de te revoir sur YouQwiz ! Appelle la famille, on joue ensemble !",
+   "words": [
+    [
+     "Content",
+     0.228,
+     0.281
+    ],
+    [
+     "de",
+     0.306,
+     0.356
+    ],
+    [
+     "te",
+     0.406,
+     0.507
+    ],
+    [
+     "revoir",
+     0.557,
+     0.884
+    ],
+    [
+     "sur",
+     0.903,
+     0.96
+    ],
+    [
+     "YouQwiz",
+     1.035,
+     1.564
+    ],
+    [
+     "!",
+     1.752,
+     1.941
+    ],
+    [
+     "Appelle",
+     1.979,
+     2.167
+    ],
+    [
+     "la",
+     2.217,
+     2.318
+    ],
+    [
+     "famille,",
+     2.356,
+     2.847
+    ],
+    [
+     "on",
+     2.897,
+     2.998
+    ],
+    [
+     "joue",
+     3.054,
+     3.488
+    ],
+    [
+     "ensemble",
+     3.517,
+     3.752
+    ],
+    [
+     "!",
+     3.79,
+     3.828
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-04-acronymes/intro.mp3",
+   "sec": 3.561497,
+   "text": "35 Acronymes & Abréviations : tu les connais  ! À toi de jouer !",
+   "words": [
+    [
+     "35",
+     0.075,
+     0.453
+    ],
+    [
+     "Acronymes",
+     0.503,
+     0.943
+    ],
+    [
+     "&",
+     0.962,
+     0.981
+    ],
+    [
+     "Abréviations",
+     1.019,
+     1.66
+    ],
+    [
+     ":",
+     1.811,
+     1.962
+    ],
+    [
+     "tu",
+     1.988,
+     2.038
+    ],
+    [
+     "les",
+     2.075,
+     2.189
+    ],
+    [
+     "connais",
+     2.234,
+     2.491
+    ],
+    [
+     "!",
+     2.774,
+     2.868
+    ],
+    [
+     "À",
+     2.906,
+     2.943
+    ],
+    [
+     "toi",
+     3,
+     3.17
+    ],
+    [
+     "de",
+     3.195,
+     3.245
+    ],
+    [
+     "jouer",
+     3.271,
+     3.396
+    ],
+    [
+     "!",
+     3.472,
+     3.547
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/07c981a38a4e4ced.mp3",
+   "sec": 4.710703,
+   "text": "Qui est le plus cultivé de ta bande ? Lance le quiz du jour sur youqwiz point com.",
+   "words": [
+    [
+     "Qui",
+     0.077,
+     0.1
+    ],
+    [
+     "est",
+     0.157,
+     0.326
+    ],
+    [
+     "le",
+     0.376,
+     0.477
+    ],
+    [
+     "plus",
+     0.523,
+     0.704
+    ],
+    [
+     "cultivé",
+     0.758,
+     1.157
+    ],
+    [
+     "de",
+     1.207,
+     1.308
+    ],
+    [
+     "ta",
+     1.333,
+     1.383
+    ],
+    [
+     "bande",
+     1.446,
+     1.76
+    ],
+    [
+     "?",
+     1.949,
+     2.138
+    ],
+    [
+     "Lance",
+     2.201,
+     2.515
+    ],
+    [
+     "le",
+     2.565,
+     2.666
+    ],
+    [
+     "quiz",
+     2.726,
+     2.968
+    ],
+    [
+     "du",
+     2.993,
+     3.043
+    ],
+    [
+     "jour",
+     3.104,
+     3.345
+    ],
+    [
+     "sur",
+     3.421,
+     3.647
+    ],
+    [
+     "youqwiz",
+     3.704,
+     4.175
+    ],
+    [
+     "point",
+     4.188,
+     4.251
+    ],
+    [
+     "com.",
+     4.345,
+     4.704
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/c41e7f0ef97df384.mp3",
+   "sec": 5.895624,
+   "text": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !",
+   "words": [
+    [
+     "Envie",
+     0.128,
+     0.226
+    ],
+    [
+     "de",
+     0.252,
+     0.302
+    ],
+    [
+     "continuer",
+     0.345,
+     0.755
+    ],
+    [
+     "?",
+     1.019,
+     1.283
+    ],
+    [
+     "Clique",
+     1.321,
+     1.585
+    ],
+    [
+     "sur",
+     1.642,
+     1.811
+    ],
+    [
+     "une",
+     1.868,
+     2.038
+    ],
+    [
+     "vidéo",
+     2.113,
+     2.491
+    ],
+    [
+     "pour",
+     2.521,
+     2.642
+    ],
+    [
+     "ton",
+     2.698,
+     2.868
+    ],
+    [
+     "prochain",
+     2.925,
+     3.245
+    ],
+    [
+     "quiz,",
+     3.321,
+     4
+    ],
+    [
+     "ou",
+     4.025,
+     4.075
+    ],
+    [
+     "abonne-toi",
+     4.176,
+     4.755
+    ],
+    [
+     "pour",
+     4.83,
+     5.132
+    ],
+    [
+     "celui",
+     5.182,
+     5.434
+    ],
+    [
+     "de",
+     5.459,
+     5.509
+    ],
+    [
+     "demain",
+     5.566,
+     5.811
+    ],
+    [
+     "!",
+     5.849,
+     5.887
+    ]
+   ]
+  }
+ }
+}
