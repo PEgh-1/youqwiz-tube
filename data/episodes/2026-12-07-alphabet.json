@@ -1,0 +1,7150 @@
+{
+ "id": "2026-12-07-alphabet",
+ "pillar": "devine",
+ "template": "DevineEn3s",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 3,
+ "style": {
+  "pattern": "confetti",
+  "timer": "digits",
+  "reveal": "zoom",
+  "card": "tilt",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Échauffe tes neurones, c'est parti !",
+   "voice": "Content de te revoir sur YouQwiz ! Échauffe tes neurones, c'est parti !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🔥 Garde ta série le plus longtemps possible",
+  "subscribe": {
+   "title": "Un quiz par jour, gratuit",
+   "sub": "abonne-toi pour ne pas rater le prochain 🔔",
+   "voice": "Un quiz par jour, gratuit. Abonne-toi pour ne pas rater le prochain."
+  },
+  "levels": {
+   "facile": {
+    "card": "Premier niveau, zéro pression 🙂",
+    "voice": "Premier niveau, zéro pression. On démarre."
+   },
+   "moyen": {
+    "card": "Là, il faut réfléchir 🤔",
+    "voice": "Niveau moyen. Là, il faut réfléchir un peu."
+   },
+   "difficile": {
+    "card": "Respect si tu continues 🔥",
+    "voice": "Niveau difficile. Respect si tu continues sans faute."
+   },
+   "impossible": {
+    "card": "Seuls les génies 🧠",
+    "voice": "Niveau impossible. Seuls les génies…"
+   }
+  },
+  "scoreVoice": "Alors, combien de points ? Écris ton score en commentaire, le meilleur est félicité dès demain !",
+  "outro": {
+   "title": "Partage à quelqu'un qui doit faire mieux 😏",
+   "voice": "Partage cette vidéo à quelqu'un qui pense faire mieux que toi. On verra."
+  },
+  "packshot": {
+   "headline": "Teste tes amis : qui te connaît VRAIMENT ?",
+   "sub": "ton quiz perso en 2 minutes, gratuit 🎁",
+   "cta": "👉 youqwiz.com",
+   "voice": "Teste tes amis : qui te connaît vraiment ? Crée ton quiz perso en deux minutes, gratuit, sur youqwiz point com."
+  },
+  "rule": "Un mot de la catégorie qui commence par la lettre 🔤 avant la fin du chrono ⭐",
+  "ruleVoice": "Trouve un mot de la catégorie qui commence par la lettre, avant la fin du chrono !",
+  "nextQuizVoice": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !"
+ },
+ "title": "Nomme 51 MOTS qui commencent par… 🔤🧠⏱️ 99 % échouent au dernier niveau",
+ "question": "Nomme {cat} qui commence par…",
+ "intro": {
+  "hook": "Nomme 51 MOTS qui commencent par…",
+  "sub": "5 secondes par question, sans pause ⏱️"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "T",
+    "category": "un prénom"
+   },
+   "answer": "Thomas, Théo, Thierry, Tiphaine, Théodore",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a804c89e08e11cc9.mp3",
+     "sec": 2.348844,
+     "text": "Première question, montre-moi ce que tu vaux !",
+     "words": [
+      [
+       "Première",
+       0.126,
+       0.226
+      ],
+      [
+       "question,",
+       0.268,
+       1.057
+      ],
+      [
+       "montre-moi",
+       1.102,
+       1.585
+      ],
+      [
+       "ce",
+       1.635,
+       1.736
+      ],
+      [
+       "que",
+       1.755,
+       1.811
+      ],
+      [
+       "tu",
+       1.887,
+       2.038
+      ],
+      [
+       "vaux",
+       2.088,
+       2.264
+      ],
+      [
+       "!",
+       2.302,
+       2.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/0-a.mp3",
+     "sec": 4.439456,
+     "text": "Bravo si tu as dit Thomas, Théo, Thierry, Tiphaine, Théodore.",
+     "words": [
+      [
+       "Bravo",
+       0.293,
+       0.356
+      ],
+      [
+       "si",
+       0.431,
+       0.582
+      ],
+      [
+       "tu",
+       0.632,
+       0.733
+      ],
+      [
+       "as",
+       0.783,
+       0.884
+      ],
+      [
+       "dit",
+       0.922,
+       1.035
+      ],
+      [
+       "Thomas,",
+       1.121,
+       1.714
+      ],
+      [
+       "Théo,",
+       1.79,
+       2.319
+      ],
+      [
+       "Thierry,",
+       2.393,
+       3.073
+      ],
+      [
+       "Tiphaine,",
+       3.11,
+       3.827
+      ],
+      [
+       "Théodore.",
+       3.853,
+       4.431
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "M",
+    "category": "un animal"
+   },
+   "answer": "Mouton, Mouche, Moineau, Morse",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/d0f0b499390ba8f3.mp3",
+     "sec": 2.499705,
+     "text": "Nomme un animal qui commence par la lettre M.",
+     "words": [
+      [
+       "Nomme",
+       0.193,
+       0.297
+      ],
+      [
+       "un",
+       0.322,
+       0.372
+      ],
+      [
+       "animal",
+       0.438,
+       0.825
+      ],
+      [
+       "qui",
+       0.863,
+       0.976
+      ],
+      [
+       "commence",
+       1.018,
+       1.354
+      ],
+      [
+       "par",
+       1.391,
+       1.505
+      ],
+      [
+       "la",
+       1.555,
+       1.655
+      ],
+      [
+       "lettre",
+       1.688,
+       1.882
+      ],
+      [
+       "M.",
+       2.146,
+       2.486
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/1-a.mp3",
+     "sec": 2.639433,
+     "text": "Mouton, Mouche, Moineau, Morse !",
+     "words": [
+      [
+       "Mouton,",
+       0.055,
+       0.591
+      ],
+      [
+       "Mouche,",
+       0.667,
+       1.233
+      ],
+      [
+       "Moineau,",
+       1.27,
+       2.138
+      ],
+      [
+       "Morse",
+       2.195,
+       2.478
+      ],
+      [
+       "!",
+       2.553,
+       2.629
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "S",
+    "category": "un métier"
+   },
+   "answer": "Serveur, Secrétaire, Soudeur, Sculpteur, Sage-femme",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/bd821a1560d6caf3.mp3",
+     "sec": 1.659456,
+     "text": "Un métier, lettre S.",
+     "words": [
+      [
+       "Un",
+       0.05,
+       0.06
+      ],
+      [
+       "métier,",
+       0.117,
+       0.739
+      ],
+      [
+       "lettre",
+       0.771,
+       0.966
+      ],
+      [
+       "S.",
+       1.23,
+       1.645
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/2-a.mp3",
+     "sec": 6.030862,
+     "text": "Réponse : Serveur, Secrétaire, Soudeur, Sculpteur, Sage-femme.",
+     "words": [
+      [
+       "Réponse",
+       0.12,
+       0.51
+      ],
+      [
+       ":",
+       0.699,
+       0.887
+      ],
+      [
+       "Serveur,",
+       0.951,
+       1.491
+      ],
+      [
+       "Secrétaire,",
+       1.585,
+       2.548
+      ],
+      [
+       "Soudeur,",
+       2.623,
+       3.529
+      ],
+      [
+       "Sculpteur,",
+       3.572,
+       4.51
+      ],
+      [
+       "Sage-femme.",
+       4.57,
+       6.019
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "A",
+    "category": "une ville de France"
+   },
+   "answer": "Amiens, Angers, Annecy, Avignon, Arras",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/28d201836f6a338f.mp3",
+     "sec": 2.111633,
+     "text": "Une ville de France, lettre A.",
+     "words": [
+      [
+       "Une",
+       0.116,
+       0.138
+      ],
+      [
+       "ville",
+       0.188,
+       0.44
+      ],
+      [
+       "de",
+       0.49,
+       0.591
+      ],
+      [
+       "France,",
+       0.667,
+       1.421
+      ],
+      [
+       "lettre",
+       1.465,
+       1.723
+      ],
+      [
+       "A.",
+       1.874,
+       2.101
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/3-a.mp3",
+     "sec": 4.403651,
+     "text": "Bravo si tu as dit Amiens, Angers, Annecy, Avignon, Arras.",
+     "words": [
+      [
+       "Bravo",
+       0.368,
+       0.462
+      ],
+      [
+       "si",
+       0.512,
+       0.613
+      ],
+      [
+       "tu",
+       0.663,
+       0.764
+      ],
+      [
+       "as",
+       0.79,
+       0.84
+      ],
+      [
+       "dit",
+       0.896,
+       1.066
+      ],
+      [
+       "Amiens,",
+       1.191,
+       1.821
+      ],
+      [
+       "Angers,",
+       1.877,
+       2.349
+      ],
+      [
+       "Annecy,",
+       2.387,
+       3.028
+      ],
+      [
+       "Avignon,",
+       3.104,
+       3.783
+      ],
+      [
+       "Arras.",
+       3.84,
+       4.387
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "L",
+    "category": "un objet de la maison"
+   },
+   "answer": "Lit, Lampe, Lavabo, Lave-linge, Lunettes",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/b5a4b685db71db18.mp3",
+     "sec": 2.203333,
+     "text": "Un objet de la maison, lettre L.",
+     "words": [
+      [
+       "Un",
+       0.131,
+       0.151
+      ],
+      [
+       "objet",
+       0.214,
+       0.528
+      ],
+      [
+       "de",
+       0.554,
+       0.604
+      ],
+      [
+       "la",
+       0.629,
+       0.679
+      ],
+      [
+       "maison,",
+       0.733,
+       1.283
+      ],
+      [
+       "lettre",
+       1.337,
+       1.66
+      ],
+      [
+       "L.",
+       1.887,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/4-a.mp3",
+     "sec": 5.297891,
+     "text": "Bravo si tu as dit Lit, Lampe, Lavabo, Lave-linge, Lunettes.",
+     "words": [
+      [
+       "Bravo",
+       0.252,
+       0.302
+      ],
+      [
+       "si",
+       0.377,
+       0.528
+      ],
+      [
+       "tu",
+       0.578,
+       0.679
+      ],
+      [
+       "as",
+       0.729,
+       0.83
+      ],
+      [
+       "dit",
+       0.868,
+       0.981
+      ],
+      [
+       "Lit,",
+       1.094,
+       1.509
+      ],
+      [
+       "Lampe,",
+       1.642,
+       2.453
+      ],
+      [
+       "Lavabo,",
+       2.5,
+       3.132
+      ],
+      [
+       "Lave-linge,",
+       3.226,
+       4.151
+      ],
+      [
+       "Lunettes.",
+       4.208,
+       5.283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "P",
+    "category": "un animal"
+   },
+   "answer": "Poule, Poisson, Panda, Pingouin, Perroquet",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/9b4a8312df0429a0.mp3",
+     "sec": 2.347687,
+     "text": "Nomme un animal qui commence par la lettre P.",
+     "words": [
+      [
+       "Nomme",
+       0.128,
+       0.226
+      ],
+      [
+       "un",
+       0.252,
+       0.302
+      ],
+      [
+       "animal",
+       0.367,
+       0.755
+      ],
+      [
+       "qui",
+       0.811,
+       0.981
+      ],
+      [
+       "commence",
+       1.031,
+       1.434
+      ],
+      [
+       "par",
+       1.472,
+       1.585
+      ],
+      [
+       "la",
+       1.61,
+       1.66
+      ],
+      [
+       "lettre",
+       1.704,
+       1.962
+      ],
+      [
+       "P.",
+       2.113,
+       2.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/5-a.mp3",
+     "sec": 4.055692,
+     "text": "Eh oui, Poule, Poisson, Panda, Pingouin, Perroquet !",
+     "words": [
+      [
+       "Eh",
+       0.103,
+       0.123
+      ],
+      [
+       "oui,",
+       0.179,
+       0.424
+      ],
+      [
+       "Poule,",
+       0.556,
+       1.104
+      ],
+      [
+       "Poisson,",
+       1.205,
+       2.047
+      ],
+      [
+       "Panda,",
+       2.091,
+       2.312
+      ],
+      [
+       "Pingouin,",
+       2.387,
+       3.028
+      ],
+      [
+       "Perroquet",
+       3.056,
+       3.519
+      ],
+      [
+       "!",
+       3.783,
+       4.047
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "M",
+    "category": "un métier"
+   },
+   "answer": "Maçon, Médecin, Mécanicien, Musicien, Marin",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7220f6520c1b2a2b.mp3",
+     "sec": 1.875329,
+     "text": "Un métier, lettre M.",
+     "words": [
+      [
+       "Un",
+       0.041,
+       0.051
+      ],
+      [
+       "métier,",
+       0.146,
+       0.881
+      ],
+      [
+       "lettre",
+       0.925,
+       1.183
+      ],
+      [
+       "M.",
+       1.447,
+       1.863
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/6-a.mp3",
+     "sec": 3.80898,
+     "text": "Eh oui, Maçon, Médecin, Mécanicien, Musicien, Marin !",
+     "words": [
+      [
+       "Eh",
+       0.081,
+       0.1
+      ],
+      [
+       "oui,",
+       0.157,
+       0.478
+      ],
+      [
+       "Maçon,",
+       0.553,
+       1.006
+      ],
+      [
+       "Médecin,",
+       1.107,
+       1.61
+      ],
+      [
+       "Mécanicien,",
+       1.66,
+       2.364
+      ],
+      [
+       "Musicien,",
+       2.44,
+       3.195
+      ],
+      [
+       "Marin",
+       3.27,
+       3.647
+      ],
+      [
+       "!",
+       3.723,
+       3.798
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "B",
+    "category": "un animal"
+   },
+   "answer": "Baleine, Bœuf, Biche, Buffle, Brebis",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/f85016073e5f743f.mp3",
+     "sec": 2.007506,
+     "text": "Un animal, lettre B.",
+     "words": [
+      [
+       "Un",
+       0.15,
+       0.188
+      ],
+      [
+       "animal,",
+       0.296,
+       1.282
+      ],
+      [
+       "lettre",
+       1.331,
+       1.622
+      ],
+      [
+       "B.",
+       1.773,
+       1.999
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/7-a.mp3",
+     "sec": 4.632358,
+     "text": "Bravo si tu as dit Baleine, Bœuf, Biche, Buffle, Brebis.",
+     "words": [
+      [
+       "Bravo",
+       0.318,
+       0.396
+      ],
+      [
+       "si",
+       0.446,
+       0.547
+      ],
+      [
+       "tu",
+       0.597,
+       0.698
+      ],
+      [
+       "as",
+       0.748,
+       0.849
+      ],
+      [
+       "dit",
+       0.886,
+       1
+      ],
+      [
+       "Baleine,",
+       1.075,
+       1.792
+      ],
+      [
+       "Bœuf,",
+       1.886,
+       2.547
+      ],
+      [
+       "Biche,",
+       2.641,
+       3.113
+      ],
+      [
+       "Buffle,",
+       3.302,
+       4.132
+      ],
+      [
+       "Brebis.",
+       4.198,
+       4.622
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "B",
+    "category": "un pays"
+   },
+   "answer": "Belgique, Brésil, Bolivie, Bulgarie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/8568f373dbdef87e.mp3",
+     "sec": 1.664014,
+     "text": "Un pays, lettre B.",
+     "words": [
+      [
+       "Un",
+       0.131,
+       0.151
+      ],
+      [
+       "pays,",
+       0.226,
+       0.604
+      ],
+      [
+       "lettre",
+       0.69,
+       1.208
+      ],
+      [
+       "B.",
+       1.358,
+       1.66
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/8-a.mp3",
+     "sec": 3.681927,
+     "text": "Bravo si tu as dit Belgique, Brésil, Bolivie, Bulgarie.",
+     "words": [
+      [
+       "Bravo",
+       0.297,
+       0.36
+      ],
+      [
+       "si",
+       0.41,
+       0.511
+      ],
+      [
+       "tu",
+       0.561,
+       0.662
+      ],
+      [
+       "as",
+       0.687,
+       0.737
+      ],
+      [
+       "dit",
+       0.775,
+       0.888
+      ],
+      [
+       "Belgique,",
+       0.964,
+       1.568
+      ],
+      [
+       "Brésil,",
+       1.643,
+       2.398
+      ],
+      [
+       "Bolivie,",
+       2.435,
+       3.077
+      ],
+      [
+       "Bulgarie.",
+       3.134,
+       3.681
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "T",
+    "category": "un objet de la maison"
+   },
+   "answer": "Table, Tapis, Tabouret, Télévision, Tiroir",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/04f41301031808fb.mp3",
+     "sec": 2.341905,
+     "text": "Question 10. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.248,
+       0.302
+      ],
+      [
+       "10.",
+       0.453,
+       0.755
+      ],
+      [
+       "Ta",
+       0.931,
+       1.283
+      ],
+      [
+       "série",
+       1.346,
+       1.66
+      ],
+      [
+       "tient",
+       1.736,
+       1.962
+      ],
+      [
+       "toujours",
+       1.996,
+       2.264
+      ],
+      [
+       "?",
+       2.302,
+       2.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/9-a.mp3",
+     "sec": 3.467937,
+     "text": "C'est Table, Tapis, Tabouret, Télévision, Tiroir.",
+     "words": [
+      [
+       "C'est",
+       0.055,
+       0.214
+      ],
+      [
+       "Table,",
+       0.277,
+       0.667
+      ],
+      [
+       "Tapis,",
+       0.78,
+       1.27
+      ],
+      [
+       "Tabouret,",
+       1.346,
+       2.025
+      ],
+      [
+       "Télévision,",
+       2.085,
+       2.704
+      ],
+      [
+       "Tiroir.",
+       2.78,
+       3.459
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "A",
+    "category": "un prénom"
+   },
+   "answer": "Alice, Antoine, Anna, Alexandre, Amélie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/26e022ba14e52788.mp3",
+     "sec": 2.493129,
+     "text": "Nomme un prénom qui commence par la lettre A.",
+     "words": [
+      [
+       "Nomme",
+       0.128,
+       0.226
+      ],
+      [
+       "un",
+       0.276,
+       0.377
+      ],
+      [
+       "prénom",
+       0.427,
+       0.83
+      ],
+      [
+       "qui",
+       0.887,
+       1.057
+      ],
+      [
+       "commence",
+       1.115,
+       1.585
+      ],
+      [
+       "par",
+       1.623,
+       1.736
+      ],
+      [
+       "la",
+       1.761,
+       1.811
+      ],
+      [
+       "lettre",
+       1.855,
+       2.113
+      ],
+      [
+       "A.",
+       2.302,
+       2.491
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/10-a.mp3",
+     "sec": 3.46576,
+     "text": "Eh oui, Alice, Antoine, Anna, Alexandre, Amélie !",
+     "words": [
+      [
+       "Eh",
+       0.118,
+       0.144
+      ],
+      [
+       "oui,",
+       0.2,
+       0.445
+      ],
+      [
+       "Alice,",
+       0.533,
+       1.276
+      ],
+      [
+       "Antoine,",
+       1.313,
+       1.653
+      ],
+      [
+       "Anna,",
+       1.744,
+       2.181
+      ],
+      [
+       "Alexandre,",
+       2.242,
+       2.936
+      ],
+      [
+       "Amélie",
+       2.986,
+       3.389
+      ],
+      [
+       "!",
+       3.427,
+       3.464
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "T",
+    "category": "un animal"
+   },
+   "answer": "Tigre, Tortue, Taureau, Toucan, Taupe",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7809b023c5042b26.mp3",
+     "sec": 2.55263,
+     "text": "Nomme un animal qui commence par la lettre T.",
+     "words": [
+      [
+       "Nomme",
+       0.167,
+       0.276
+      ],
+      [
+       "un",
+       0.301,
+       0.351
+      ],
+      [
+       "animal",
+       0.417,
+       0.804
+      ],
+      [
+       "qui",
+       0.861,
+       1.031
+      ],
+      [
+       "commence",
+       1.081,
+       1.483
+      ],
+      [
+       "par",
+       1.521,
+       1.634
+      ],
+      [
+       "la",
+       1.66,
+       1.71
+      ],
+      [
+       "lettre",
+       1.753,
+       2.012
+      ],
+      [
+       "T.",
+       2.2,
+       2.54
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/11-a.mp3",
+     "sec": 4.077438,
+     "text": "Réponse : Tigre, Tortue, Taureau, Toucan, Taupe.",
+     "words": [
+      [
+       "Réponse",
+       0.126,
+       0.523
+      ],
+      [
+       ":",
+       0.75,
+       0.976
+      ],
+      [
+       "Tigre,",
+       1.033,
+       1.429
+      ],
+      [
+       "Tortue,",
+       1.519,
+       2.221
+      ],
+      [
+       "Taureau,",
+       2.284,
+       2.712
+      ],
+      [
+       "Toucan,",
+       2.806,
+       3.316
+      ],
+      [
+       "Taupe.",
+       3.429,
+       4.07
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "B",
+    "category": "un objet de la maison"
+   },
+   "answer": "Balai, Bougie, Bol, Baignoire",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/b8589529e86f4071.mp3",
+     "sec": 3.250499,
+     "text": "Nomme un objet de la maison qui commence par la lettre B.",
+     "words": [
+      [
+       "Nomme",
+       0.192,
+       0.302
+      ],
+      [
+       "un",
+       0.427,
+       0.679
+      ],
+      [
+       "objet",
+       0.742,
+       1.057
+      ],
+      [
+       "de",
+       1.082,
+       1.132
+      ],
+      [
+       "la",
+       1.158,
+       1.208
+      ],
+      [
+       "maison",
+       1.261,
+       1.585
+      ],
+      [
+       "qui",
+       1.642,
+       1.811
+      ],
+      [
+       "commence",
+       1.861,
+       2.264
+      ],
+      [
+       "par",
+       2.302,
+       2.415
+      ],
+      [
+       "la",
+       2.441,
+       2.491
+      ],
+      [
+       "lettre",
+       2.534,
+       2.792
+      ],
+      [
+       "B.",
+       2.981,
+       3.245
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/12-a.mp3",
+     "sec": 4.073537,
+     "text": "Bravo si tu as dit Balai, Bougie, Bol, Baignoire.",
+     "words": [
+      [
+       "Bravo",
+       0.371,
+       0.446
+      ],
+      [
+       "si",
+       0.522,
+       0.673
+      ],
+      [
+       "tu",
+       0.748,
+       0.899
+      ],
+      [
+       "as",
+       0.925,
+       0.975
+      ],
+      [
+       "dit",
+       1.031,
+       1.201
+      ],
+      [
+       "Balai,",
+       1.276,
+       1.729
+      ],
+      [
+       "Bougie,",
+       1.843,
+       2.484
+      ],
+      [
+       "Bol,",
+       2.654,
+       3.352
+      ],
+      [
+       "Baignoire.",
+       3.446,
+       4.069
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "L",
+    "category": "une ville de France"
+   },
+   "answer": "Lille, Lyon, Limoges, Le Havre, Lens",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/db6f2f4f2f70cf9e.mp3",
+     "sec": 3.104853,
+     "text": "Nomme une ville de France qui commence par la lettre L.",
+     "words": [
+      [
+       "Nomme",
+       0.124,
+       0.222
+      ],
+      [
+       "une",
+       0.26,
+       0.373
+      ],
+      [
+       "ville",
+       0.411,
+       0.6
+      ],
+      [
+       "de",
+       0.625,
+       0.675
+      ],
+      [
+       "France",
+       0.751,
+       1.203
+      ],
+      [
+       "qui",
+       1.26,
+       1.43
+      ],
+      [
+       "commence",
+       1.48,
+       1.883
+      ],
+      [
+       "par",
+       1.92,
+       2.034
+      ],
+      [
+       "la",
+       2.059,
+       2.109
+      ],
+      [
+       "lettre",
+       2.152,
+       2.411
+      ],
+      [
+       "L.",
+       2.713,
+       3.09
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/13-a.mp3",
+     "sec": 3.461383,
+     "text": "Eh oui, Lille, Lyon, Limoges, Le Havre, Lens !",
+     "words": [
+      [
+       "Eh",
+       0.11,
+       0.123
+      ],
+      [
+       "oui,",
+       0.179,
+       0.802
+      ],
+      [
+       "Lille,",
+       0.877,
+       1.255
+      ],
+      [
+       "Lyon,",
+       1.315,
+       1.632
+      ],
+      [
+       "Limoges,",
+       1.708,
+       2.237
+      ],
+      [
+       "Le",
+       2.311,
+       2.462
+      ],
+      [
+       "Havre,",
+       2.519,
+       2.915
+      ],
+      [
+       "Lens",
+       3.006,
+       3.368
+      ],
+      [
+       "!",
+       3.406,
+       3.443
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "P",
+    "category": "un pays"
+   },
+   "answer": "Portugal, Pologne, Pérou, Pays-Bas, Paraguay",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/787ac1ee730446c0.mp3",
+     "sec": 1.583129,
+     "text": "Un pays, lettre P.",
+     "words": [
+      [
+       "Un",
+       0.065,
+       0.075
+      ],
+      [
+       "pays,",
+       0.151,
+       0.528
+      ],
+      [
+       "lettre",
+       0.614,
+       1.132
+      ],
+      [
+       "P.",
+       1.283,
+       1.585
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/14-a.mp3",
+     "sec": 3.557823,
+     "text": "C'est Portugal, Pologne, Pérou, Pays-Bas, Paraguay.",
+     "words": [
+      [
+       "C'est",
+       0.068,
+       0.151
+      ],
+      [
+       "Portugal,",
+       0.235,
+       1.057
+      ],
+      [
+       "Pologne,",
+       1.094,
+       1.736
+      ],
+      [
+       "Pérou,",
+       1.786,
+       2.264
+      ],
+      [
+       "Pays-Bas,",
+       2.309,
+       2.943
+      ],
+      [
+       "Paraguay.",
+       2.981,
+       3.547
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "B",
+    "category": "un prénom"
+   },
+   "answer": "Baptiste, Brigitte, Benjamin, Béatrice, Bruno",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/da8579247f981bf1.mp3",
+     "sec": 1.653356,
+     "text": "Un prénom, lettre B.",
+     "words": [
+      [
+       "Un",
+       0.053,
+       0.063
+      ],
+      [
+       "prénom,",
+       0.139,
+       0.893
+      ],
+      [
+       "lettre",
+       0.937,
+       1.195
+      ],
+      [
+       "B.",
+       1.346,
+       1.648
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/15-a.mp3",
+     "sec": 3.386372,
+     "text": "Baptiste, Brigitte, Benjamin, Béatrice, Bruno !",
+     "words": [
+      [
+       "Baptiste,",
+       0.234,
+       0.66
+      ],
+      [
+       "Brigitte,",
+       0.71,
+       1.415
+      ],
+      [
+       "Benjamin,",
+       1.482,
+       2.094
+      ],
+      [
+       "Béatrice,",
+       2.132,
+       2.849
+      ],
+      [
+       "Bruno",
+       2.924,
+       3.301
+      ],
+      [
+       "!",
+       3.339,
+       3.377
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "C",
+    "category": "un objet de la maison"
+   },
+   "answer": "Canapé, Chaise, Couteau, Cuillère",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/9a2025a212bbdcb0.mp3",
+     "sec": 1.912902,
+     "text": "Un objet de la maison, lettre C.",
+     "words": [
+      [
+       "Un",
+       0.017,
+       0.168
+      ],
+      [
+       "objet",
+       0.218,
+       0.47
+      ],
+      [
+       "de",
+       0.52,
+       0.621
+      ],
+      [
+       "la",
+       0.646,
+       0.696
+      ],
+      [
+       "maison,",
+       0.74,
+       1.225
+      ],
+      [
+       "lettre",
+       1.268,
+       1.526
+      ],
+      [
+       "C.",
+       1.677,
+       1.904
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/16-a.mp3",
+     "sec": 4.454036,
+     "text": "Bravo si tu as dit Canapé, Chaise, Couteau, Cuillère.",
+     "words": [
+      [
+       "Bravo",
+       0.311,
+       0.375
+      ],
+      [
+       "si",
+       0.45,
+       0.601
+      ],
+      [
+       "tu",
+       0.651,
+       0.752
+      ],
+      [
+       "as",
+       0.777,
+       0.827
+      ],
+      [
+       "dit",
+       0.903,
+       1.129
+      ],
+      [
+       "Canapé,",
+       1.224,
+       1.959
+      ],
+      [
+       "Chaise,",
+       2.085,
+       2.903
+      ],
+      [
+       "Couteau,",
+       2.997,
+       3.469
+      ],
+      [
+       "Cuillère.",
+       3.645,
+       4.45
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "S",
+    "category": "un objet de la maison"
+   },
+   "answer": "Savon, Serviette, Sofa, Seau, Sèche-linge",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/708a37bfa385581f.mp3",
+     "sec": 2.035601,
+     "text": "Un objet de la maison, lettre S.",
+     "words": [
+      [
+       "Un",
+       0.117,
+       0.136
+      ],
+      [
+       "objet",
+       0.186,
+       0.438
+      ],
+      [
+       "de",
+       0.464,
+       0.514
+      ],
+      [
+       "la",
+       0.564,
+       0.665
+      ],
+      [
+       "maison,",
+       0.708,
+       1.193
+      ],
+      [
+       "lettre",
+       1.236,
+       1.495
+      ],
+      [
+       "S.",
+       1.721,
+       2.023
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/17-a.mp3",
+     "sec": 3.177256,
+     "text": "C'est Savon, Serviette, Sofa, Seau, Sèche-linge.",
+     "words": [
+      [
+       "C'est",
+       0.11,
+       0.147
+      ],
+      [
+       "Savon,",
+       0.223,
+       0.676
+      ],
+      [
+       "Serviette,",
+       0.736,
+       1.355
+      ],
+      [
+       "Sofa,",
+       1.43,
+       1.959
+      ],
+      [
+       "Seau,",
+       2.009,
+       2.411
+      ],
+      [
+       "Sèche-linge.",
+       2.487,
+       3.166
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "C",
+    "category": "un animal"
+   },
+   "answer": "Chat, Chien, Cheval, Canard, Cochon",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/234f64776f4e4e1a.mp3",
+     "sec": 2.420363,
+     "text": "Nomme un animal qui commence par la lettre C.",
+     "words": [
+      [
+       "Nomme",
+       0.128,
+       0.226
+      ],
+      [
+       "un",
+       0.252,
+       0.302
+      ],
+      [
+       "animal",
+       0.367,
+       0.755
+      ],
+      [
+       "qui",
+       0.811,
+       0.981
+      ],
+      [
+       "commence",
+       1.023,
+       1.358
+      ],
+      [
+       "par",
+       1.377,
+       1.434
+      ],
+      [
+       "la",
+       1.459,
+       1.509
+      ],
+      [
+       "lettre",
+       1.563,
+       1.887
+      ],
+      [
+       "C.",
+       2.075,
+       2.415
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/18-a.mp3",
+     "sec": 3.174807,
+     "text": "Eh oui, Chat, Chien, Cheval, Canard, Cochon !",
+     "words": [
+      [
+       "Eh",
+       0.056,
+       0.076
+      ],
+      [
+       "oui,",
+       0.132,
+       0.68
+      ],
+      [
+       "Chat,",
+       0.74,
+       1.057
+      ],
+      [
+       "Chien,",
+       1.132,
+       1.661
+      ],
+      [
+       "Cheval,",
+       1.698,
+       2.114
+      ],
+      [
+       "Canard,",
+       2.17,
+       2.717
+      ],
+      [
+       "Cochon",
+       2.763,
+       3.095
+      ],
+      [
+       "!",
+       3.132,
+       3.17
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "O",
+    "category": "un animal"
+   },
+   "answer": "Ours, Oie, Otarie, Orque",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/f249575593806a19.mp3",
+     "sec": 2.627392,
+     "text": "On passe la question 20. Compte bien tes points.",
+     "words": [
+      [
+       "On",
+       0.043,
+       0.054
+      ],
+      [
+       "passe",
+       0.117,
+       0.431
+      ],
+      [
+       "la",
+       0.457,
+       0.507
+      ],
+      [
+       "question",
+       0.541,
+       0.809
+      ],
+      [
+       "20.",
+       0.96,
+       1.186
+      ],
+      [
+       "Compte",
+       1.299,
+       1.79
+      ],
+      [
+       "bien",
+       1.835,
+       2.016
+      ],
+      [
+       "tes",
+       2.073,
+       2.243
+      ],
+      [
+       "points.",
+       2.275,
+       2.62
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/19-a.mp3",
+     "sec": 3.018889,
+     "text": "Eh oui, Ours, Oie, Otarie, Orque !",
+     "words": [
+      [
+       "Eh",
+       0.055,
+       0.074
+      ],
+      [
+       "oui,",
+       0.15,
+       0.603
+      ],
+      [
+       "Ours,",
+       0.678,
+       1.207
+      ],
+      [
+       "Oie,",
+       1.282,
+       1.659
+      ],
+      [
+       "Otarie,",
+       1.773,
+       2.414
+      ],
+      [
+       "Orque",
+       2.515,
+       2.867
+      ],
+      [
+       "!",
+       2.942,
+       3.018
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "V",
+    "category": "un animal"
+   },
+   "answer": "Vache, Vautour, Ver de terre, Vipère, Varan",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/d79d59c092d38d19.mp3",
+     "sec": 2.201587,
+     "text": "Un animal, lettre V.",
+     "words": [
+      [
+       "Un",
+       0.144,
+       0.169
+      ],
+      [
+       "animal,",
+       0.244,
+       0.924
+      ],
+      [
+       "lettre",
+       0.967,
+       1.226
+      ],
+      [
+       "V.",
+       1.377,
+       2.207
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/20-a.mp3",
+     "sec": 5.06424,
+     "text": "Bravo si tu as dit Vache, Vautour, Ver de terre, Vipère, Varan.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.453,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "as",
+       0.78,
+       0.83
+      ],
+      [
+       "dit",
+       0.887,
+       1.057
+      ],
+      [
+       "Vache,",
+       1.245,
+       1.962
+      ],
+      [
+       "Vautour,",
+       2,
+       2.717
+      ],
+      [
+       "Ver",
+       2.774,
+       2.943
+      ],
+      [
+       "de",
+       2.993,
+       3.094
+      ],
+      [
+       "terre,",
+       3.17,
+       3.698
+      ],
+      [
+       "Vipère,",
+       3.774,
+       4.642
+      ],
+      [
+       "Varan.",
+       4.708,
+       5.057
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "R",
+    "category": "une ville de France"
+   },
+   "answer": "Rennes, Reims, Rouen, Roubaix, Rodez",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0466fb83044ec7f6.mp3",
+     "sec": 2.323832,
+     "text": "Une ville de France, lettre R.",
+     "words": [
+      [
+       "Une",
+       0.102,
+       0.125
+      ],
+      [
+       "ville",
+       0.162,
+       0.351
+      ],
+      [
+       "de",
+       0.401,
+       0.502
+      ],
+      [
+       "France,",
+       0.578,
+       1.257
+      ],
+      [
+       "lettre",
+       1.3,
+       1.559
+      ],
+      [
+       "R.",
+       1.898,
+       2.313
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/21-a.mp3",
+     "sec": 3.409955,
+     "text": "Rennes, Reims, Rouen, Roubaix, Rodez !",
+     "words": [
+      [
+       "Rennes,",
+       0.133,
+       0.526
+      ],
+      [
+       "Reims,",
+       0.601,
+       1.13
+      ],
+      [
+       "Rouen,",
+       1.205,
+       1.733
+      ],
+      [
+       "Roubaix,",
+       1.828,
+       2.564
+      ],
+      [
+       "Rodez",
+       2.639,
+       3.318
+      ],
+      [
+       "!",
+       3.356,
+       3.394
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "L",
+    "category": "un pays"
+   },
+   "answer": "Liban, Lituanie, Luxembourg, Libye, Lettonie",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/ccfc29f4df6043c5.mp3",
+     "sec": 1.734535,
+     "text": "Un pays, lettre L.",
+     "words": [
+      [
+       "Un",
+       0.046,
+       0.066
+      ],
+      [
+       "pays,",
+       0.156,
+       0.821
+      ],
+      [
+       "lettre",
+       0.864,
+       1.122
+      ],
+      [
+       "L.",
+       1.349,
+       1.726
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/22-a.mp3",
+     "sec": 4.224444,
+     "text": "Eh oui, Liban, Lituanie, Luxembourg, Libye, Lettonie !",
+     "words": [
+      [
+       "Eh",
+       0.05,
+       0.061
+      ],
+      [
+       "oui,",
+       0.117,
+       0.362
+      ],
+      [
+       "Liban,",
+       0.495,
+       1.193
+      ],
+      [
+       "Lituanie,",
+       1.268,
+       2.023
+      ],
+      [
+       "Luxembourg,",
+       2.092,
+       2.929
+      ],
+      [
+       "Libye,",
+       3.023,
+       3.608
+      ],
+      [
+       "Lettonie",
+       3.683,
+       4.136
+      ],
+      [
+       "!",
+       4.174,
+       4.212
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "G",
+    "category": "un prénom"
+   },
+   "answer": "Gabriel, Guillaume, Gérard, Gaëlle, Gilles",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a4df8978886c2000.mp3",
+     "sec": 1.717868,
+     "text": "Un prénom, lettre G.",
+     "words": [
+      [
+       "Un",
+       0.041,
+       0.052
+      ],
+      [
+       "prénom,",
+       0.127,
+       0.882
+      ],
+      [
+       "lettre",
+       0.925,
+       1.184
+      ],
+      [
+       "G.",
+       1.335,
+       1.712
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/23-a.mp3",
+     "sec": 2.722245,
+     "text": "C'est Gabriel, Guillaume, Gérard, Gaëlle, Gilles.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.151
+      ],
+      [
+       "Gabriel,",
+       0.226,
+       0.83
+      ],
+      [
+       "Guillaume,",
+       0.88,
+       1.358
+      ],
+      [
+       "Gérard,",
+       1.396,
+       1.811
+      ],
+      [
+       "Gaëlle,",
+       1.861,
+       2.264
+      ],
+      [
+       "Gilles.",
+       2.308,
+       2.717
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "F",
+    "category": "un prénom"
+   },
+   "answer": "François, Fabien, Florence, Fanny, Félix",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fbefb1372a4e5b8b.mp3",
+     "sec": 2.501111,
+     "text": "Nomme un prénom qui commence par la lettre F.",
+     "words": [
+      [
+       "Nomme",
+       0.137,
+       0.226
+      ],
+      [
+       "un",
+       0.276,
+       0.377
+      ],
+      [
+       "prénom",
+       0.403,
+       0.755
+      ],
+      [
+       "qui",
+       0.792,
+       0.906
+      ],
+      [
+       "commence",
+       0.947,
+       1.283
+      ],
+      [
+       "par",
+       1.321,
+       1.434
+      ],
+      [
+       "la",
+       1.459,
+       1.509
+      ],
+      [
+       "lettre",
+       1.563,
+       1.887
+      ],
+      [
+       "F.",
+       2.151,
+       2.491
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/24-a.mp3",
+     "sec": 4.300567,
+     "text": "Réponse : François, Fabien, Florence, Fanny, Félix.",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.528
+      ],
+      [
+       ":",
+       0.755,
+       0.981
+      ],
+      [
+       "François,",
+       1.031,
+       1.509
+      ],
+      [
+       "Fabien,",
+       1.604,
+       2.189
+      ],
+      [
+       "Florence,",
+       2.264,
+       3.019
+      ],
+      [
+       "Fanny,",
+       3.094,
+       3.698
+      ],
+      [
+       "Félix.",
+       3.748,
+       4.302
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "S",
+    "category": "un fruit ou un légume"
+   },
+   "answer": "Salade, Salsifis, Satsuma",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fec61c50af51611c.mp3",
+     "sec": 3.490113,
+     "text": "Nomme un fruit ou un légume qui commence par la lettre S.",
+     "words": [
+      [
+       "Nomme",
+       0.113,
+       0.302
+      ],
+      [
+       "un",
+       0.377,
+       0.528
+      ],
+      [
+       "fruit",
+       0.592,
+       0.906
+      ],
+      [
+       "ou",
+       0.981,
+       1.132
+      ],
+      [
+       "un",
+       1.158,
+       1.208
+      ],
+      [
+       "légume",
+       1.264,
+       1.66
+      ],
+      [
+       "qui",
+       1.736,
+       1.962
+      ],
+      [
+       "commence",
+       2.004,
+       2.34
+      ],
+      [
+       "par",
+       2.377,
+       2.491
+      ],
+      [
+       "la",
+       2.516,
+       2.566
+      ],
+      [
+       "lettre",
+       2.609,
+       2.868
+      ],
+      [
+       "S.",
+       3.132,
+       3.472
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/25-a.mp3",
+     "sec": 2.727188,
+     "text": "C'est Salade, Salsifis, Satsuma.",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "Salade,",
+       0.283,
+       0.981
+      ],
+      [
+       "Salsifis,",
+       1.057,
+       1.962
+      ],
+      [
+       "Satsuma.",
+       2.038,
+       2.717
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "R",
+    "category": "un fruit ou un légume"
+   },
+   "answer": "Radis, Raisin, Rhubarbe, Rutabaga, Roquette",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7f247476edd045fc.mp3",
+     "sec": 2.473673,
+     "text": "Un fruit ou un légume, lettre R.",
+     "words": [
+      [
+       "Un",
+       0.035,
+       0.046
+      ],
+      [
+       "fruit",
+       0.109,
+       0.423
+      ],
+      [
+       "ou",
+       0.524,
+       0.725
+      ],
+      [
+       "un",
+       0.75,
+       0.8
+      ],
+      [
+       "légume,",
+       0.857,
+       1.555
+      ],
+      [
+       "lettre",
+       1.609,
+       1.933
+      ],
+      [
+       "R.",
+       2.159,
+       2.461
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/26-a.mp3",
+     "sec": 5.448209,
+     "text": "Bravo si tu as dit Radis, Raisin, Rhubarbe, Rutabaga, Roquette.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.427,
+       0.528
+      ],
+      [
+       "tu",
+       0.578,
+       0.679
+      ],
+      [
+       "as",
+       0.705,
+       0.755
+      ],
+      [
+       "dit",
+       0.811,
+       0.981
+      ],
+      [
+       "Radis,",
+       1.113,
+       1.736
+      ],
+      [
+       "Raisin,",
+       1.925,
+       2.491
+      ],
+      [
+       "Rhubarbe,",
+       2.642,
+       3.623
+      ],
+      [
+       "Rutabaga,",
+       3.679,
+       4.566
+      ],
+      [
+       "Roquette.",
+       4.654,
+       5.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "R",
+    "category": "un métier"
+   },
+   "answer": "Routier, Réalisateur, Restaurateur, Réceptionniste, Radiologue",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/e547cf31ef43b12a.mp3",
+     "sec": 2.099683,
+     "text": "Un métier, lettre R.",
+     "words": [
+      [
+       "Un",
+       0.053,
+       0.063
+      ],
+      [
+       "métier,",
+       0.138,
+       0.742
+      ],
+      [
+       "lettre",
+       0.796,
+       1.119
+      ],
+      [
+       "R.",
+       1.384,
+       1.799
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/27-a.mp3",
+     "sec": 3.992063,
+     "text": "Routier, Réalisateur, Restaurateur, Réceptionniste, Radiologue !",
+     "words": [
+      [
+       "Routier,",
+       0.238,
+       0.586
+      ],
+      [
+       "Réalisateur,",
+       0.636,
+       1.416
+      ],
+      [
+       "Restaurateur,",
+       1.461,
+       2.321
+      ],
+      [
+       "Réceptionniste,",
+       2.347,
+       3.34
+      ],
+      [
+       "Radiologue",
+       3.378,
+       3.906
+      ],
+      [
+       "!",
+       3.944,
+       3.982
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "L",
+    "category": "un fruit ou un légume"
+   },
+   "answer": "Litchi, Laitue, Lentille, Lime",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a44848704709ec25.mp3",
+     "sec": 2.31644,
+     "text": "Un fruit ou un légume, lettre L.",
+     "words": [
+      [
+       "Un",
+       0.03,
+       0.04
+      ],
+      [
+       "fruit",
+       0.103,
+       0.418
+      ],
+      [
+       "ou",
+       0.519,
+       0.719
+      ],
+      [
+       "un",
+       0.745,
+       0.795
+      ],
+      [
+       "légume,",
+       0.852,
+       1.474
+      ],
+      [
+       "lettre",
+       1.518,
+       1.776
+      ],
+      [
+       "L.",
+       1.965,
+       2.304
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/28-a.mp3",
+     "sec": 2.344082,
+     "text": "Litchi, Laitue, Lentille, Lime !",
+     "words": [
+      [
+       "Litchi,",
+       0.287,
+       0.604
+      ],
+      [
+       "Laitue,",
+       0.642,
+       1.132
+      ],
+      [
+       "Lentille,",
+       1.192,
+       1.736
+      ],
+      [
+       "Lime",
+       1.826,
+       2.189
+      ],
+      [
+       "!",
+       2.264,
+       2.34
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "O",
+    "category": "un objet de la maison"
+   },
+   "answer": "Oreiller, Ouvre-boîte, Ordinateur, Ombrelle",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/48fc5b21e6279de2.mp3",
+     "sec": 2.493832,
+     "text": "Question 30. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.31,
+       0.377
+      ],
+      [
+       "30.",
+       0.453,
+       1.094
+      ],
+      [
+       "Ta",
+       1.182,
+       1.358
+      ],
+      [
+       "série",
+       1.422,
+       1.736
+      ],
+      [
+       "tient",
+       1.811,
+       2.038
+      ],
+      [
+       "toujours",
+       2.079,
+       2.415
+      ],
+      [
+       "?",
+       2.453,
+       2.491
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/29-a.mp3",
+     "sec": 4.243719,
+     "text": "Réponse : Oreiller, Ouvre-boîte, Ordinateur, Ombrelle.",
+     "words": [
+      [
+       "Réponse",
+       0.139,
+       0.453
+      ],
+      [
+       ":",
+       0.642,
+       0.83
+      ],
+      [
+       "Oreiller,",
+       0.906,
+       1.434
+      ],
+      [
+       "Ouvre-boîte,",
+       1.585,
+       2.491
+      ],
+      [
+       "Ordinateur,",
+       2.547,
+       3.321
+      ],
+      [
+       "Ombrelle.",
+       3.472,
+       4.226
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "O",
+    "category": "un fruit ou un légume"
+   },
+   "answer": "Orange, Oignon, Olive, Oseille",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/df00f60edd12d6ac.mp3",
+     "sec": 2.644626,
+     "text": "Un fruit ou un légume, lettre O.",
+     "words": [
+      [
+       "Un",
+       0.065,
+       0.075
+      ],
+      [
+       "fruit",
+       0.151,
+       0.528
+      ],
+      [
+       "ou",
+       0.604,
+       0.755
+      ],
+      [
+       "un",
+       0.805,
+       0.906
+      ],
+      [
+       "légume,",
+       0.943,
+       1.774
+      ],
+      [
+       "lettre",
+       1.822,
+       2.113
+      ],
+      [
+       "O.",
+       2.302,
+       2.642
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/30-a.mp3",
+     "sec": 2.551293,
+     "text": "Orange, Oignon, Olive, Oseille !",
+     "words": [
+      [
+       "Orange,",
+       0.415,
+       0.581
+      ],
+      [
+       "Oignon,",
+       0.656,
+       1.185
+      ],
+      [
+       "Olive,",
+       1.26,
+       1.713
+      ],
+      [
+       "Oseille",
+       1.902,
+       2.392
+      ],
+      [
+       "!",
+       2.468,
+       2.543
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "I",
+    "category": "un prénom"
+   },
+   "answer": "Inès, Isabelle, Ivan, Irène",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/911a2ac9c341ed7b.mp3",
+     "sec": 2.347914,
+     "text": "Nomme un prénom qui commence par la lettre I.",
+     "words": [
+      [
+       "Nomme",
+       0.04,
+       0.229
+      ],
+      [
+       "un",
+       0.304,
+       0.455
+      ],
+      [
+       "prénom",
+       0.505,
+       0.832
+      ],
+      [
+       "qui",
+       0.889,
+       1.059
+      ],
+      [
+       "commence",
+       1.093,
+       1.361
+      ],
+      [
+       "par",
+       1.398,
+       1.512
+      ],
+      [
+       "la",
+       1.537,
+       1.587
+      ],
+      [
+       "lettre",
+       1.63,
+       1.889
+      ],
+      [
+       "I.",
+       2.078,
+       2.342
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/31-a.mp3",
+     "sec": 4.201633,
+     "text": "Réponse : Inès, Isabelle, Ivan, Irène.",
+     "words": [
+      [
+       "Réponse",
+       0.099,
+       0.496
+      ],
+      [
+       ":",
+       0.761,
+       1.025
+      ],
+      [
+       "Inès,",
+       1.075,
+       1.817
+      ],
+      [
+       "Isabelle,",
+       1.905,
+       2.836
+      ],
+      [
+       "Ivan,",
+       2.912,
+       3.591
+      ],
+      [
+       "Irène.",
+       3.666,
+       4.195
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "V",
+    "category": "un métier"
+   },
+   "answer": "Vendeur, Vétérinaire, Vigneron, Vitrier, Viticulteur",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/8da871ca1eb6fefe.mp3",
+     "sec": 2.111088,
+     "text": "Un métier, lettre V.",
+     "words": [
+      [
+       "Un",
+       0.139,
+       0.151
+      ],
+      [
+       "métier,",
+       0.226,
+       0.755
+      ],
+      [
+       "lettre",
+       0.83,
+       1.283
+      ],
+      [
+       "V.",
+       1.434,
+       1.66
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/32-a.mp3",
+     "sec": 4.57093,
+     "text": "Eh oui, Vendeur, Vétérinaire, Vigneron, Vitrier, Viticulteur !",
+     "words": [
+      [
+       "Eh",
+       0.092,
+       0.112
+      ],
+      [
+       "oui,",
+       0.187,
+       0.565
+      ],
+      [
+       "Vendeur,",
+       0.603,
+       1.169
+      ],
+      [
+       "Vétérinaire,",
+       1.206,
+       1.999
+      ],
+      [
+       "Vigneron,",
+       2.074,
+       2.829
+      ],
+      [
+       "Vitrier,",
+       2.886,
+       3.508
+      ],
+      [
+       "Viticulteur",
+       3.584,
+       4.414
+      ],
+      [
+       "!",
+       4.489,
+       4.565
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "H",
+    "category": "un animal"
+   },
+   "answer": "Hibou, Hérisson, Hippopotame, Hamster, Homard",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/4edd761556a3639b.mp3",
+     "sec": 1.978481,
+     "text": "Un animal, lettre H.",
+     "words": [
+      [
+       "Un",
+       0.131,
+       0.151
+      ],
+      [
+       "animal,",
+       0.226,
+       0.755
+      ],
+      [
+       "lettre",
+       0.841,
+       1.358
+      ],
+      [
+       "H.",
+       1.585,
+       1.962
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/33-a.mp3",
+     "sec": 4.008345,
+     "text": "Eh oui, Hibou, Hérisson, Hippopotame, Hamster, Homard !",
+     "words": [
+      [
+       "Eh",
+       0.065,
+       0.075
+      ],
+      [
+       "oui,",
+       0.132,
+       0.453
+      ],
+      [
+       "Hibou,",
+       0.528,
+       0.906
+      ],
+      [
+       "Hérisson,",
+       1.019,
+       1.736
+      ],
+      [
+       "Hippopotame,",
+       1.781,
+       2.717
+      ],
+      [
+       "Hamster,",
+       2.755,
+       3.509
+      ],
+      [
+       "Homard",
+       3.557,
+       3.925
+      ],
+      [
+       "!",
+       3.962,
+       4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "J",
+    "category": "un pays"
+   },
+   "answer": "Japon, Jordanie, Jamaïque",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a0d1004ad116cc80.mp3",
+     "sec": 1.896871,
+     "text": "Nomme un pays qui commence par la lettre J.",
+     "words": [
+      [
+       "Nomme",
+       0.137,
+       0.226
+      ],
+      [
+       "un",
+       0.252,
+       0.302
+      ],
+      [
+       "pays",
+       0.362,
+       0.604
+      ],
+      [
+       "qui",
+       0.642,
+       0.755
+      ],
+      [
+       "commence",
+       0.796,
+       1.132
+      ],
+      [
+       "par",
+       1.17,
+       1.283
+      ],
+      [
+       "la",
+       1.308,
+       1.358
+      ],
+      [
+       "lettre",
+       1.402,
+       1.66
+      ],
+      [
+       "J.",
+       1.774,
+       1.887
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/34-a.mp3",
+     "sec": 2.187392,
+     "text": "Japon, Jordanie, Jamaïque !",
+     "words": [
+      [
+       "Japon,",
+       0.441,
+       0.604
+      ],
+      [
+       "Jordanie,",
+       0.669,
+       1.358
+      ],
+      [
+       "Jamaïque",
+       1.434,
+       2.113
+      ],
+      [
+       "!",
+       2.151,
+       2.189
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "Z",
+    "category": "une ville de France"
+   },
+   "answer": "Zuydcoote, Zillisheim, Zonza",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3fb048382d91ebd8.mp3",
+     "sec": 2.251406,
+     "text": "Une ville de France, lettre Z.",
+     "words": [
+      [
+       "Une",
+       0.112,
+       0.134
+      ],
+      [
+       "ville",
+       0.184,
+       0.436
+      ],
+      [
+       "de",
+       0.486,
+       0.587
+      ],
+      [
+       "France,",
+       0.663,
+       1.267
+      ],
+      [
+       "lettre",
+       1.32,
+       1.644
+      ],
+      [
+       "Z.",
+       1.87,
+       2.248
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/35-a.mp3",
+     "sec": 4.159751,
+     "text": "Réponse : Zuydcoote, Zillisheim, Zonza.",
+     "words": [
+      [
+       "Réponse",
+       0.196,
+       0.679
+      ],
+      [
+       ":",
+       0.868,
+       1.057
+      ],
+      [
+       "Zuydcoote,",
+       1.132,
+       1.887
+      ],
+      [
+       "Zillisheim,",
+       2.151,
+       3.095
+      ],
+      [
+       "Zonza.",
+       3.396,
+       4.151
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "H",
+    "category": "un métier"
+   },
+   "answer": "Horloger, Hôtelier, Huissier",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/eeb9b5a820b0e436.mp3",
+     "sec": 2.580317,
+     "text": "Nomme un métier qui commence par la lettre H.",
+     "words": [
+      [
+       "Nomme",
+       0.128,
+       0.226
+      ],
+      [
+       "un",
+       0.252,
+       0.302
+      ],
+      [
+       "métier",
+       0.358,
+       0.755
+      ],
+      [
+       "qui",
+       0.792,
+       0.906
+      ],
+      [
+       "commence",
+       0.947,
+       1.283
+      ],
+      [
+       "par",
+       1.302,
+       1.358
+      ],
+      [
+       "la",
+       1.408,
+       1.509
+      ],
+      [
+       "lettre",
+       1.553,
+       1.811
+      ],
+      [
+       "H.",
+       2.113,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/36-a.mp3",
+     "sec": 2.545215,
+     "text": "Horloger, Hôtelier, Huissier !",
+     "words": [
+      [
+       "Horloger,",
+       0.099,
+       0.58
+      ],
+      [
+       "Hôtelier,",
+       0.693,
+       1.41
+      ],
+      [
+       "Huissier",
+       1.486,
+       2.014
+      ],
+      [
+       "!",
+       2.278,
+       2.543
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "N",
+    "category": "un objet de la maison"
+   },
+   "answer": "Nappe, Nécessaire de toilette, Niche",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/1c1ea8de019d21b7.mp3",
+     "sec": 2.184898,
+     "text": "Un objet de la maison, lettre N.",
+     "words": [
+      [
+       "Un",
+       0.12,
+       0.145
+      ],
+      [
+       "objet",
+       0.195,
+       0.447
+      ],
+      [
+       "de",
+       0.473,
+       0.523
+      ],
+      [
+       "la",
+       0.548,
+       0.598
+      ],
+      [
+       "maison,",
+       0.652,
+       1.202
+      ],
+      [
+       "lettre",
+       1.245,
+       1.504
+      ],
+      [
+       "N.",
+       1.768,
+       2.183
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/37-a.mp3",
+     "sec": 2.2722,
+     "text": "Nappe, Nécessaire de toilette, Niche !",
+     "words": [
+      [
+       "Nappe,",
+       0.259,
+       0.453
+      ],
+      [
+       "Nécessaire",
+       0.604,
+       1.132
+      ],
+      [
+       "de",
+       1.158,
+       1.208
+      ],
+      [
+       "toilette,",
+       1.24,
+       1.736
+      ],
+      [
+       "Niche",
+       1.811,
+       2.189
+      ],
+      [
+       "!",
+       2.226,
+       2.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "K",
+    "category": "un sport"
+   },
+   "answer": "Karaté, Kayak, Kitesurf, Kung-fu, Kendo",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/1d8992ab11ffc503.mp3",
+     "sec": 1.518753,
+     "text": "Un sport, lettre K.",
+     "words": [
+      [
+       "Un",
+       0.059,
+       0.07
+      ],
+      [
+       "sport,",
+       0.171,
+       0.824
+      ],
+      [
+       "lettre",
+       0.868,
+       1.126
+      ],
+      [
+       "K.",
+       1.239,
+       1.504
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/38-a.mp3",
+     "sec": 3.182472,
+     "text": "Karaté, Kayak, Kitesurf, Kung-fu, Kendo !",
+     "words": [
+      [
+       "Karaté,",
+       0.192,
+       0.717
+      ],
+      [
+       "Kayak,",
+       0.764,
+       1.208
+      ],
+      [
+       "Kitesurf,",
+       1.321,
+       1.962
+      ],
+      [
+       "Kung-fu,",
+       2,
+       2.566
+      ],
+      [
+       "Kendo",
+       2.642,
+       3.094
+      ],
+      [
+       "!",
+       3.132,
+       3.17
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "E",
+    "category": "une ville de France"
+   },
+   "answer": "Épinal, Évreux, Elbeuf",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a12f3c114d250fa5.mp3",
+     "sec": 2.270839,
+     "text": "Question 40. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.248,
+       0.302
+      ],
+      [
+       "40.",
+       0.377,
+       0.83
+      ],
+      [
+       "Ta",
+       0.956,
+       1.208
+      ],
+      [
+       "série",
+       1.271,
+       1.585
+      ],
+      [
+       "tient",
+       1.623,
+       1.811
+      ],
+      [
+       "toujours",
+       1.853,
+       2.189
+      ],
+      [
+       "?",
+       2.226,
+       2.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/39-a.mp3",
+     "sec": 3.194399,
+     "text": "Réponse : Épinal, Évreux, Elbeuf.",
+     "words": [
+      [
+       "Réponse",
+       0.127,
+       0.535
+      ],
+      [
+       ":",
+       0.761,
+       0.987
+      ],
+      [
+       "Épinal,",
+       1.063,
+       1.742
+      ],
+      [
+       "Évreux,",
+       1.855,
+       2.27
+      ],
+      [
+       "Elbeuf.",
+       2.421,
+       3.176
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "J",
+    "category": "une ville de France"
+   },
+   "answer": "Joigny, Jarnac, Joinville-le-Pont",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b536f14859dfb50.mp3",
+     "sec": 1.934127,
+     "text": "Une ville de France, lettre J.",
+     "words": [
+      [
+       "Une",
+       0.087,
+       0.109
+      ],
+      [
+       "ville",
+       0.147,
+       0.336
+      ],
+      [
+       "de",
+       0.386,
+       0.487
+      ],
+      [
+       "France,",
+       0.552,
+       1.241
+      ],
+      [
+       "lettre",
+       1.285,
+       1.543
+      ],
+      [
+       "J.",
+       1.694,
+       1.921
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/40-a.mp3",
+     "sec": 2.408073,
+     "text": "Joigny, Jarnac, Joinville-le-Pont !",
+     "words": [
+      [
+       "Joigny,",
+       0.197,
+       0.6
+      ],
+      [
+       "Jarnac,",
+       0.713,
+       1.506
+      ],
+      [
+       "Joinville-le-Pont",
+       1.551,
+       2.261
+      ],
+      [
+       "!",
+       2.336,
+       2.411
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "U",
+    "category": "un prénom"
+   },
+   "answer": "Ulysse, Ursule, Urbain",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/968a3a383f0bd273.mp3",
+     "sec": 1.720181,
+     "text": "Un prénom, lettre U.",
+     "words": [
+      [
+       "Un",
+       0.226,
+       0.257
+      ],
+      [
+       "prénom,",
+       0.272,
+       0.604
+      ],
+      [
+       "lettre",
+       0.69,
+       1.208
+      ],
+      [
+       "U.",
+       1.396,
+       1.736
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/41-a.mp3",
+     "sec": 2.239456,
+     "text": "Ulysse, Ursule, Urbain !",
+     "words": [
+      [
+       "Ulysse,",
+       0.042,
+       0.691
+      ],
+      [
+       "Ursule,",
+       0.757,
+       1.408
+      ],
+      [
+       "Urbain",
+       1.484,
+       1.936
+      ],
+      [
+       "!",
+       1.974,
+       2.012
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "D",
+    "category": "un sport"
+   },
+   "answer": "Danse, Duathlon, Dressage",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/211731d5f6fba0e0.mp3",
+     "sec": 2.500771,
+     "text": "Nomme un sport qui commence par la lettre D.",
+     "words": [
+      [
+       "Nomme",
+       0.192,
+       0.302
+      ],
+      [
+       "un",
+       0.327,
+       0.377
+      ],
+      [
+       "sport",
+       0.453,
+       0.83
+      ],
+      [
+       "qui",
+       0.849,
+       0.906
+      ],
+      [
+       "commence",
+       0.964,
+       1.434
+      ],
+      [
+       "par",
+       1.472,
+       1.585
+      ],
+      [
+       "la",
+       1.61,
+       1.66
+      ],
+      [
+       "lettre",
+       1.714,
+       2.038
+      ],
+      [
+       "D.",
+       2.226,
+       2.491
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/42-a.mp3",
+     "sec": 2.268163,
+     "text": "Danse, Duathlon, Dressage !",
+     "words": [
+      [
+       "Danse,",
+       0.257,
+       0.528
+      ],
+      [
+       "Duathlon,",
+       0.604,
+       1.283
+      ],
+      [
+       "Dressage",
+       1.358,
+       2.113
+      ],
+      [
+       "!",
+       2.189,
+       2.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "H",
+    "category": "un sport"
+   },
+   "answer": "Handball, Hockey, Haltérophilie",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/b3553806053b776b.mp3",
+     "sec": 2.810385,
+     "text": "Nomme un sport qui commence par la lettre H.",
+     "words": [
+      [
+       "Nomme",
+       0.128,
+       0.302
+      ],
+      [
+       "un",
+       0.377,
+       0.528
+      ],
+      [
+       "sport",
+       0.629,
+       1.132
+      ],
+      [
+       "qui",
+       1.17,
+       1.283
+      ],
+      [
+       "commence",
+       1.325,
+       1.66
+      ],
+      [
+       "par",
+       1.698,
+       1.811
+      ],
+      [
+       "la",
+       1.837,
+       1.887
+      ],
+      [
+       "lettre",
+       1.93,
+       2.189
+      ],
+      [
+       "H.",
+       2.453,
+       2.792
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/43-a.mp3",
+     "sec": 2.323583,
+     "text": "Handball, Hockey, Haltérophilie !",
+     "words": [
+      [
+       "Handball,",
+       0.168,
+       0.581
+      ],
+      [
+       "Hockey,",
+       0.667,
+       1.26
+      ],
+      [
+       "Haltérophilie",
+       1.336,
+       2.241
+      ],
+      [
+       "!",
+       2.279,
+       2.317
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "E",
+    "category": "un fruit ou un légume"
+   },
+   "answer": "Épinard, Échalote, Endive",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/1fddb4ecb48fcdb4.mp3",
+     "sec": 2.224671,
+     "text": "Un fruit ou un légume, lettre E.",
+     "words": [
+      [
+       "Un",
+       0.285,
+       0.335
+      ],
+      [
+       "fruit",
+       0.348,
+       0.411
+      ],
+      [
+       "ou",
+       0.486,
+       0.637
+      ],
+      [
+       "un",
+       0.663,
+       0.713
+      ],
+      [
+       "légume,",
+       0.769,
+       1.467
+      ],
+      [
+       "lettre",
+       1.511,
+       1.769
+      ],
+      [
+       "E.",
+       1.958,
+       2.222
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/44-a.mp3",
+     "sec": 3.83805,
+     "text": "Bravo si tu as dit Épinard, Échalote, Endive.",
+     "words": [
+      [
+       "Bravo",
+       0.363,
+       0.438
+      ],
+      [
+       "si",
+       0.488,
+       0.589
+      ],
+      [
+       "tu",
+       0.639,
+       0.74
+      ],
+      [
+       "as",
+       0.79,
+       0.891
+      ],
+      [
+       "dit",
+       0.947,
+       1.117
+      ],
+      [
+       "Épinard,",
+       1.344,
+       2.249
+      ],
+      [
+       "Échalote,",
+       2.325,
+       3.155
+      ],
+      [
+       "Endive.",
+       3.212,
+       3.834
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "X",
+    "category": "un animal"
+   },
+   "answer": "Xénope, Xérus, Xylocope",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7f4c8298a0b19895.mp3",
+     "sec": 1.739955,
+     "text": "Un animal, lettre X.",
+     "words": [
+      [
+       "Un",
+       0.055,
+       0.065
+      ],
+      [
+       "animal,",
+       0.14,
+       0.82
+      ],
+      [
+       "lettre",
+       0.863,
+       1.122
+      ],
+      [
+       "X.",
+       1.348,
+       1.725
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/45-a.mp3",
+     "sec": 3.621814,
+     "text": "Réponse : Xénope, Xérus, Xylocope.",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.453
+      ],
+      [
+       ":",
+       0.679,
+       0.906
+      ],
+      [
+       "Xénope,",
+       0.981,
+       1.811
+      ],
+      [
+       "Xérus,",
+       1.887,
+       2.642
+      ],
+      [
+       "Xylocope.",
+       2.755,
+       3.623
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "U",
+    "category": "une ville de France"
+   },
+   "answer": "Uzès, Ussel, Uzerche",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/392ea363e7149c4e.mp3",
+     "sec": 2.197574,
+     "text": "Une ville de France, lettre U.",
+     "words": [
+      [
+       "Une",
+       0.124,
+       0.146
+      ],
+      [
+       "ville",
+       0.196,
+       0.448
+      ],
+      [
+       "de",
+       0.498,
+       0.599
+      ],
+      [
+       "France,",
+       0.675,
+       1.354
+      ],
+      [
+       "lettre",
+       1.408,
+       1.731
+      ],
+      [
+       "U.",
+       1.92,
+       2.184
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/46-a.mp3",
+     "sec": 2.810181,
+     "text": "Eh oui, Uzès, Ussel, Uzerche !",
+     "words": [
+      [
+       "Eh",
+       0.139,
+       0.151
+      ],
+      [
+       "oui,",
+       0.208,
+       0.453
+      ],
+      [
+       "Uzès,",
+       0.578,
+       1.358
+      ],
+      [
+       "Ussel,",
+       1.434,
+       1.962
+      ],
+      [
+       "Uzerche",
+       2.075,
+       2.642
+      ],
+      [
+       "!",
+       2.717,
+       2.792
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "J",
+    "category": "un fruit ou un légume"
+   },
+   "answer": "Jujube, Jacquier, Jicama",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/9f94de18475458c0.mp3",
+     "sec": 2.204512,
+     "text": "Un fruit ou un légume, lettre J.",
+     "words": [
+      [
+       "Un",
+       0.065,
+       0.075
+      ],
+      [
+       "fruit",
+       0.139,
+       0.453
+      ],
+      [
+       "ou",
+       0.503,
+       0.604
+      ],
+      [
+       "un",
+       0.629,
+       0.679
+      ],
+      [
+       "légume,",
+       0.717,
+       1.358
+      ],
+      [
+       "lettre",
+       1.412,
+       1.736
+      ],
+      [
+       "J.",
+       1.925,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/47-a.mp3",
+     "sec": 3.405147,
+     "text": "Réponse : Jujube, Jacquier, Jicama.",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.453
+      ],
+      [
+       ":",
+       0.717,
+       0.981
+      ],
+      [
+       "Jujube,",
+       1.057,
+       1.585
+      ],
+      [
+       "Jacquier,",
+       1.736,
+       2.717
+      ],
+      [
+       "Jicama.",
+       2.83,
+       3.396
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "U",
+    "category": "un animal"
+   },
+   "answer": "Urubu, Unau, Urial",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/ffe57d82bd3e03cc.mp3",
+     "sec": 1.71263,
+     "text": "Un animal, lettre U.",
+     "words": [
+      [
+       "Un",
+       0.157,
+       0.187
+      ],
+      [
+       "animal,",
+       0.263,
+       0.791
+      ],
+      [
+       "lettre",
+       0.845,
+       1.168
+      ],
+      [
+       "U.",
+       1.357,
+       1.696
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/48-a.mp3",
+     "sec": 3.991973,
+     "text": "Bravo si tu as dit Urubu, Unau, Urial.",
+     "words": [
+      [
+       "Bravo",
+       0.426,
+       0.514
+      ],
+      [
+       "si",
+       0.59,
+       0.74
+      ],
+      [
+       "tu",
+       0.79,
+       0.891
+      ],
+      [
+       "as",
+       0.941,
+       1.042
+      ],
+      [
+       "dit",
+       1.099,
+       1.269
+      ],
+      [
+       "Urubu,",
+       1.42,
+       2.476
+      ],
+      [
+       "Unau,",
+       2.552,
+       2.929
+      ],
+      [
+       "Urial.",
+       3.156,
+       3.986
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "Q",
+    "category": "un métier"
+   },
+   "answer": "Quincaillier, Questeur, Quartier-maître",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/e9252a6efa23e820.mp3",
+     "sec": 2.76093,
+     "text": "Question 50. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.331,
+       0.411
+      ],
+      [
+       "50.",
+       0.562,
+       1.354
+      ],
+      [
+       "Ta",
+       1.442,
+       1.618
+      ],
+      [
+       "série",
+       1.682,
+       1.996
+      ],
+      [
+       "tient",
+       2.071,
+       2.298
+      ],
+      [
+       "toujours",
+       2.339,
+       2.675
+      ],
+      [
+       "?",
+       2.713,
+       2.751
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/49-a.mp3",
+     "sec": 2.98712,
+     "text": "Eh oui, Quincaillier, Questeur, Quartier-maître !",
+     "words": [
+      [
+       "Eh",
+       0.083,
+       0.109
+      ],
+      [
+       "oui,",
+       0.165,
+       0.561
+      ],
+      [
+       "Quincaillier,",
+       0.587,
+       1.316
+      ],
+      [
+       "Questeur,",
+       1.379,
+       2.222
+      ],
+      [
+       "Quartier-maître",
+       2.26,
+       2.901
+      ],
+      [
+       "!",
+       2.939,
+       2.977
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "letter",
+    "value": "X",
+    "category": "un métier"
+   },
+   "answer": "Xylophoniste, Xylographe",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/893175d7a9b04258.mp3",
+     "sec": 2.263515,
+     "text": "Allez, la dernière.",
+     "words": [
+      [
+       "Allez,",
+       0.139,
+       0.377
+      ],
+      [
+       "la",
+       0.478,
+       0.679
+      ],
+      [
+       "dernière.",
+       0.738,
+       2.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/50-a.mp3",
+     "sec": 2.108821,
+     "text": "C'est Xylophoniste, Xylographe.",
+     "words": [
+      [
+       "C'est",
+       0.046,
+       0.204
+      ],
+      [
+       "Xylophoniste,",
+       0.279,
+       1.11
+      ],
+      [
+       "Xylographe.",
+       1.261,
+       2.091
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Un pangramme est une phrase qui contient toutes les lettres de l'alphabet.",
+   "answer": true,
+   "fact": "Voix ambiguë d'un cœur qui au zéphyr préfère les jattes de kiwis en est un en français.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-07-alphabet/i0-q.mp3",
+     "sec": 5.66805,
+     "text": "Petite pause ! Vrai ou faux : Un pangramme est une phrase qui contient toutes les lettres de l'alphabet.",
+     "words": [
+      [
+       "Petite",
+       0.171,
+       0.223
+      ],
+      [
+       "pause",
+       0.273,
+       0.525
+      ],
+      [
+       "!",
+       0.751,
+       0.978
+      ],
+      [
+       "Vrai",
+       1.015,
+       1.204
+      ],
+      [
+       "ou",
+       1.254,
+       1.355
+      ],
+      [
+       "faux",
+       1.4,
+       1.581
+      ],
+      [
+       ":",
+       1.77,
+       1.959
+      ],
+      [
+       "Un",
+       1.984,
+       2.034
+      ],
+      [
+       "pangramme",
+       2.11,
+       2.714
+      ],
+      [
+       "est",
+       2.789,
+       3.015
+      ],
+      [
+       "une",
+       3.053,
+       3.166
+      ],
+      [
+       "phrase",
+       3.231,
+       3.619
+      ],
+      [
+       "qui",
+       3.638,
+       3.695
+      ],
+      [
+       "contient",
+       3.755,
+       4.223
+      ],
+      [
+       "toutes",
+       4.266,
+       4.525
+      ],
+      [
+       "les",
+       4.544,
+       4.6
+      ],
+      [
+       "lettres",
+       4.657,
+       4.902
+      ],
+      [
+       "de",
+       4.952,
+       5.053
+      ],
+      [
+       "l'alphabet.",
+       5.091,
+       5.657
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/i0-a.mp3",
+     "sec": 0.895578,
+     "text": "Vrai !",
+     "words": [
+      [
+       "Vrai",
+       0.139,
+       0.375
+      ],
+      [
+       "!",
+       0.602,
+       0.828
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-07-alphabet/i0-f.mp3",
+     "sec": 8.460045,
+     "text": "Pour briller en société : Voix ambiguë d'un cœur qui au zéphyr préfère les jattes de kiwis en est un en français.",
+     "words": [
+      [
+       "Pour",
+       0.191,
+       0.226
+      ],
+      [
+       "briller",
+       0.302,
+       0.83
+      ],
+      [
+       "en",
+       0.88,
+       0.981
+      ],
+      [
+       "société",
+       1.066,
+       1.66
+      ],
+      [
+       ":",
+       2,
+       2.34
+      ],
+      [
+       "Voix",
+       2.415,
+       2.717
+      ],
+      [
+       "ambiguë",
+       2.803,
+       3.396
+      ],
+      [
+       "d'un",
+       3.472,
+       3.623
+      ],
+      [
+       "cœur",
+       3.698,
+       4.075
+      ],
+      [
+       "qui",
+       4.132,
+       4.302
+      ],
+      [
+       "au",
+       4.352,
+       4.453
+      ],
+      [
+       "zéphyr",
+       4.566,
+       5.208
+      ],
+      [
+       "préfère",
+       5.283,
+       5.736
+      ],
+      [
+       "les",
+       5.774,
+       5.887
+      ],
+      [
+       "jattes",
+       5.962,
+       6.264
+      ],
+      [
+       "de",
+       6.314,
+       6.415
+      ],
+      [
+       "kiwis",
+       6.491,
+       6.868
+      ],
+      [
+       "en",
+       6.993,
+       7.245
+      ],
+      [
+       "est",
+       7.321,
+       7.547
+      ],
+      [
+       "un",
+       7.573,
+       7.623
+      ],
+      [
+       "en",
+       7.724,
+       7.925
+      ],
+      [
+       "français.",
+       7.975,
+       8.453
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Combien de caractères de base compte le hiragana ?",
+   "choices": [
+    "26",
+    "100",
+    "46"
+   ],
+   "correct": 2,
+   "fact": "Le japonais mélange hiragana, katakana et des milliers de kanji venus de Chine.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-07-alphabet/i1-q.mp3",
+     "sec": 8.018231,
+     "text": "Intermède ! Combien de caractères de base compte le hiragana : 26, 100, ou 46 ?",
+     "words": [
+      [
+       "Intermède",
+       0.119,
+       0.681
+      ],
+      [
+       "!",
+       1.058,
+       1.436
+      ],
+      [
+       "Combien",
+       1.481,
+       1.813
+      ],
+      [
+       "de",
+       1.888,
+       2.039
+      ],
+      [
+       "caractères",
+       2.093,
+       2.492
+      ],
+      [
+       "de",
+       2.542,
+       2.643
+      ],
+      [
+       "base",
+       2.719,
+       3.021
+      ],
+      [
+       "compte",
+       3.086,
+       3.473
+      ],
+      [
+       "le",
+       3.574,
+       3.775
+      ],
+      [
+       "hiragana",
+       3.851,
+       4.53
+      ],
+      [
+       ":",
+       4.87,
+       5.209
+      ],
+      [
+       "26,",
+       5.511,
+       6.266
+      ],
+      [
+       "100,",
+       6.417,
+       6.643
+      ],
+      [
+       "ou",
+       6.82,
+       7.172
+      ],
+      [
+       "46",
+       7.247,
+       7.851
+      ],
+      [
+       "?",
+       7.926,
+       8.002
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/i1-a.mp3",
+     "sec": 2.051497,
+     "text": "Réponse : 46.",
+     "words": [
+      [
+       "Réponse",
+       0.199,
+       0.677
+      ],
+      [
+       ":",
+       0.941,
+       1.205
+      ],
+      [
+       "46.",
+       1.545,
+       2.035
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-07-alphabet/i1-f.mp3",
+     "sec": 6.942676,
+     "text": "Détail amusant : Le japonais mélange hiragana, katakana et des milliers de kanji venus de Chine.",
+     "words": [
+      [
+       "Détail",
+       0.142,
+       0.377
+      ],
+      [
+       "amusant",
+       0.453,
+       0.83
+      ],
+      [
+       ":",
+       1.019,
+       1.208
+      ],
+      [
+       "Le",
+       1.258,
+       1.358
+      ],
+      [
+       "japonais",
+       1.434,
+       1.887
+      ],
+      [
+       "mélange",
+       1.962,
+       2.415
+      ],
+      [
+       "hiragana,",
+       2.528,
+       3.245
+      ],
+      [
+       "katakana",
+       3.366,
+       4.151
+      ],
+      [
+       "et",
+       4.276,
+       4.528
+      ],
+      [
+       "des",
+       4.585,
+       4.755
+      ],
+      [
+       "milliers",
+       4.83,
+       5.283
+      ],
+      [
+       "de",
+       5.308,
+       5.358
+      ],
+      [
+       "kanji",
+       5.415,
+       5.887
+      ],
+      [
+       "venus",
+       5.962,
+       6.264
+      ],
+      [
+       "de",
+       6.29,
+       6.34
+      ],
+      [
+       "Chine.",
+       6.415,
+       6.943
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Le mot « chat » compte plus de voyelles que de consonnes.",
+   "answer": false,
+   "fact": "Le mot chat compte 1 seule voyelle, le a, et 3 consonnes : c, h et t.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-07-alphabet/i2-q.mp3",
+     "sec": 6.649864,
+     "text": "On souffle une seconde. Vrai ou faux : Le mot « chat » compte plus de voyelles que de consonnes.",
+     "words": [
+      [
+       "On",
+       0.139,
+       0.151
+      ],
+      [
+       "souffle",
+       0.226,
+       0.604
+      ],
+      [
+       "une",
+       0.623,
+       0.679
+      ],
+      [
+       "seconde.",
+       0.755,
+       1.283
+      ],
+      [
+       "Vrai",
+       1.66,
+       2.264
+      ],
+      [
+       "ou",
+       2.39,
+       2.642
+      ],
+      [
+       "faux",
+       2.702,
+       2.943
+      ],
+      [
+       ":",
+       3.17,
+       3.396
+      ],
+      [
+       "Le",
+       3.446,
+       3.547
+      ],
+      [
+       "mot",
+       3.604,
+       3.774
+      ],
+      [
+       "«",
+       3.849,
+       3.925
+      ],
+      [
+       "chat",
+       3.97,
+       4.151
+      ],
+      [
+       "»",
+       4.264,
+       4.377
+      ],
+      [
+       "compte",
+       4.421,
+       4.679
+      ],
+      [
+       "plus",
+       4.725,
+       4.906
+      ],
+      [
+       "de",
+       4.956,
+       5.057
+      ],
+      [
+       "voyelles",
+       5.151,
+       5.66
+      ],
+      [
+       "que",
+       5.717,
+       5.887
+      ],
+      [
+       "de",
+       5.937,
+       6.038
+      ],
+      [
+       "consonnes.",
+       6.103,
+       6.642
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/i2-a.mp3",
+     "sec": 1.430748,
+     "text": "Eh non, c'est faux.",
+     "words": [
+      [
+       "Eh",
+       0.125,
+       0.15
+      ],
+      [
+       "non,",
+       0.188,
+       0.527
+      ],
+      [
+       "c'est",
+       0.603,
+       0.829
+      ],
+      [
+       "faux.",
+       0.875,
+       1.433
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-07-alphabet/i2-f.mp3",
+     "sec": 7.289887,
+     "text": "Et pour la culture : Le mot chat compte 1 seule voyelle, le a, et 3 consonnes : c, h et t.",
+     "words": [
+      [
+       "Et",
+       0.067,
+       0.087
+      ],
+      [
+       "pour",
+       0.093,
+       0.117
+      ],
+      [
+       "la",
+       0.167,
+       0.268
+      ],
+      [
+       "culture",
+       0.334,
+       0.797
+      ],
+      [
+       ":",
+       1.023,
+       1.249
+      ],
+      [
+       "Le",
+       1.275,
+       1.325
+      ],
+      [
+       "mot",
+       1.381,
+       1.551
+      ],
+      [
+       "chat",
+       1.627,
+       1.929
+      ],
+      [
+       "compte",
+       1.994,
+       2.381
+      ],
+      [
+       "1",
+       2.457,
+       2.608
+      ],
+      [
+       "seule",
+       2.658,
+       2.91
+      ],
+      [
+       "voyelle,",
+       2.966,
+       3.513
+      ],
+      [
+       "le",
+       3.563,
+       3.664
+      ],
+      [
+       "a,",
+       3.815,
+       4.042
+      ],
+      [
+       "et",
+       4.143,
+       4.344
+      ],
+      [
+       "3",
+       4.495,
+       4.646
+      ],
+      [
+       "consonnes",
+       4.699,
+       5.174
+      ],
+      [
+       ":",
+       5.363,
+       5.551
+      ],
+      [
+       "c,",
+       5.664,
+       6.155
+      ],
+      [
+       "h",
+       6.344,
+       6.532
+      ],
+      [
+       "et",
+       6.633,
+       6.834
+      ],
+      [
+       "t.",
+       6.985,
+       7.287
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quelle est la dernière lettre de l'alphabet français ?",
+   "choices": [
+    "Y",
+    "Z",
+    "X"
+   ],
+   "correct": 1,
+   "fact": "Le Z avait disparu de l'alphabet latin, puis il est revenu pour écrire des mots grecs.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-07-alphabet/i3-q.mp3",
+     "sec": 7.108254,
+     "text": "Petit bonus entre deux questions : Quelle est la dernière lettre de l'alphabet français : Y, Z, ou X ?",
+     "words": [
+      [
+       "Petit",
+       0.189,
+       0.226
+      ],
+      [
+       "bonus",
+       0.276,
+       0.528
+      ],
+      [
+       "entre",
+       0.566,
+       0.755
+      ],
+      [
+       "deux",
+       0.785,
+       0.906
+      ],
+      [
+       "questions",
+       0.943,
+       1.283
+      ],
+      [
+       ":",
+       1.509,
+       1.736
+      ],
+      [
+       "Quelle",
+       1.761,
+       1.887
+      ],
+      [
+       "est",
+       1.906,
+       1.962
+      ],
+      [
+       "la",
+       2.012,
+       2.113
+      ],
+      [
+       "dernière",
+       2.172,
+       2.642
+      ],
+      [
+       "lettre",
+       2.685,
+       2.943
+      ],
+      [
+       "de",
+       2.993,
+       3.094
+      ],
+      [
+       "l'alphabet",
+       3.151,
+       3.547
+      ],
+      [
+       "français",
+       3.597,
+       4
+      ],
+      [
+       ":",
+       4.264,
+       4.528
+      ],
+      [
+       "Y,",
+       4.792,
+       5.472
+      ],
+      [
+       "Z,",
+       5.679,
+       6.151
+      ],
+      [
+       "ou",
+       6.239,
+       6.415
+      ],
+      [
+       "X",
+       6.679,
+       6.943
+      ],
+      [
+       "?",
+       7.019,
+       7.094
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/i3-a.mp3",
+     "sec": 1.403197,
+     "text": "Eh oui : Z !",
+     "words": [
+      [
+       "Eh",
+       0.072,
+       0.103
+      ],
+      [
+       "oui",
+       0.178,
+       0.405
+      ],
+      [
+       ":",
+       0.631,
+       0.857
+      ],
+      [
+       "Z",
+       1.046,
+       1.235
+      ],
+      [
+       "!",
+       1.31,
+       1.386
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-07-alphabet/i3-f.mp3",
+     "sec": 6.142268,
+     "text": "Petit bonus : Le Z avait disparu de l'alphabet latin, puis il est revenu pour écrire des mots grecs.",
+     "words": [
+      [
+       "Petit",
+       0.134,
+       0.172
+      ],
+      [
+       "bonus",
+       0.235,
+       0.549
+      ],
+      [
+       ":",
+       0.775,
+       1.002
+      ],
+      [
+       "Le",
+       1.052,
+       1.153
+      ],
+      [
+       "Z",
+       1.341,
+       1.53
+      ],
+      [
+       "avait",
+       1.593,
+       1.908
+      ],
+      [
+       "disparu",
+       1.961,
+       2.36
+      ],
+      [
+       "de",
+       2.386,
+       2.436
+      ],
+      [
+       "l'alphabet",
+       2.474,
+       2.889
+      ],
+      [
+       "latin,",
+       2.939,
+       3.568
+      ],
+      [
+       "puis",
+       3.613,
+       3.794
+      ],
+      [
+       "il",
+       3.895,
+       4.096
+      ],
+      [
+       "est",
+       4.115,
+       4.172
+      ],
+      [
+       "revenu",
+       4.247,
+       4.7
+      ],
+      [
+       "pour",
+       4.775,
+       5.077
+      ],
+      [
+       "écrire",
+       5.115,
+       5.455
+      ],
+      [
+       "des",
+       5.474,
+       5.53
+      ],
+      [
+       "mots",
+       5.56,
+       5.681
+      ],
+      [
+       "grecs.",
+       5.719,
+       6.134
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "L'alphabet hébreu compte 30 lettres.",
+   "answer": false,
+   "fact": "Il en compte 22, qui sont toutes des consonnes, et il s'écrit de droite à gauche.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-07-alphabet/i4-q.mp3",
+     "sec": 4.898594,
+     "text": "Une question à côté, pour le plaisir : Vrai ou faux : L'alphabet hébreu compte 30 lettres.",
+     "words": [
+      [
+       "Une",
+       0.054,
+       0.065
+      ],
+      [
+       "question",
+       0.099,
+       0.367
+      ],
+      [
+       "à",
+       0.443,
+       0.518
+      ],
+      [
+       "côté,",
+       0.563,
+       0.82
+      ],
+      [
+       "pour",
+       0.85,
+       0.971
+      ],
+      [
+       "le",
+       0.996,
+       1.046
+      ],
+      [
+       "plaisir",
+       1.094,
+       1.424
+      ],
+      [
+       ":",
+       1.612,
+       1.801
+      ],
+      [
+       "Vrai",
+       1.877,
+       2.103
+      ],
+      [
+       "ou",
+       2.153,
+       2.254
+      ],
+      [
+       "faux",
+       2.299,
+       2.48
+      ],
+      [
+       ":",
+       2.631,
+       2.782
+      ],
+      [
+       "L'alphabet",
+       2.82,
+       3.235
+      ],
+      [
+       "hébreu",
+       3.285,
+       3.612
+      ],
+      [
+       "compte",
+       3.666,
+       3.99
+      ],
+      [
+       "30",
+       4.141,
+       4.443
+      ],
+      [
+       "lettres.",
+       4.499,
+       4.895
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/i4-a.mp3",
+     "sec": 1.245896,
+     "text": "Eh non, c'est faux.",
+     "words": [
+      [
+       "Eh",
+       0.156,
+       0.187
+      ],
+      [
+       "non,",
+       0.224,
+       0.564
+      ],
+      [
+       "c'est",
+       0.602,
+       0.715
+      ],
+      [
+       "faux.",
+       0.775,
+       1.243
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-07-alphabet/i4-f.mp3",
+     "sec": 6.592562,
+     "text": "Pour briller en société : Il en compte 22, qui sont toutes des consonnes, et il s'écrit de droite à gauche.",
+     "words": [
+      [
+       "Pour",
+       0.061,
+       0.085
+      ],
+      [
+       "briller",
+       0.161,
+       0.538
+      ],
+      [
+       "en",
+       0.588,
+       0.689
+      ],
+      [
+       "société",
+       0.745,
+       1.142
+      ],
+      [
+       ":",
+       1.406,
+       1.67
+      ],
+      [
+       "Il",
+       1.695,
+       1.745
+      ],
+      [
+       "en",
+       1.821,
+       1.972
+      ],
+      [
+       "compte",
+       2.015,
+       2.274
+      ],
+      [
+       "22,",
+       2.5,
+       3.179
+      ],
+      [
+       "qui",
+       3.217,
+       3.33
+      ],
+      [
+       "sont",
+       3.391,
+       3.632
+      ],
+      [
+       "toutes",
+       3.654,
+       3.783
+      ],
+      [
+       "des",
+       3.821,
+       3.934
+      ],
+      [
+       "consonnes,",
+       3.988,
+       4.689
+      ],
+      [
+       "et",
+       4.714,
+       4.764
+      ],
+      [
+       "il",
+       4.79,
+       4.84
+      ],
+      [
+       "s'écrit",
+       4.915,
+       5.293
+      ],
+      [
+       "de",
+       5.444,
+       5.745
+      ],
+      [
+       "droite",
+       5.783,
+       6.047
+      ],
+      [
+       "à",
+       6.085,
+       6.123
+      ],
+      [
+       "gauche.",
+       6.177,
+       6.576
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel mot contient les 5 voyelles a, e, i, o et u ?",
+   "choices": [
+    "Bouteille",
+    "Équation",
+    "Chocolat"
+   ],
+   "correct": 1,
+   "fact": "Dialogue et éducation contiennent eux aussi les 5 voyelles à la fois.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-07-alphabet/i5-q.mp3",
+     "sec": 10.344467,
+     "text": "Une question à côté, pour le plaisir : Quel mot contient les 5 voyelles a, e, i, o et u : Bouteille, Équation, ou Chocolat ?",
+     "words": [
+      [
+       "Une",
+       0.128,
+       0.151
+      ],
+      [
+       "question",
+       0.185,
+       0.453
+      ],
+      [
+       "à",
+       0.528,
+       0.604
+      ],
+      [
+       "côté,",
+       0.649,
+       0.906
+      ],
+      [
+       "pour",
+       0.936,
+       1.057
+      ],
+      [
+       "le",
+       1.082,
+       1.132
+      ],
+      [
+       "plaisir",
+       1.179,
+       1.509
+      ],
+      [
+       ":",
+       1.774,
+       2.038
+      ],
+      [
+       "Quel",
+       2.063,
+       2.264
+      ],
+      [
+       "mot",
+       2.34,
+       2.566
+      ],
+      [
+       "contient",
+       2.626,
+       3.019
+      ],
+      [
+       "les",
+       3.075,
+       3.245
+      ],
+      [
+       "5",
+       3.321,
+       3.547
+      ],
+      [
+       "voyelles",
+       3.604,
+       4
+      ],
+      [
+       "a,",
+       4.189,
+       4.755
+      ],
+      [
+       "e,",
+       4.83,
+       5.283
+      ],
+      [
+       "i,",
+       5.321,
+       5.811
+      ],
+      [
+       "o",
+       5.962,
+       6.113
+      ],
+      [
+       "et",
+       6.239,
+       6.491
+      ],
+      [
+       "u",
+       6.679,
+       6.868
+      ],
+      [
+       ":",
+       7.208,
+       7.547
+      ],
+      [
+       "Bouteille,",
+       7.623,
+       8.415
+      ],
+      [
+       "Équation,",
+       8.547,
+       9.132
+      ],
+      [
+       "ou",
+       9.308,
+       9.66
+      ],
+      [
+       "Chocolat",
+       9.736,
+       10.189
+      ],
+      [
+       "?",
+       10.264,
+       10.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-07-alphabet/i5-a.mp3",
+     "sec": 1.443583,
+     "text": "C'est Équation !",
+     "words": [
+      [
+       "C'est",
+       0.142,
+       0.302
+      ],
+      [
+       "Équation",
+       0.377,
+       0.83
+      ],
+      [
+       "!",
+       0.906,
+       0.981
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-07-alphabet/i5-f.mp3",
+     "sec": 5.669637,
+     "text": "Détail amusant : Dialogue et éducation contiennent eux aussi les 5 voyelles à la fois.",
+     "words": [
+      [
+       "Détail",
+       0.065,
+       0.299
+      ],
+      [
+       "amusant",
+       0.349,
+       0.676
+      ],
+      [
+       ":",
+       0.903,
+       1.129
+      ],
+      [
+       "Dialogue",
+       1.196,
+       1.733
+      ],
+      [
+       "et",
+       1.809,
+       1.959
+      ],
+      [
+       "éducation",
+       2.073,
+       2.714
+      ],
+      [
+       "contiennent",
+       2.835,
+       3.695
+      ],
+      [
+       "eux",
+       3.733,
+       3.846
+      ],
+      [
+       "aussi",
+       3.909,
+       4.224
+      ],
+      [
+       "les",
+       4.28,
+       4.45
+      ],
+      [
+       "5",
+       4.526,
+       4.752
+      ],
+      [
+       "voyelles",
+       4.809,
+       5.129
+      ],
+      [
+       "à",
+       5.167,
+       5.205
+      ],
+      [
+       "la",
+       5.23,
+       5.28
+      ],
+      [
+       "fois.",
+       5.341,
+       5.658
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 6,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Crée ton quiz gratuit sur youqwiz.com"
+ },
+ "meta": {
+  "description": "Un quiz MOTS en 51 questions, 4 niveaux : facile, moyen, difficile, impossible. Niveaux : 19 facile, 14 moyens, 12 difficiles, 6 impossible. Compte tes points et dis ton score en commentaire 👇 Le meilleur score est félicité dès le lendemain 🏆\n\n🎮 Compare ton score avec tes amis sur https://youqwiz.com/quiz-du-jour/2026-12-07-alphabet\n🔔 Abonne-toi : un quiz par jour à 17 h 30.\n\n#quiz #alphabet #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n00:10 Niveau facile\n05:03 Niveau moyen\n08:59 Niveau difficile\n12:10 Niveau impossible\n14:17 Ton score\n14:28 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "alphabet",
+   "petit bac",
+   "nomme un mot",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Reconnais",
+   "line2": "51 MOTS",
+   "emoji": "🔤",
+   "sticker": "IMPOSSIBLE ?",
+   "layouts": [
+    3,
+    1
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Seuls les génies finissent 🧠 Nomme 51 MOTS qui commencent par… #Shorts",
+  "shortDescription": "La réponse + 51 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "ES-TU UN GÉNIE ?",
+   "line": "8 questions pour le savoir 🧠"
+  },
+  "short2": {
+   "title": "Mode EXPERT activé 🧠🔥 Nomme 51 MOTS qui commencent par… #Shorts",
+   "description": "La réponse + 51 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "MODE EXPERT",
+   "line": "les 8 questions que personne n'a 👑"
+  },
+  "short3": {
+   "title": "Tu passes la 5e ? 😏 Nomme 51 MOTS qui commencent par… #Shorts",
+   "description": "La réponse + 51 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "ÇA SE CORSE",
+   "line": "8 questions, 3 secondes chacune ⏱️"
+  },
+  "social": {
+   "caption": "Quiz du jour : Nomme 51 MOTS qui commencent par… ⏱️ 3 secondes par question, personne ne finit 😱",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "alphabet",
+    "petitbac"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 10.033333333333333,
+    "title": "Niveau facile"
+   },
+   {
+    "at": 303,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 539.1,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 730.3,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 857.3,
+    "title": "Ton score"
+   },
+   {
+    "at": 868.3666666666667,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/139b82cf3489857f.mp3",
+   "sec": 2.583492,
+   "text": "Premier niveau, zéro pression. On démarre.",
+   "words": [
+    [
+     "Premier",
+     0.183,
+     0.236
+    ],
+    [
+     "niveau,",
+     0.279,
+     0.839
+    ],
+    [
+     "zéro",
+     0.915,
+     1.141
+    ],
+    [
+     "pression.",
+     1.191,
+     1.821
+    ],
+    [
+     "On",
+     1.871,
+     1.972
+    ],
+    [
+     "démarre.",
+     2.022,
+     2.575
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/562d27da613d6568.mp3",
+   "sec": 3.392041,
+   "text": "Niveau moyen. Là, il faut réfléchir un peu.",
+   "words": [
+    [
+     "Niveau",
+     0.113,
+     0.453
+    ],
+    [
+     "moyen.",
+     0.541,
+     1.283
+    ],
+    [
+     "Là,",
+     1.434,
+     1.811
+    ],
+    [
+     "il",
+     1.861,
+     1.962
+    ],
+    [
+     "faut",
+     1.992,
+     2.113
+    ],
+    [
+     "réfléchir",
+     2.163,
+     2.642
+    ],
+    [
+     "un",
+     2.667,
+     2.717
+    ],
+    [
+     "peu.",
+     2.774,
+     3.396
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/9292c5c2b3eaf3b8.mp3",
+   "sec": 3.17585,
+   "text": "Niveau difficile. Respect si tu continues sans faute.",
+   "words": [
+    [
+     "Niveau",
+     0.066,
+     0.3
+    ],
+    [
+     "difficile.",
+     0.36,
+     1.356
+    ],
+    [
+     "Respect",
+     1.413,
+     1.809
+    ],
+    [
+     "si",
+     1.859,
+     1.96
+    ],
+    [
+     "tu",
+     2.01,
+     2.111
+    ],
+    [
+     "continues",
+     2.156,
+     2.564
+    ],
+    [
+     "sans",
+     2.594,
+     2.715
+    ],
+    [
+     "faute.",
+     2.765,
+     3.168
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/978dc0ef4036d7a4.mp3",
+   "sec": 3.086417,
+   "text": "Niveau impossible. Seuls les génies…",
+   "words": [
+    [
+     "Niveau",
+     0.051,
+     0.436
+    ],
+    [
+     "impossible.",
+     0.539,
+     1.832
+    ],
+    [
+     "Seuls",
+     1.92,
+     2.247
+    ],
+    [
+     "les",
+     2.304,
+     2.474
+    ],
+    [
+     "génies…",
+     2.568,
+     3.077
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/ab5dfab8b92b7b99.mp3",
+   "sec": 5.211156,
+   "text": "Alors, combien de points ? Écris ton score en commentaire, le meilleur est félicité dès demain !",
+   "words": [
+    [
+     "Alors,",
+     0.065,
+     0.302
+    ],
+    [
+     "combien",
+     0.347,
+     0.604
+    ],
+    [
+     "de",
+     0.654,
+     0.755
+    ],
+    [
+     "points",
+     0.787,
+     0.981
+    ],
+    [
+     "?",
+     1.283,
+     1.585
+    ],
+    [
+     "Écris",
+     1.623,
+     1.811
+    ],
+    [
+     "ton",
+     1.849,
+     1.962
+    ],
+    [
+     "score",
+     2.012,
+     2.264
+    ],
+    [
+     "en",
+     2.314,
+     2.415
+    ],
+    [
+     "commentaire,",
+     2.465,
+     3.17
+    ],
+    [
+     "le",
+     3.245,
+     3.396
+    ],
+    [
+     "meilleur",
+     3.438,
+     3.774
+    ],
+    [
+     "est",
+     3.811,
+     3.925
+    ],
+    [
+     "félicité",
+     3.95,
+     4.453
+    ],
+    [
+     "dès",
+     4.547,
+     4.83
+    ],
+    [
+     "demain",
+     4.868,
+     5.057
+    ],
+    [
+     "!",
+     5.132,
+     5.208
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/d36feb65eb633a4a.mp3",
+   "sec": 3.694399,
+   "text": "Un quiz par jour, gratuit. Abonne-toi pour ne pas rater le prochain.",
+   "words": [
+    [
+     "Un",
+     0.053,
+     0.063
+    ],
+    [
+     "quiz",
+     0.139,
+     0.441
+    ],
+    [
+     "par",
+     0.479,
+     0.592
+    ],
+    [
+     "jour,",
+     0.652,
+     1.12
+    ],
+    [
+     "gratuit.",
+     1.177,
+     2.026
+    ],
+    [
+     "Abonne-toi",
+     2.076,
+     2.479
+    ],
+    [
+     "pour",
+     2.524,
+     2.705
+    ],
+    [
+     "ne",
+     2.755,
+     2.856
+    ],
+    [
+     "pas",
+     2.875,
+     2.931
+    ],
+    [
+     "rater",
+     2.969,
+     3.158
+    ],
+    [
+     "le",
+     3.183,
+     3.233
+    ],
+    [
+     "prochain.",
+     3.29,
+     3.686
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/a35f2bbf15425966.mp3",
+   "sec": 3.53127,
+   "text": "Partage cette vidéo à quelqu'un qui pense faire mieux que toi. On verra.",
+   "words": [
+    [
+     "Partage",
+     0.171,
+     0.358
+    ],
+    [
+     "cette",
+     0.384,
+     0.509
+    ],
+    [
+     "vidéo",
+     0.559,
+     0.811
+    ],
+    [
+     "à",
+     0.887,
+     0.962
+    ],
+    [
+     "quelqu'un",
+     0.992,
+     1.339
+    ],
+    [
+     "qui",
+     1.396,
+     1.566
+    ],
+    [
+     "pense",
+     1.604,
+     1.792
+    ],
+    [
+     "faire",
+     1.83,
+     2.019
+    ],
+    [
+     "mieux",
+     2.044,
+     2.17
+    ],
+    [
+     "que",
+     2.207,
+     2.321
+    ],
+    [
+     "toi.",
+     2.396,
+     3.075
+    ],
+    [
+     "On",
+     3.101,
+     3.151
+    ],
+    [
+     "verra.",
+     3.188,
+     3.528
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/c14b1324579c94db.mp3",
+   "sec": 3.584512,
+   "text": "Content de te revoir sur YouQwiz ! Échauffe tes neurones, c'est parti !",
+   "words": [
+    [
+     "Content",
+     0.194,
+     0.246
+    ],
+    [
+     "de",
+     0.272,
+     0.322
+    ],
+    [
+     "te",
+     0.372,
+     0.473
+    ],
+    [
+     "revoir",
+     0.523,
+     0.85
+    ],
+    [
+     "sur",
+     0.888,
+     1.001
+    ],
+    [
+     "YouQwiz",
+     1.058,
+     1.529
+    ],
+    [
+     "!",
+     1.643,
+     1.756
+    ],
+    [
+     "Échauffe",
+     1.831,
+     2.133
+    ],
+    [
+     "tes",
+     2.152,
+     2.209
+    ],
+    [
+     "neurones,",
+     2.254,
+     2.888
+    ],
+    [
+     "c'est",
+     2.926,
+     3.114
+    ],
+    [
+     "parti",
+     3.164,
+     3.416
+    ],
+    [
+     "!",
+     3.492,
+     3.567
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-07-alphabet/intro.mp3",
+   "sec": 5.127007,
+   "text": "Nomme 51 Mots qui commencent par ! Allez, montre-moi ce que tu vaux !",
+   "words": [
+    [
+     "Nomme",
+     0.188,
+     0.298
+    ],
+    [
+     "51",
+     0.524,
+     1.053
+    ],
+    [
+     "Mots",
+     1.354,
+     1.807
+    ],
+    [
+     "qui",
+     1.826,
+     1.883
+    ],
+    [
+     "commencent",
+     1.928,
+     2.336
+    ],
+    [
+     "par",
+     2.411,
+     2.637
+    ],
+    [
+     "!",
+     2.826,
+     3.015
+    ],
+    [
+     "Allez,",
+     3.065,
+     3.619
+    ],
+    [
+     "montre-moi",
+     3.649,
+     4.071
+    ],
+    [
+     "ce",
+     4.097,
+     4.147
+    ],
+    [
+     "que",
+     4.185,
+     4.298
+    ],
+    [
+     "tu",
+     4.348,
+     4.449
+    ],
+    [
+     "vaux",
+     4.499,
+     4.675
+    ],
+    [
+     "!",
+     4.864,
+     5.128
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/14d1c20211c61508.mp3",
+   "sec": 7.25424,
+   "text": "Teste tes amis : qui te connaît vraiment ? Crée ton quiz perso en deux minutes, gratuit, sur youqwiz point com.",
+   "words": [
+    [
+     "Teste",
+     0.191,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "amis",
+     0.513,
+     0.755
+    ],
+    [
+     ":",
+     0.943,
+     1.132
+    ],
+    [
+     "qui",
+     1.189,
+     1.358
+    ],
+    [
+     "te",
+     1.459,
+     1.66
+    ],
+    [
+     "connaît",
+     1.698,
+     2.038
+    ],
+    [
+     "vraiment",
+     2.079,
+     2.415
+    ],
+    [
+     "?",
+     2.755,
+     3.094
+    ],
+    [
+     "Crée",
+     3.12,
+     3.321
+    ],
+    [
+     "ton",
+     3.377,
+     3.547
+    ],
+    [
+     "quiz",
+     3.608,
+     3.849
+    ],
+    [
+     "perso",
+     3.937,
+     4.377
+    ],
+    [
+     "en",
+     4.453,
+     4.604
+    ],
+    [
+     "deux",
+     4.634,
+     4.755
+    ],
+    [
+     "minutes,",
+     4.792,
+     5.283
+    ],
+    [
+     "gratuit,",
+     5.34,
+     5.962
+    ],
+    [
+     "sur",
+     6.019,
+     6.189
+    ],
+    [
+     "youqwiz",
+     6.264,
+     6.717
+    ],
+    [
+     "point",
+     6.729,
+     6.792
+    ],
+    [
+     "com.",
+     6.887,
+     7.245
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/c41e7f0ef97df384.mp3",
+   "sec": 5.895624,
+   "text": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !",
+   "words": [
+    [
+     "Envie",
+     0.128,
+     0.226
+    ],
+    [
+     "de",
+     0.252,
+     0.302
+    ],
+    [
+     "continuer",
+     0.345,
+     0.755
+    ],
+    [
+     "?",
+     1.019,
+     1.283
+    ],
+    [
+     "Clique",
+     1.321,
+     1.585
+    ],
+    [
+     "sur",
+     1.642,
+     1.811
+    ],
+    [
+     "une",
+     1.868,
+     2.038
+    ],
+    [
+     "vidéo",
+     2.113,
+     2.491
+    ],
+    [
+     "pour",
+     2.521,
+     2.642
+    ],
+    [
+     "ton",
+     2.698,
+     2.868
+    ],
+    [
+     "prochain",
+     2.925,
+     3.245
+    ],
+    [
+     "quiz,",
+     3.321,
+     4
+    ],
+    [
+     "ou",
+     4.025,
+     4.075
+    ],
+    [
+     "abonne-toi",
+     4.176,
+     4.755
+    ],
+    [
+     "pour",
+     4.83,
+     5.132
+    ],
+    [
+     "celui",
+     5.182,
+     5.434
+    ],
+    [
+     "de",
+     5.459,
+     5.509
+    ],
+    [
+     "demain",
+     5.566,
+     5.811
+    ],
+    [
+     "!",
+     5.849,
+     5.887
+    ]
+   ]
+  }
+ }
+}
