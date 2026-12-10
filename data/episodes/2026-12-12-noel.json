@@ -1,0 +1,6487 @@
+{
+ "id": "2026-12-12-noel",
+ "pillar": "culture",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 2,
+ "style": {
+  "pattern": "stripes",
+  "timer": "ring",
+  "reveal": "pop",
+  "card": "round",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Appelle la famille, on joue ensemble !",
+   "voice": "Content de te revoir sur YouQwiz ! Appelle la famille, on joue ensemble !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "✍️ Note tes points, on compare à la fin",
+  "subscribe": {
+   "title": "Tu aimes ? Abonne-toi 👇",
+   "sub": "ça aide la chaîne et ça ne coûte rien 🙏",
+   "voice": "Si tu aimes, abonne-toi. Ça aide la chaîne, et ça ne coûte rien."
+  },
+  "levels": {
+   "facile": {
+    "card": "Premier niveau, zéro pression 🙂",
+    "voice": "Premier niveau, zéro pression. On démarre."
+   },
+   "moyen": {
+    "card": "Les choses sérieuses commencent 💪",
+    "voice": "Niveau moyen. Les choses sérieuses commencent."
+   },
+   "difficile": {
+    "card": "Accroche-toi 😰",
+    "voice": "Niveau difficile. Accroche-toi !"
+   },
+   "impossible": {
+    "card": "Même moi je sèche 😈",
+    "voice": "Niveau impossible. Même moi, je sèche sur certains."
+   }
+  },
+  "scoreVoice": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+  "outro": {
+   "title": "Bravo d'être allé jusqu'au bout 🏁",
+   "voice": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !"
+  },
+  "packshot": {
+   "headline": "Crée GRATUITEMENT tes quiz personnalisés",
+   "sub": "à partager avec tes amis 🎉",
+   "cta": "👉 youqwiz.com",
+   "voice": "Crée gratuitement tes quiz personnalisés, à partager avec tes amis, sur youqwiz point com."
+  },
+  "rule": "4 réponses, une seule bonne 🧠 Réponds avant la fin du chrono ⭐",
+  "ruleVoice": "Quatre réponses, une seule bonne. Réponds avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !"
+ },
+ "title": "40 questions de NOËL 🎄🎁⛄ Presque personne n'a tout bon",
+ "question": "",
+ "intro": {
+  "hook": "40 QUESTIONS spécial NOËL",
+  "sub": "Une seule bonne réponse sur quatre 🎯"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "« Mon beau sapin, roi des… » quoi ?",
+    "choices": [
+     "jardins",
+     "montagnes",
+     "champs",
+     "forêts"
+    ],
+    "correct": 3
+   },
+   "answer": "forêts",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/0-q.mp3",
+     "sec": 2.69712,
+     "text": "« Mon beau sapin, roi des… » quoi ?",
+     "words": [
+      [
+       "«",
+       0.21,
+       0.233
+      ],
+      [
+       "Mon",
+       0.244,
+       0.278
+      ],
+      [
+       "beau",
+       0.368,
+       0.731
+      ],
+      [
+       "sapin,",
+       0.844,
+       1.41
+      ],
+      [
+       "roi",
+       1.542,
+       1.938
+      ],
+      [
+       "des…",
+       2.033,
+       2.467
+      ],
+      [
+       "»",
+       2.468,
+       2.468
+      ],
+      [
+       "quoi",
+       2.498,
+       2.618
+      ],
+      [
+       "?",
+       2.656,
+       2.694
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/0-a.mp3",
+     "sec": 1.512653,
+     "text": "forêts, évidemment !",
+     "words": [
+      [
+       "forêts,",
+       0.321,
+       0.83
+      ],
+      [
+       "évidemment",
+       0.906,
+       1.358
+      ],
+      [
+       "!",
+       1.434,
+       1.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel petit agrume est souvent dans les paniers de Noël ?",
+    "choices": [
+     "Le pamplemousse",
+     "Le citron vert",
+     "La clémentine",
+     "La pastèque"
+    ],
+    "correct": 2
+   },
+   "answer": "La clémentine",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/1-q.mp3",
+     "sec": 5.512902,
+     "text": "Facile, celle-là. Enfin, je crois. Quel petit agrume est souvent dans les paniers de Noël ?",
+     "words": [
+      [
+       "Facile,",
+       0.192,
+       0.453
+      ],
+      [
+       "celle-là.",
+       0.478,
+       1.019
+      ],
+      [
+       "Enfin,",
+       1.082,
+       1.509
+      ],
+      [
+       "je",
+       1.559,
+       1.66
+      ],
+      [
+       "crois.",
+       1.698,
+       1.962
+      ],
+      [
+       "Quel",
+       2.163,
+       2.642
+      ],
+      [
+       "petit",
+       2.705,
+       3.019
+      ],
+      [
+       "agrume",
+       3.075,
+       3.472
+      ],
+      [
+       "est",
+       3.566,
+       3.849
+      ],
+      [
+       "souvent",
+       3.896,
+       4.226
+      ],
+      [
+       "dans",
+       4.257,
+       4.377
+      ],
+      [
+       "les",
+       4.396,
+       4.453
+      ],
+      [
+       "paniers",
+       4.528,
+       4.83
+      ],
+      [
+       "de",
+       4.856,
+       4.906
+      ],
+      [
+       "Noël",
+       4.981,
+       5.358
+      ],
+      [
+       "?",
+       5.434,
+       5.509
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/1-a.mp3",
+     "sec": 2.127982,
+     "text": "Réponse : La clémentine !",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.604
+      ],
+      [
+       ":",
+       0.83,
+       1.057
+      ],
+      [
+       "La",
+       1.082,
+       1.132
+      ],
+      [
+       "clémentine",
+       1.233,
+       2.038
+      ],
+      [
+       "!",
+       2.075,
+       2.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Par où le Père Noël entre-t-il dans les maisons ?",
+    "choices": [
+     "Le garage",
+     "La cave",
+     "Le grenier",
+     "La cheminée"
+    ],
+    "correct": 3
+   },
+   "answer": "La cheminée",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/2-q.mp3",
+     "sec": 2.474444,
+     "text": "Par où le Père Noël entre-t-il dans les maisons ?",
+     "words": [
+      [
+       "Par",
+       0.099,
+       0.122
+      ],
+      [
+       "où",
+       0.172,
+       0.273
+      ],
+      [
+       "le",
+       0.323,
+       0.424
+      ],
+      [
+       "Père",
+       0.499,
+       0.65
+      ],
+      [
+       "Noël",
+       0.726,
+       1.179
+      ],
+      [
+       "entre-t-il",
+       1.229,
+       1.707
+      ],
+      [
+       "dans",
+       1.737,
+       1.858
+      ],
+      [
+       "les",
+       1.896,
+       2.009
+      ],
+      [
+       "maisons",
+       2.069,
+       2.386
+      ],
+      [
+       "?",
+       2.424,
+       2.462
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/2-a.mp3",
+     "sec": 1.737279,
+     "text": "Eh oui : La cheminée !",
+     "words": [
+      [
+       "Eh",
+       0.131,
+       0.151
+      ],
+      [
+       "oui",
+       0.208,
+       0.377
+      ],
+      [
+       ":",
+       0.642,
+       0.906
+      ],
+      [
+       "La",
+       0.956,
+       1.057
+      ],
+      [
+       "cheminée",
+       1.132,
+       1.66
+      ],
+      [
+       "!",
+       1.698,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "De quelle couleur est le manteau du Père Noël ?",
+    "choices": [
+     "Vert",
+     "Rouge",
+     "Bleu",
+     "Rose"
+    ],
+    "correct": 1
+   },
+   "answer": "Rouge",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/3-q.mp3",
+     "sec": 3.420295,
+     "text": "Question suivante. De quelle couleur est le manteau du Père Noël ?",
+     "words": [
+      [
+       "Question",
+       0.194,
+       0.248
+      ],
+      [
+       "suivante.",
+       0.278,
+       0.776
+      ],
+      [
+       "De",
+       0.953,
+       1.305
+      ],
+      [
+       "quelle",
+       1.337,
+       1.531
+      ],
+      [
+       "couleur",
+       1.578,
+       1.908
+      ],
+      [
+       "est",
+       1.965,
+       2.135
+      ],
+      [
+       "le",
+       2.16,
+       2.21
+      ],
+      [
+       "manteau",
+       2.286,
+       2.663
+      ],
+      [
+       "du",
+       2.689,
+       2.739
+      ],
+      [
+       "Père",
+       2.776,
+       2.965
+      ],
+      [
+       "Noël",
+       3.015,
+       3.342
+      ],
+      [
+       "?",
+       3.38,
+       3.418
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/3-a.mp3",
+     "sec": 1.9,
+     "text": "Rouge, évidemment !",
+     "words": [
+      [
+       "Rouge,",
+       0.313,
+       0.527
+      ],
+      [
+       "évidemment",
+       0.603,
+       1.055
+      ],
+      [
+       "!",
+       1.093,
+       1.131
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quels animaux tirent le traîneau du Père Noël ?",
+    "choices": [
+     "Des chevaux",
+     "Des loups",
+     "Des rennes",
+     "Des ours"
+    ],
+    "correct": 2
+   },
+   "answer": "Des rennes",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/4-q.mp3",
+     "sec": 5.435828,
+     "text": "Facile, celle-là. Enfin, je crois. Quels animaux tirent le traîneau du Père Noël ?",
+     "words": [
+      [
+       "Facile,",
+       0.259,
+       0.642
+      ],
+      [
+       "celle-là.",
+       0.66,
+       0.981
+      ],
+      [
+       "Enfin,",
+       1.158,
+       1.811
+      ],
+      [
+       "je",
+       1.861,
+       1.962
+      ],
+      [
+       "crois.",
+       2,
+       2.264
+      ],
+      [
+       "Quels",
+       2.516,
+       3.245
+      ],
+      [
+       "animaux",
+       3.306,
+       3.698
+      ],
+      [
+       "tirent",
+       3.758,
+       4.075
+      ],
+      [
+       "le",
+       4.101,
+       4.151
+      ],
+      [
+       "traîneau",
+       4.226,
+       4.604
+      ],
+      [
+       "du",
+       4.654,
+       4.755
+      ],
+      [
+       "Père",
+       4.792,
+       4.906
+      ],
+      [
+       "Noël",
+       4.981,
+       5.283
+      ],
+      [
+       "?",
+       5.358,
+       5.434
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/4-a.mp3",
+     "sec": 2.028685,
+     "text": "Bravo si tu avais dit Des rennes.",
+     "words": [
+      [
+       "Bravo",
+       0.306,
+       0.369
+      ],
+      [
+       "si",
+       0.444,
+       0.595
+      ],
+      [
+       "tu",
+       0.621,
+       0.671
+      ],
+      [
+       "avais",
+       0.696,
+       0.897
+      ],
+      [
+       "dit",
+       0.935,
+       1.048
+      ],
+      [
+       "Des",
+       1.142,
+       1.426
+      ],
+      [
+       "rennes.",
+       1.501,
+       2.029
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "À quelle date a lieu la Saint-Sylvestre ?",
+    "choices": [
+     "25 décembre",
+     "1er décembre",
+     "6 janvier",
+     "31 décembre"
+    ],
+    "correct": 3
+   },
+   "answer": "31 décembre",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/5-q.mp3",
+     "sec": 1.89576,
+     "text": "À quelle date a lieu la Saint-Sylvestre ?",
+     "words": [
+      [
+       "À",
+       0.068,
+       0.075
+      ],
+      [
+       "quelle",
+       0.119,
+       0.377
+      ],
+      [
+       "date",
+       0.438,
+       0.679
+      ],
+      [
+       "a",
+       0.717,
+       0.755
+      ],
+      [
+       "lieu",
+       0.785,
+       0.906
+      ],
+      [
+       "la",
+       0.956,
+       1.057
+      ],
+      [
+       "Saint-Sylvestre",
+       1.082,
+       1.736
+      ],
+      [
+       "?",
+       1.811,
+       1.887
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/5-a.mp3",
+     "sec": 1.726304,
+     "text": "Eh oui : 31 décembre !",
+     "words": [
+      [
+       "Eh",
+       0.05,
+       0.062
+      ],
+      [
+       "oui",
+       0.119,
+       0.289
+      ],
+      [
+       ":",
+       0.402,
+       0.515
+      ],
+      [
+       "31",
+       0.591,
+       0.968
+      ],
+      [
+       "décembre",
+       1.025,
+       1.421
+      ],
+      [
+       "!",
+       1.647,
+       1.723
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on le 1er janvier ?",
+    "choices": [
+     "Le jour de l'an",
+     "Mardi gras",
+     "La Chandeleur",
+     "Pâques"
+    ],
+    "correct": 0
+   },
+   "answer": "Le jour de l'an",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/6-q.mp3",
+     "sec": 1.752608,
+     "text": "Comment appelle-t-on le 1er janvier ?",
+     "words": [
+      [
+       "Comment",
+       0.123,
+       0.163
+      ],
+      [
+       "appelle-t-on",
+       0.2,
+       0.691
+      ],
+      [
+       "le",
+       0.741,
+       0.842
+      ],
+      [
+       "1er",
+       0.917,
+       1.219
+      ],
+      [
+       "janvier",
+       1.266,
+       1.597
+      ],
+      [
+       "?",
+       1.672,
+       1.748
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/6-a.mp3",
+     "sec": 2.032812,
+     "text": "Réponse : Le jour de l'an !",
+     "words": [
+      [
+       "Réponse",
+       0.129,
+       0.594
+      ],
+      [
+       ":",
+       0.858,
+       1.122
+      ],
+      [
+       "Le",
+       1.172,
+       1.273
+      ],
+      [
+       "jour",
+       1.334,
+       1.575
+      ],
+      [
+       "de",
+       1.625,
+       1.726
+      ],
+      [
+       "l'an",
+       1.764,
+       1.877
+      ],
+      [
+       "!",
+       1.952,
+       2.028
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel arbre décore-t-on traditionnellement à Noël ?",
+    "choices": [
+     "Le sapin",
+     "Le chêne",
+     "Le palmier",
+     "Le bouleau"
+    ],
+    "correct": 0
+   },
+   "answer": "Le sapin",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/7-q.mp3",
+     "sec": 2.576304,
+     "text": "Quel arbre décore-t-on traditionnellement à Noël ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "arbre",
+       0.226,
+       0.604
+      ],
+      [
+       "décore-t-on",
+       0.654,
+       1.132
+      ],
+      [
+       "traditionnellement",
+       1.185,
+       1.962
+      ],
+      [
+       "à",
+       2,
+       2.038
+      ],
+      [
+       "Noël",
+       2.113,
+       2.491
+      ],
+      [
+       "?",
+       2.528,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/7-a.mp3",
+     "sec": 1.508549,
+     "text": "Eh oui : Le sapin !",
+     "words": [
+      [
+       "Eh",
+       0.065,
+       0.075
+      ],
+      [
+       "oui",
+       0.132,
+       0.302
+      ],
+      [
+       ":",
+       0.491,
+       0.679
+      ],
+      [
+       "Le",
+       0.729,
+       0.83
+      ],
+      [
+       "sapin",
+       0.925,
+       1.358
+      ],
+      [
+       "!",
+       1.434,
+       1.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle région du nord est surnommée la terre du Père Noël ?",
+    "choices": [
+     "La Sicile",
+     "L'Alsace",
+     "La Bretagne",
+     "La Laponie"
+    ],
+    "correct": 3
+   },
+   "answer": "La Laponie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/8-q.mp3",
+     "sec": 3.119342,
+     "text": "Quelle région du nord est surnommée la terre du Père Noël ?",
+     "words": [
+      [
+       "Quelle",
+       0.005,
+       0.167
+      ],
+      [
+       "région",
+       0.232,
+       0.62
+      ],
+      [
+       "du",
+       0.67,
+       0.771
+      ],
+      [
+       "nord",
+       0.831,
+       1.072
+      ],
+      [
+       "est",
+       1.11,
+       1.223
+      ],
+      [
+       "surnommée",
+       1.261,
+       1.676
+      ],
+      [
+       "la",
+       1.702,
+       1.752
+      ],
+      [
+       "terre",
+       1.827,
+       2.204
+      ],
+      [
+       "du",
+       2.23,
+       2.28
+      ],
+      [
+       "Père",
+       2.355,
+       2.582
+      ],
+      [
+       "Noël",
+       2.657,
+       3.035
+      ],
+      [
+       "?",
+       3.072,
+       3.11
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/8-a.mp3",
+     "sec": 1.85576,
+     "text": "Réponse : La Laponie !",
+     "words": [
+      [
+       "Réponse",
+       0.158,
+       0.566
+      ],
+      [
+       ":",
+       0.792,
+       1.019
+      ],
+      [
+       "La",
+       1.044,
+       1.094
+      ],
+      [
+       "Laponie",
+       1.207,
+       1.773
+      ],
+      [
+       "!",
+       1.811,
+       1.849
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel dessert se partage début janvier avec une fève cachée ?",
+    "choices": [
+     "Le gâteau basque",
+     "Le mille-feuille",
+     "La galette des rois",
+     "Le kouign-amann"
+    ],
+    "correct": 2
+   },
+   "answer": "La galette des rois",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/9-q.mp3",
+     "sec": 3.323243,
+     "text": "Quel dessert se partage début janvier avec une fève cachée ?",
+     "words": [
+      [
+       "Quel",
+       0.099,
+       0.14
+      ],
+      [
+       "dessert",
+       0.187,
+       0.518
+      ],
+      [
+       "se",
+       0.568,
+       0.669
+      ],
+      [
+       "partage",
+       0.729,
+       1.121
+      ],
+      [
+       "début",
+       1.159,
+       1.348
+      ],
+      [
+       "janvier",
+       1.404,
+       1.801
+      ],
+      [
+       "avec",
+       1.921,
+       2.404
+      ],
+      [
+       "une",
+       2.442,
+       2.555
+      ],
+      [
+       "fève",
+       2.593,
+       2.857
+      ],
+      [
+       "cachée",
+       2.903,
+       3.235
+      ],
+      [
+       "?",
+       3.272,
+       3.31
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/9-a.mp3",
+     "sec": 2.640907,
+     "text": "Bravo si tu avais dit La galette des rois.",
+     "words": [
+      [
+       "Bravo",
+       0.306,
+       0.369
+      ],
+      [
+       "si",
+       0.445,
+       0.596
+      ],
+      [
+       "tu",
+       0.646,
+       0.747
+      ],
+      [
+       "avais",
+       0.772,
+       0.973
+      ],
+      [
+       "dit",
+       1.03,
+       1.2
+      ],
+      [
+       "La",
+       1.351,
+       1.652
+      ],
+      [
+       "galette",
+       1.728,
+       2.105
+      ],
+      [
+       "des",
+       2.143,
+       2.256
+      ],
+      [
+       "rois.",
+       2.306,
+       2.634
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Sous quelle plante s'embrasse-t-on pour se souhaiter la bonne année ?",
+    "choices": [
+     "Le gui",
+     "Le lierre",
+     "Le muguet",
+     "Le trèfle"
+    ],
+    "correct": 0
+   },
+   "answer": "Le gui",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/10-q.mp3",
+     "sec": 2.87941,
+     "text": "Sous quelle plante s'embrasse-t-on pour se souhaiter la bonne année ?",
+     "words": [
+      [
+       "Sous",
+       0.126,
+       0.151
+      ],
+      [
+       "quelle",
+       0.173,
+       0.302
+      ],
+      [
+       "plante",
+       0.352,
+       0.679
+      ],
+      [
+       "s'embrasse-t-on",
+       0.717,
+       1.434
+      ],
+      [
+       "pour",
+       1.464,
+       1.585
+      ],
+      [
+       "se",
+       1.635,
+       1.736
+      ],
+      [
+       "souhaiter",
+       1.774,
+       2.189
+      ],
+      [
+       "la",
+       2.214,
+       2.264
+      ],
+      [
+       "bonne",
+       2.302,
+       2.491
+      ],
+      [
+       "année",
+       2.541,
+       2.792
+      ],
+      [
+       "?",
+       2.83,
+       2.868
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/10-a.mp3",
+     "sec": 1.749365,
+     "text": "Réponse : Le gui !",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.604
+      ],
+      [
+       ":",
+       0.83,
+       1.056
+      ],
+      [
+       "Le",
+       1.106,
+       1.207
+      ],
+      [
+       "gui",
+       1.302,
+       1.585
+      ],
+      [
+       "!",
+       1.66,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "De quel pays vient l'étoile de Noël, le poinsettia ?",
+    "choices": [
+     "Mexique",
+     "Finlande",
+     "Égypte",
+     "Inde"
+    ],
+    "correct": 0
+   },
+   "answer": "Mexique",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/11-q.mp3",
+     "sec": 3.02322,
+     "text": "De quel pays vient l'étoile de Noël, le poinsettia ?",
+     "words": [
+      [
+       "De",
+       0.061,
+       0.072
+      ],
+      [
+       "quel",
+       0.132,
+       0.373
+      ],
+      [
+       "pays",
+       0.449,
+       0.751
+      ],
+      [
+       "vient",
+       0.814,
+       1.128
+      ],
+      [
+       "l'étoile",
+       1.166,
+       1.506
+      ],
+      [
+       "de",
+       1.531,
+       1.581
+      ],
+      [
+       "Noël,",
+       1.631,
+       2.185
+      ],
+      [
+       "le",
+       2.21,
+       2.26
+      ],
+      [
+       "poinsettia",
+       2.336,
+       3.015
+      ],
+      [
+       "?",
+       3.015,
+       3.015
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/11-a.mp3",
+     "sec": 1.743356,
+     "text": "Mexique, évidemment !",
+     "words": [
+      [
+       "Mexique,",
+       0.257,
+       0.755
+      ],
+      [
+       "évidemment",
+       0.83,
+       1.283
+      ],
+      [
+       "!",
+       1.509,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En Espagne, combien de raisins mange-t-on à minuit le 31 décembre ?",
+    "choices": [
+     "7",
+     "10",
+     "12",
+     "24"
+    ],
+    "correct": 2
+   },
+   "answer": "12",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/12-q.mp3",
+     "sec": 3.838526,
+     "text": "En Espagne, combien de raisins mange-t-on à minuit le 31 décembre ?",
+     "words": [
+      [
+       "En",
+       0.046,
+       0.056
+      ],
+      [
+       "Espagne,",
+       0.131,
+       0.66
+      ],
+      [
+       "combien",
+       0.72,
+       1.113
+      ],
+      [
+       "de",
+       1.163,
+       1.263
+      ],
+      [
+       "raisins",
+       1.309,
+       1.565
+      ],
+      [
+       "mange-t-on",
+       1.615,
+       2.094
+      ],
+      [
+       "à",
+       2.169,
+       2.245
+      ],
+      [
+       "minuit",
+       2.301,
+       2.622
+      ],
+      [
+       "le",
+       2.647,
+       2.697
+      ],
+      [
+       "31",
+       2.848,
+       3.226
+      ],
+      [
+       "décembre",
+       3.301,
+       3.754
+      ],
+      [
+       "?",
+       3.792,
+       3.829
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/12-a.mp3",
+     "sec": 1.821066,
+     "text": "Réponse : 12 !",
+     "words": [
+      [
+       "Réponse",
+       0.139,
+       0.604
+      ],
+      [
+       ":",
+       0.868,
+       1.132
+      ],
+      [
+       "12",
+       1.396,
+       1.66
+      ],
+      [
+       "!",
+       1.736,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment dit-on « Joyeux Noël » en espagnol ?",
+    "choices": [
+     "Buon Natale",
+     "Frohe Weihnachten",
+     "Boas Festas",
+     "Feliz Navidad"
+    ],
+    "correct": 3
+   },
+   "answer": "Feliz Navidad",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/13-q.mp3",
+     "sec": 2.861995,
+     "text": "Comment dit-on « Joyeux Noël » en espagnol ?",
+     "words": [
+      [
+       "Comment",
+       0.176,
+       0.215
+      ],
+      [
+       "dit-on",
+       0.272,
+       0.593
+      ],
+      [
+       "«",
+       0.744,
+       0.895
+      ],
+      [
+       "Joyeux",
+       0.97,
+       1.272
+      ],
+      [
+       "Noël",
+       1.348,
+       1.8
+      ],
+      [
+       "»",
+       1.876,
+       1.951
+      ],
+      [
+       "en",
+       2.001,
+       2.102
+      ],
+      [
+       "espagnol",
+       2.159,
+       2.706
+      ],
+      [
+       "?",
+       2.781,
+       2.857
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/13-a.mp3",
+     "sec": 1.725147,
+     "text": "Feliz Navidad, évidemment !",
+     "words": [
+      [
+       "Feliz",
+       0.121,
+       0.441
+      ],
+      [
+       "Navidad,",
+       0.479,
+       1.121
+      ],
+      [
+       "évidemment",
+       1.196,
+       1.649
+      ],
+      [
+       "!",
+       1.687,
+       1.724
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En Espagne, quel jour les enfants reçoivent-ils surtout leurs cadeaux ?",
+    "choices": [
+     "6 janvier",
+     "1er novembre",
+     "14 juillet",
+     "8 mars"
+    ],
+    "correct": 0
+   },
+   "answer": "6 janvier",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/14-q.mp3",
+     "sec": 4.040136,
+     "text": "En Espagne, quel jour les enfants reçoivent-ils surtout leurs cadeaux ?",
+     "words": [
+      [
+       "En",
+       0.028,
+       0.039
+      ],
+      [
+       "Espagne,",
+       0.114,
+       0.944
+      ],
+      [
+       "quel",
+       0.99,
+       1.171
+      ],
+      [
+       "jour",
+       1.231,
+       1.473
+      ],
+      [
+       "les",
+       1.51,
+       1.624
+      ],
+      [
+       "enfants",
+       1.671,
+       2.001
+      ],
+      [
+       "reçoivent-ils",
+       2.051,
+       2.756
+      ],
+      [
+       "surtout",
+       2.831,
+       3.359
+      ],
+      [
+       "leurs",
+       3.409,
+       3.661
+      ],
+      [
+       "cadeaux",
+       3.707,
+       3.963
+      ],
+      [
+       "?",
+       4.001,
+       4.039
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/14-a.mp3",
+     "sec": 1.651542,
+     "text": "Réponse : 6 janvier !",
+     "words": [
+      [
+       "Réponse",
+       0.124,
+       0.513
+      ],
+      [
+       ":",
+       0.778,
+       1.042
+      ],
+      [
+       "6",
+       1.117,
+       1.193
+      ],
+      [
+       "janvier",
+       1.23,
+       1.495
+      ],
+      [
+       "!",
+       1.57,
+       1.645
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment dit-on « Joyeux Noël » en allemand ?",
+    "choices": [
+     "Frohe Weihnachten",
+     "Feliz Navidad",
+     "Buon Natale",
+     "God Jul"
+    ],
+    "correct": 0
+   },
+   "answer": "Frohe Weihnachten",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/15-q.mp3",
+     "sec": 2.478889,
+     "text": "Comment dit-on « Joyeux Noël » en allemand ?",
+     "words": [
+      [
+       "Comment",
+       0.17,
+       0.21
+      ],
+      [
+       "dit-on",
+       0.286,
+       0.663
+      ],
+      [
+       "«",
+       0.776,
+       0.889
+      ],
+      [
+       "Joyeux",
+       0.946,
+       1.191
+      ],
+      [
+       "Noël",
+       1.241,
+       1.644
+      ],
+      [
+       "»",
+       1.757,
+       1.87
+      ],
+      [
+       "en",
+       1.92,
+       2.021
+      ],
+      [
+       "allemand",
+       2.067,
+       2.399
+      ],
+      [
+       "?",
+       2.437,
+       2.474
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/15-a.mp3",
+     "sec": 2.784921,
+     "text": "La bonne réponse, c'est Frohe Weihnachten.",
+     "words": [
+      [
+       "La",
+       0.119,
+       0.131
+      ],
+      [
+       "bonne",
+       0.169,
+       0.357
+      ],
+      [
+       "réponse,",
+       0.414,
+       0.886
+      ],
+      [
+       "c'est",
+       0.923,
+       1.037
+      ],
+      [
+       "Frohe",
+       1.206,
+       1.791
+      ],
+      [
+       "Weihnachten.",
+       1.867,
+       2.772
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "À quelle date fête-t-on la Saint-Nicolas ?",
+    "choices": [
+     "6 décembre",
+     "25 décembre",
+     "1er janvier",
+     "14 février"
+    ],
+    "correct": 0
+   },
+   "answer": "6 décembre",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/16-q.mp3",
+     "sec": 4.038844,
+     "text": "Beaucoup se trompent ici. À quelle date fête-t-on la Saint-Nicolas ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.139,
+       0.453
+      ],
+      [
+       "se",
+       0.503,
+       0.604
+      ],
+      [
+       "trompent",
+       0.664,
+       0.981
+      ],
+      [
+       "ici.",
+       1.075,
+       1.434
+      ],
+      [
+       "À",
+       1.66,
+       1.887
+      ],
+      [
+       "quelle",
+       1.93,
+       2.189
+      ],
+      [
+       "date",
+       2.249,
+       2.491
+      ],
+      [
+       "fête-t-on",
+       2.604,
+       3.019
+      ],
+      [
+       "la",
+       3.069,
+       3.17
+      ],
+      [
+       "Saint-Nicolas",
+       3.208,
+       3.849
+      ],
+      [
+       "?",
+       4.113,
+       4.377
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/16-a.mp3",
+     "sec": 1.500272,
+     "text": "Eh oui : 6 décembre !",
+     "words": [
+      [
+       "Eh",
+       0.054,
+       0.067
+      ],
+      [
+       "oui",
+       0.142,
+       0.369
+      ],
+      [
+       ":",
+       0.557,
+       0.746
+      ],
+      [
+       "6",
+       0.821,
+       0.897
+      ],
+      [
+       "décembre",
+       0.953,
+       1.425
+      ],
+      [
+       "!",
+       1.463,
+       1.501
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle fête des lumières a lieu en Suède le 13 décembre ?",
+    "choices": [
+     "La Saint-Jean",
+     "La Sainte-Lucie",
+     "La Chandeleur",
+     "La Walpurgis"
+    ],
+    "correct": 1
+   },
+   "answer": "La Sainte-Lucie",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/17-q.mp3",
+     "sec": 6.160454,
+     "text": "Celle-ci est pour les experts. Quelle fête des lumières a lieu en Suède le 13 décembre ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.106,
+       0.493
+      ],
+      [
+       "est",
+       0.569,
+       0.795
+      ],
+      [
+       "pour",
+       0.81,
+       0.87
+      ],
+      [
+       "les",
+       0.908,
+       1.021
+      ],
+      [
+       "experts.",
+       1.106,
+       1.776
+      ],
+      [
+       "Quelle",
+       2.028,
+       2.682
+      ],
+      [
+       "fête",
+       2.757,
+       2.984
+      ],
+      [
+       "des",
+       3.003,
+       3.059
+      ],
+      [
+       "lumières",
+       3.097,
+       3.663
+      ],
+      [
+       "a",
+       3.738,
+       3.814
+      ],
+      [
+       "lieu",
+       3.859,
+       4.04
+      ],
+      [
+       "en",
+       4.09,
+       4.191
+      ],
+      [
+       "Suède",
+       4.241,
+       4.72
+      ],
+      [
+       "le",
+       4.795,
+       4.946
+      ],
+      [
+       "13",
+       5.097,
+       5.399
+      ],
+      [
+       "décembre",
+       5.455,
+       6.003
+      ],
+      [
+       "?",
+       6.078,
+       6.154
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/17-a.mp3",
+     "sec": 1.738413,
+     "text": "Eh oui : La Sainte-Lucie !",
+     "words": [
+      [
+       "Eh",
+       0.131,
+       0.151
+      ],
+      [
+       "oui",
+       0.189,
+       0.302
+      ],
+      [
+       ":",
+       0.528,
+       0.755
+      ],
+      [
+       "La",
+       0.805,
+       0.906
+      ],
+      [
+       "Sainte-Lucie",
+       0.956,
+       1.66
+      ],
+      [
+       "!",
+       1.698,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En Italie, quelle vieille dame à balai apporte les cadeaux le 6 janvier ?",
+    "choices": [
+     "La Nonna Rosa",
+     "La Signora Neve",
+     "La Befana",
+     "La Fata Verde"
+    ],
+    "correct": 2
+   },
+   "answer": "La Befana",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/18-q.mp3",
+     "sec": 3.930907,
+     "text": "En Italie, quelle vieille dame à balai apporte les cadeaux le 6 janvier ?",
+     "words": [
+      [
+       "En",
+       0.059,
+       0.071
+      ],
+      [
+       "Italie,",
+       0.147,
+       0.901
+      ],
+      [
+       "quelle",
+       0.934,
+       1.128
+      ],
+      [
+       "vieille",
+       1.166,
+       1.43
+      ],
+      [
+       "dame",
+       1.49,
+       1.732
+      ],
+      [
+       "à",
+       1.807,
+       1.883
+      ],
+      [
+       "balai",
+       1.92,
+       2.184
+      ],
+      [
+       "apporte",
+       2.234,
+       2.637
+      ],
+      [
+       "les",
+       2.675,
+       2.788
+      ],
+      [
+       "cadeaux",
+       2.834,
+       3.09
+      ],
+      [
+       "le",
+       3.116,
+       3.166
+      ],
+      [
+       "6",
+       3.317,
+       3.392
+      ],
+      [
+       "janvier",
+       3.439,
+       3.769
+      ],
+      [
+       "?",
+       3.845,
+       3.92
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/18-a.mp3",
+     "sec": 2.103991,
+     "text": "Réponse : La Befana !",
+     "words": [
+      [
+       "Réponse",
+       0.19,
+       0.593
+      ],
+      [
+       ":",
+       0.857,
+       1.121
+      ],
+      [
+       "La",
+       1.197,
+       1.348
+      ],
+      [
+       "Befana",
+       1.423,
+       1.951
+      ],
+      [
+       "!",
+       2.027,
+       2.102
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on les cadeaux offerts au Nouvel An ?",
+    "choices": [
+     "Les arrhes",
+     "Les primes",
+     "Les étrennes",
+     "Les gages"
+    ],
+    "correct": 2
+   },
+   "answer": "Les étrennes",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/19-q.mp3",
+     "sec": 2.692494,
+     "text": "Comment appelle-t-on les cadeaux offerts au Nouvel An ?",
+     "words": [
+      [
+       "Comment",
+       0.149,
+       0.188
+      ],
+      [
+       "appelle-t-on",
+       0.245,
+       0.717
+      ],
+      [
+       "les",
+       0.754,
+       0.867
+      ],
+      [
+       "cadeaux",
+       0.928,
+       1.245
+      ],
+      [
+       "offerts",
+       1.32,
+       1.849
+      ],
+      [
+       "au",
+       1.924,
+       2.075
+      ],
+      [
+       "Nouvel",
+       2.132,
+       2.452
+      ],
+      [
+       "An",
+       2.502,
+       2.603
+      ],
+      [
+       "?",
+       2.641,
+       2.679
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/19-a.mp3",
+     "sec": 1.82576,
+     "text": "Réponse : Les étrennes !",
+     "words": [
+      [
+       "Réponse",
+       0.139,
+       0.528
+      ],
+      [
+       ":",
+       0.755,
+       0.981
+      ],
+      [
+       "Les",
+       1.019,
+       1.132
+      ],
+      [
+       "étrennes",
+       1.208,
+       1.66
+      ],
+      [
+       "!",
+       1.736,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un chapon est un…",
+    "choices": [
+     "coq élevé pour sa chair",
+     "poisson fumé",
+     "fromage de chèvre",
+     "petit gâteau"
+    ],
+    "correct": 0
+   },
+   "answer": "coq élevé pour sa chair",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/20-q.mp3",
+     "sec": 1.842041,
+     "text": "Un chapon est un…",
+     "words": [
+      [
+       "Un",
+       0.079,
+       0.098
+      ],
+      [
+       "chapon",
+       0.148,
+       0.627
+      ],
+      [
+       "est",
+       0.702,
+       0.929
+      ],
+      [
+       "un…",
+       1.054,
+       1.457
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/20-a.mp3",
+     "sec": 2.064966,
+     "text": "coq élevé pour sa chair, évidemment !",
+     "words": [
+      [
+       "coq",
+       0.074,
+       0.17
+      ],
+      [
+       "élevé",
+       0.245,
+       0.547
+      ],
+      [
+       "pour",
+       0.592,
+       0.773
+      ],
+      [
+       "sa",
+       0.823,
+       0.924
+      ],
+      [
+       "chair,",
+       0.988,
+       1.453
+      ],
+      [
+       "évidemment",
+       1.528,
+       1.906
+      ],
+      [
+       "!",
+       1.981,
+       2.056
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de rennes tirent le traîneau dans le poème de 1823 ?",
+    "choices": [
+     "4",
+     "6",
+     "12",
+     "8"
+    ],
+    "correct": 3
+   },
+   "answer": "8",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/21-q.mp3",
+     "sec": 3.931383,
+     "text": "Combien de rennes tirent le traîneau dans le poème de 1823 ?",
+     "words": [
+      [
+       "Combien",
+       0.126,
+       0.302
+      ],
+      [
+       "de",
+       0.352,
+       0.453
+      ],
+      [
+       "rennes",
+       0.509,
+       0.83
+      ],
+      [
+       "tirent",
+       0.906,
+       1.283
+      ],
+      [
+       "le",
+       1.308,
+       1.358
+      ],
+      [
+       "traîneau",
+       1.415,
+       1.887
+      ],
+      [
+       "dans",
+       1.917,
+       2.038
+      ],
+      [
+       "le",
+       2.063,
+       2.113
+      ],
+      [
+       "poème",
+       2.214,
+       2.566
+      ],
+      [
+       "de",
+       2.642,
+       2.792
+      ],
+      [
+       "1823",
+       2.868,
+       3.774
+      ],
+      [
+       "?",
+       3.849,
+       3.925
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/21-a.mp3",
+     "sec": 1.442177,
+     "text": "Eh oui : 8 !",
+     "words": [
+      [
+       "Eh",
+       0.139,
+       0.151
+      ],
+      [
+       "oui",
+       0.226,
+       0.453
+      ],
+      [
+       ":",
+       0.642,
+       0.83
+      ],
+      [
+       "8",
+       0.981,
+       1.358
+      ],
+      [
+       "!",
+       1.396,
+       1.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de desserts compte la tradition provençale de Noël ?",
+    "choices": [
+     "7",
+     "10",
+     "21",
+     "13"
+    ],
+    "correct": 3
+   },
+   "answer": "13",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/22-q.mp3",
+     "sec": 3.404535,
+     "text": "Combien de desserts compte la tradition provençale de Noël ?",
+     "words": [
+      [
+       "Combien",
+       0.184,
+       0.371
+      ],
+      [
+       "de",
+       0.421,
+       0.522
+      ],
+      [
+       "desserts",
+       0.589,
+       1.126
+      ],
+      [
+       "compte",
+       1.18,
+       1.503
+      ],
+      [
+       "la",
+       1.553,
+       1.654
+      ],
+      [
+       "tradition",
+       1.707,
+       2.182
+      ],
+      [
+       "provençale",
+       2.226,
+       2.786
+      ],
+      [
+       "de",
+       2.812,
+       2.862
+      ],
+      [
+       "Noël",
+       2.937,
+       3.315
+      ],
+      [
+       "?",
+       3.352,
+       3.39
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/22-a.mp3",
+     "sec": 1.5661,
+     "text": "Eh oui : 13 !",
+     "words": [
+      [
+       "Eh",
+       0.044,
+       0.055
+      ],
+      [
+       "oui",
+       0.092,
+       0.205
+      ],
+      [
+       ":",
+       0.394,
+       0.583
+      ],
+      [
+       "13",
+       0.809,
+       1.036
+      ],
+      [
+       "!",
+       1.262,
+       1.488
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En Australie, Noël tombe à quelle saison ?",
+    "choices": [
+     "L'hiver",
+     "L'été",
+     "L'automne",
+     "Le printemps"
+    ],
+    "correct": 1
+   },
+   "answer": "L'été",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/23-q.mp3",
+     "sec": 2.33678,
+     "text": "En Australie, Noël tombe à quelle saison ?",
+     "words": [
+      [
+       "En",
+       0.048,
+       0.068
+      ],
+      [
+       "Australie,",
+       0.115,
+       0.823
+      ],
+      [
+       "Noël",
+       0.898,
+       1.2
+      ],
+      [
+       "tombe",
+       1.257,
+       1.502
+      ],
+      [
+       "à",
+       1.577,
+       1.653
+      ],
+      [
+       "quelle",
+       1.685,
+       1.879
+      ],
+      [
+       "saison",
+       1.933,
+       2.257
+      ],
+      [
+       "?",
+       2.294,
+       2.332
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/23-a.mp3",
+     "sec": 1.509048,
+     "text": "L'été, évidemment !",
+     "words": [
+      [
+       "L'été,",
+       0.113,
+       0.528
+      ],
+      [
+       "évidemment",
+       0.566,
+       1.057
+      ],
+      [
+       "!",
+       1.283,
+       1.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Les premiers sapins artificiels étaient faits avec des plumes de quel animal ?",
+    "choices": [
+     "Le paon",
+     "Le coq",
+     "Le cygne",
+     "L'oie"
+    ],
+    "correct": 3
+   },
+   "answer": "L'oie",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/24-q.mp3",
+     "sec": 4.387166,
+     "text": "Les premiers sapins artificiels étaient faits avec des plumes de quel animal ?",
+     "words": [
+      [
+       "Les",
+       0.128,
+       0.151
+      ],
+      [
+       "premiers",
+       0.196,
+       0.528
+      ],
+      [
+       "sapins",
+       0.604,
+       0.906
+      ],
+      [
+       "artificiels",
+       0.943,
+       1.66
+      ],
+      [
+       "étaient",
+       1.726,
+       2.189
+      ],
+      [
+       "faits",
+       2.214,
+       2.34
+      ],
+      [
+       "avec",
+       2.4,
+       2.642
+      ],
+      [
+       "des",
+       2.679,
+       2.792
+      ],
+      [
+       "plumes",
+       2.842,
+       3.321
+      ],
+      [
+       "de",
+       3.396,
+       3.547
+      ],
+      [
+       "quel",
+       3.592,
+       3.774
+      ],
+      [
+       "animal",
+       3.849,
+       4.302
+      ],
+      [
+       "?",
+       4.34,
+       4.377
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/24-a.mp3",
+     "sec": 1.371134,
+     "text": "Eh oui : L'oie !",
+     "words": [
+      [
+       "Eh",
+       0.035,
+       0.085
+      ],
+      [
+       "oui",
+       0.161,
+       0.387
+      ],
+      [
+       ":",
+       0.614,
+       0.84
+      ],
+      [
+       "L'oie",
+       0.878,
+       1.218
+      ],
+      [
+       "!",
+       1.293,
+       1.368
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans quelle ville a été imprimée la première carte de Noël en 1843 ?",
+    "choices": [
+     "Paris",
+     "Rome",
+     "Vienne",
+     "Londres"
+    ],
+    "correct": 3
+   },
+   "answer": "Londres",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/25-q.mp3",
+     "sec": 8.086395,
+     "text": "Facile, celle-là. Enfin, je crois. Dans quelle ville a été imprimée la première carte de Noël en 1843 ?",
+     "words": [
+      [
+       "Facile,",
+       0.257,
+       0.528
+      ],
+      [
+       "celle-là.",
+       0.554,
+       0.906
+      ],
+      [
+       "Enfin,",
+       1.082,
+       1.736
+      ],
+      [
+       "je",
+       1.786,
+       1.887
+      ],
+      [
+       "crois.",
+       1.925,
+       2.189
+      ],
+      [
+       "Dans",
+       2.325,
+       2.868
+      ],
+      [
+       "quelle",
+       2.911,
+       3.17
+      ],
+      [
+       "ville",
+       3.22,
+       3.472
+      ],
+      [
+       "a",
+       3.623,
+       3.774
+      ],
+      [
+       "été",
+       3.83,
+       4
+      ],
+      [
+       "imprimée",
+       4.025,
+       4.377
+      ],
+      [
+       "la",
+       4.427,
+       4.528
+      ],
+      [
+       "première",
+       4.595,
+       5.132
+      ],
+      [
+       "carte",
+       5.195,
+       5.509
+      ],
+      [
+       "de",
+       5.559,
+       5.66
+      ],
+      [
+       "Noël",
+       5.71,
+       6.038
+      ],
+      [
+       "en",
+       6.214,
+       6.566
+      ],
+      [
+       "1843",
+       6.642,
+       7.925
+      ],
+      [
+       "?",
+       8,
+       8.075
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/25-a.mp3",
+     "sec": 1.552358,
+     "text": "Eh oui : Londres !",
+     "words": [
+      [
+       "Eh",
+       0.045,
+       0.065
+      ],
+      [
+       "oui",
+       0.122,
+       0.292
+      ],
+      [
+       ":",
+       0.518,
+       0.745
+      ],
+      [
+       "Londres",
+       0.835,
+       1.348
+      ],
+      [
+       "!",
+       1.612,
+       1.877
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle ville de Bourgogne est célèbre pour son pain d'épices ?",
+    "choices": [
+     "Mâcon",
+     "Auxerre",
+     "Chalon",
+     "Dijon"
+    ],
+    "correct": 3
+   },
+   "answer": "Dijon",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/26-q.mp3",
+     "sec": 6.4222,
+     "text": "Facile, celle-là. Enfin, je crois. Quelle ville de Bourgogne est célèbre pour son pain d'épices ?",
+     "words": [
+      [
+       "Facile,",
+       0.321,
+       0.604
+      ],
+      [
+       "celle-là.",
+       0.642,
+       1.358
+      ],
+      [
+       "Enfin,",
+       1.459,
+       2.038
+      ],
+      [
+       "je",
+       2.088,
+       2.189
+      ],
+      [
+       "crois.",
+       2.226,
+       2.491
+      ],
+      [
+       "Quelle",
+       2.692,
+       3.17
+      ],
+      [
+       "ville",
+       3.208,
+       3.396
+      ],
+      [
+       "de",
+       3.422,
+       3.472
+      ],
+      [
+       "Bourgogne",
+       3.517,
+       4
+      ],
+      [
+       "est",
+       4.113,
+       4.453
+      ],
+      [
+       "célèbre",
+       4.491,
+       4.981
+      ],
+      [
+       "pour",
+       5.011,
+       5.132
+      ],
+      [
+       "son",
+       5.189,
+       5.358
+      ],
+      [
+       "pain",
+       5.419,
+       5.66
+      ],
+      [
+       "d'épices",
+       5.698,
+       6.264
+      ],
+      [
+       "?",
+       6.34,
+       6.415
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/26-a.mp3",
+     "sec": 1.730249,
+     "text": "La bonne réponse, c'est Dijon.",
+     "words": [
+      [
+       "La",
+       0.123,
+       0.142
+      ],
+      [
+       "bonne",
+       0.18,
+       0.369
+      ],
+      [
+       "réponse,",
+       0.426,
+       0.973
+      ],
+      [
+       "c'est",
+       1.01,
+       1.124
+      ],
+      [
+       "Dijon.",
+       1.199,
+       1.727
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans la tradition, la bûche de Noël était à l'origine…",
+    "choices": [
+     "un tronc sculpté",
+     "une vraie bûche brûlée",
+     "une bougie géante",
+     "un pain doré"
+    ],
+    "correct": 1
+   },
+   "answer": "une vraie bûche brûlée",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/27-q.mp3",
+     "sec": 2.9061,
+     "text": "Dans la tradition, la bûche de Noël était à l'origine…",
+     "words": [
+      [
+       "Dans",
+       0.063,
+       0.075
+      ],
+      [
+       "la",
+       0.101,
+       0.151
+      ],
+      [
+       "tradition,",
+       0.211,
+       0.981
+      ],
+      [
+       "la",
+       1.031,
+       1.132
+      ],
+      [
+       "bûche",
+       1.17,
+       1.358
+      ],
+      [
+       "de",
+       1.384,
+       1.434
+      ],
+      [
+       "Noël",
+       1.509,
+       1.811
+      ],
+      [
+       "était",
+       1.861,
+       2.113
+      ],
+      [
+       "à",
+       2.132,
+       2.151
+      ],
+      [
+       "l'origine…",
+       2.17,
+       2.943
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/27-a.mp3",
+     "sec": 2.561066,
+     "text": "Bravo si tu avais dit une vraie bûche brûlée.",
+     "words": [
+      [
+       "Bravo",
+       0.368,
+       0.443
+      ],
+      [
+       "si",
+       0.519,
+       0.67
+      ],
+      [
+       "tu",
+       0.72,
+       0.821
+      ],
+      [
+       "avais",
+       0.871,
+       1.047
+      ],
+      [
+       "dit",
+       1.085,
+       1.198
+      ],
+      [
+       "une",
+       1.255,
+       1.424
+      ],
+      [
+       "vraie",
+       1.481,
+       1.726
+      ],
+      [
+       "bûche",
+       1.802,
+       2.028
+      ],
+      [
+       "brûlée.",
+       2.078,
+       2.556
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En Suède, quel lutin apporte traditionnellement les cadeaux ?",
+    "choices": [
+     "Le Troll",
+     "Le Kobold",
+     "Le Tomte",
+     "Le Gnome vert"
+    ],
+    "correct": 2
+   },
+   "answer": "Le Tomte",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/28-q.mp3",
+     "sec": 4.517755,
+     "text": "En Suède, quel lutin apporte traditionnellement les cadeaux ?",
+     "words": [
+      [
+       "En",
+       0.046,
+       0.057
+      ],
+      [
+       "Suède,",
+       0.158,
+       0.962
+      ],
+      [
+       "quel",
+       0.993,
+       1.113
+      ],
+      [
+       "lutin",
+       1.208,
+       1.566
+      ],
+      [
+       "apporte",
+       1.642,
+       2.095
+      ],
+      [
+       "traditionnellement",
+       2.147,
+       2.925
+      ],
+      [
+       "les",
+       2.962,
+       3.076
+      ],
+      [
+       "cadeaux",
+       3.121,
+       3.453
+      ],
+      [
+       "?",
+       3.981,
+       4.51
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/28-a.mp3",
+     "sec": 1.490952,
+     "text": "C'était Le Tomte.",
+     "words": [
+      [
+       "C'était",
+       0.018,
+       0.433
+      ],
+      [
+       "Le",
+       0.558,
+       0.81
+      ],
+      [
+       "Tomte.",
+       0.924,
+       1.49
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle confiserie au miel et aux amandes fait partie des 13 desserts ?",
+    "choices": [
+     "La tarte tatin",
+     "Le paris-brest",
+     "Le clafoutis",
+     "Le nougat"
+    ],
+    "correct": 3
+   },
+   "answer": "Le nougat",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/29-q.mp3",
+     "sec": 3.849093,
+     "text": "Quelle confiserie au miel et aux amandes fait partie des 13 desserts ?",
+     "words": [
+      [
+       "Quelle",
+       0.109,
+       0.151
+      ],
+      [
+       "confiserie",
+       0.211,
+       0.755
+      ],
+      [
+       "au",
+       0.78,
+       0.83
+      ],
+      [
+       "miel",
+       0.906,
+       1.208
+      ],
+      [
+       "et",
+       1.233,
+       1.283
+      ],
+      [
+       "aux",
+       1.321,
+       1.434
+      ],
+      [
+       "amandes",
+       1.484,
+       2.038
+      ],
+      [
+       "fait",
+       2.083,
+       2.264
+      ],
+      [
+       "partie",
+       2.308,
+       2.566
+      ],
+      [
+       "des",
+       2.623,
+       2.792
+      ],
+      [
+       "13",
+       2.868,
+       3.17
+      ],
+      [
+       "desserts",
+       3.228,
+       3.698
+      ],
+      [
+       "?",
+       3.774,
+       3.849
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/29-a.mp3",
+     "sec": 1.501315,
+     "text": "Eh oui : Le nougat !",
+     "words": [
+      [
+       "Eh",
+       0.051,
+       0.063
+      ],
+      [
+       "oui",
+       0.139,
+       0.365
+      ],
+      [
+       ":",
+       0.516,
+       0.667
+      ],
+      [
+       "Le",
+       0.717,
+       0.818
+      ],
+      [
+       "nougat",
+       0.912,
+       1.346
+      ],
+      [
+       "!",
+       1.422,
+       1.497
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel sapin est le plus vendu en France ?",
+    "choices": [
+     "L'épicéa bleu",
+     "Le Nordmann",
+     "Le pin parasol",
+     "Le cèdre"
+    ],
+    "correct": 1
+   },
+   "answer": "Le Nordmann",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/30-q.mp3",
+     "sec": 5.371542,
+     "text": "Facile, celle-là. Enfin, je crois. Quel sapin est le plus vendu en France ?",
+     "words": [
+      [
+       "Facile,",
+       0.192,
+       0.491
+      ],
+      [
+       "celle-là.",
+       0.509,
+       1.094
+      ],
+      [
+       "Enfin,",
+       1.182,
+       1.736
+      ],
+      [
+       "je",
+       1.761,
+       1.811
+      ],
+      [
+       "crois.",
+       1.868,
+       2.189
+      ],
+      [
+       "Quel",
+       2.39,
+       2.868
+      ],
+      [
+       "sapin",
+       2.962,
+       3.396
+      ],
+      [
+       "est",
+       3.472,
+       3.698
+      ],
+      [
+       "le",
+       3.724,
+       3.774
+      ],
+      [
+       "plus",
+       3.834,
+       4.075
+      ],
+      [
+       "vendu",
+       4.151,
+       4.528
+      ],
+      [
+       "en",
+       4.578,
+       4.679
+      ],
+      [
+       "France",
+       4.755,
+       5.208
+      ],
+      [
+       "?",
+       5.283,
+       5.358
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/30-a.mp3",
+     "sec": 2.186417,
+     "text": "Bravo si tu avais dit Le Nordmann.",
+     "words": [
+      [
+       "Bravo",
+       0.139,
+       0.453
+      ],
+      [
+       "si",
+       0.503,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "avais",
+       0.78,
+       0.906
+      ],
+      [
+       "dit",
+       0.962,
+       1.132
+      ],
+      [
+       "Le",
+       1.233,
+       1.434
+      ],
+      [
+       "Nordmann.",
+       1.494,
+       2.189
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle ville allemande est célèbre pour son stollen de Noël ?",
+    "choices": [
+     "Dresde",
+     "Hambourg",
+     "Cologne",
+     "Brême"
+    ],
+    "correct": 0
+   },
+   "answer": "Dresde",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/31-q.mp3",
+     "sec": 3.501905,
+     "text": "Quelle ville allemande est célèbre pour son stollen de Noël ?",
+     "words": [
+      [
+       "Quelle",
+       0.012,
+       0.173
+      ],
+      [
+       "ville",
+       0.211,
+       0.399
+      ],
+      [
+       "allemande",
+       0.43,
+       0.852
+      ],
+      [
+       "est",
+       0.909,
+       1.079
+      ],
+      [
+       "célèbre",
+       1.135,
+       1.532
+      ],
+      [
+       "pour",
+       1.592,
+       1.833
+      ],
+      [
+       "son",
+       1.89,
+       2.06
+      ],
+      [
+       "stollen",
+       2.135,
+       2.664
+      ],
+      [
+       "de",
+       2.739,
+       2.89
+      ],
+      [
+       "Noël",
+       2.966,
+       3.418
+      ],
+      [
+       "?",
+       3.456,
+       3.494
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/31-a.mp3",
+     "sec": 1.720091,
+     "text": "La bonne réponse, c'est Dresde.",
+     "words": [
+      [
+       "La",
+       0,
+       0.046
+      ],
+      [
+       "bonne",
+       0.083,
+       0.272
+      ],
+      [
+       "réponse,",
+       0.319,
+       0.725
+      ],
+      [
+       "c'est",
+       0.763,
+       0.951
+      ],
+      [
+       "Dresde.",
+       1.064,
+       1.706
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel cercle géographique traverse la ville de Rovaniemi ?",
+    "choices": [
+     "Le cercle polaire arctique",
+     "Le tropique du Cancer",
+     "L'équateur",
+     "Le méridien de Greenwich"
+    ],
+    "correct": 0
+   },
+   "answer": "Le cercle polaire arctique",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/32-q.mp3",
+     "sec": 2.841746,
+     "text": "Quel cercle géographique traverse la ville de Rovaniemi ?",
+     "words": [
+      [
+       "Quel",
+       0.079,
+       0.121
+      ],
+      [
+       "cercle",
+       0.181,
+       0.498
+      ],
+      [
+       "géographique",
+       0.548,
+       1.177
+      ],
+      [
+       "traverse",
+       1.236,
+       1.706
+      ],
+      [
+       "la",
+       1.731,
+       1.781
+      ],
+      [
+       "ville",
+       1.831,
+       2.083
+      ],
+      [
+       "de",
+       2.108,
+       2.158
+      ],
+      [
+       "Rovaniemi",
+       2.196,
+       2.762
+      ],
+      [
+       "?",
+       2.8,
+       2.838
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/32-a.mp3",
+     "sec": 3.593832,
+     "text": "La bonne réponse, c'est Le cercle polaire arctique.",
+     "words": [
+      [
+       "La",
+       0.102,
+       0.114
+      ],
+      [
+       "bonne",
+       0.164,
+       0.416
+      ],
+      [
+       "réponse,",
+       0.473,
+       1.02
+      ],
+      [
+       "c'est",
+       1.058,
+       1.247
+      ],
+      [
+       "Le",
+       1.372,
+       1.624
+      ],
+      [
+       "cercle",
+       1.73,
+       2.228
+      ],
+      [
+       "polaire",
+       2.303,
+       2.681
+      ],
+      [
+       "arctique.",
+       2.781,
+       3.586
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel pays offre chaque année un grand sapin à Londres ?",
+    "choices": [
+     "Norvège",
+     "Finlande",
+     "Danemark",
+     "Suisse"
+    ],
+    "correct": 0
+   },
+   "answer": "Norvège",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/33-q.mp3",
+     "sec": 3.926757,
+     "text": "On continue. Quel pays offre chaque année un grand sapin à Londres ?",
+     "words": [
+      [
+       "On",
+       0.057,
+       0.067
+      ],
+      [
+       "continue.",
+       0.117,
+       0.595
+      ],
+      [
+       "Quel",
+       0.746,
+       1.199
+      ],
+      [
+       "pays",
+       1.259,
+       1.501
+      ],
+      [
+       "offre",
+       1.564,
+       1.878
+      ],
+      [
+       "chaque",
+       1.91,
+       2.105
+      ],
+      [
+       "année",
+       2.155,
+       2.407
+      ],
+      [
+       "un",
+       2.482,
+       2.633
+      ],
+      [
+       "grand",
+       2.683,
+       2.935
+      ],
+      [
+       "sapin",
+       3.01,
+       3.312
+      ],
+      [
+       "à",
+       3.35,
+       3.388
+      ],
+      [
+       "Londres",
+       3.448,
+       3.765
+      ],
+      [
+       "?",
+       3.841,
+       3.916
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/33-a.mp3",
+     "sec": 2.034943,
+     "text": "Bravo si tu avais dit Norvège.",
+     "words": [
+      [
+       "Bravo",
+       0.365,
+       0.44
+      ],
+      [
+       "si",
+       0.516,
+       0.667
+      ],
+      [
+       "tu",
+       0.692,
+       0.742
+      ],
+      [
+       "avais",
+       0.792,
+       0.968
+      ],
+      [
+       "dit",
+       1.025,
+       1.195
+      ],
+      [
+       "Norvège.",
+       1.289,
+       2.025
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel nom porte le Père Noël au Danemark ?",
+    "choices": [
+     "Père Fouettard",
+     "Ded Moroz",
+     "Julemanden",
+     "Babbo Natale"
+    ],
+    "correct": 2
+   },
+   "answer": "Julemanden",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/34-q.mp3",
+     "sec": 2.532472,
+     "text": "Quel nom porte le Père Noël au Danemark ?",
+     "words": [
+      [
+       "Quel",
+       0.023,
+       0.108
+      ],
+      [
+       "nom",
+       0.184,
+       0.41
+      ],
+      [
+       "porte",
+       0.474,
+       0.788
+      ],
+      [
+       "le",
+       0.838,
+       0.939
+      ],
+      [
+       "Père",
+       0.976,
+       1.165
+      ],
+      [
+       "Noël",
+       1.241,
+       1.618
+      ],
+      [
+       "au",
+       1.693,
+       1.844
+      ],
+      [
+       "Danemark",
+       1.901,
+       2.448
+      ],
+      [
+       "?",
+       2.486,
+       2.524
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/34-a.mp3",
+     "sec": 2.216304,
+     "text": "Eh oui : Julemanden !",
+     "words": [
+      [
+       "Eh",
+       0.081,
+       0.093
+      ],
+      [
+       "oui",
+       0.15,
+       0.32
+      ],
+      [
+       ":",
+       0.546,
+       0.773
+      ],
+      [
+       "Julemanden",
+       0.848,
+       1.678
+      ],
+      [
+       "!",
+       1.754,
+       1.829
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans quelle ville les guirlandes électriques de sapin sont-elles apparues en 1882 ?",
+    "choices": [
+     "Berlin",
+     "New York",
+     "Londres",
+     "Chicago"
+    ],
+    "correct": 1
+   },
+   "answer": "New York",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/35-q.mp3",
+     "sec": 4.808571,
+     "text": "Dans quelle ville les guirlandes électriques de sapin sont-elles apparues en 1882 ?",
+     "words": [
+      [
+       "Dans",
+       0.078,
+       0.139
+      ],
+      [
+       "quelle",
+       0.171,
+       0.365
+      ],
+      [
+       "ville",
+       0.441,
+       0.818
+      ],
+      [
+       "les",
+       0.856,
+       0.969
+      ],
+      [
+       "guirlandes",
+       1.019,
+       1.422
+      ],
+      [
+       "électriques",
+       1.459,
+       1.799
+      ],
+      [
+       "de",
+       1.849,
+       1.95
+      ],
+      [
+       "sapin",
+       2.007,
+       2.252
+      ],
+      [
+       "sont-elles",
+       2.342,
+       2.856
+      ],
+      [
+       "apparues",
+       2.893,
+       3.384
+      ],
+      [
+       "en",
+       3.434,
+       3.535
+      ],
+      [
+       "1882",
+       3.61,
+       4.667
+      ],
+      [
+       "?",
+       4.742,
+       4.818
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/35-a.mp3",
+     "sec": 1.988662,
+     "text": "New York, évidemment !",
+     "words": [
+      [
+       "New",
+       0.125,
+       0.238
+      ],
+      [
+       "York,",
+       0.313,
+       0.691
+      ],
+      [
+       "évidemment",
+       0.804,
+       1.294
+      ],
+      [
+       "!",
+       1.596,
+       1.898
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Les « quatre mendiants » sont des fruits secs : figues, amandes, noisettes et… ?",
+    "choices": [
+     "cacahuètes",
+     "pistaches",
+     "raisins secs",
+     "dattes"
+    ],
+    "correct": 2
+   },
+   "answer": "raisins secs",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/36-q.mp3",
+     "sec": 5.353673,
+     "text": "Les « quatre mendiants » sont des fruits secs : figues, amandes, noisettes et… ?",
+     "words": [
+      [
+       "Les",
+       0.117,
+       0.14
+      ],
+      [
+       "«",
+       0.178,
+       0.215
+      ],
+      [
+       "quatre",
+       0.248,
+       0.442
+      ],
+      [
+       "mendiants",
+       0.517,
+       1.197
+      ],
+      [
+       "»",
+       1.234,
+       1.272
+      ],
+      [
+       "sont",
+       1.302,
+       1.423
+      ],
+      [
+       "des",
+       1.442,
+       1.498
+      ],
+      [
+       "fruits",
+       1.542,
+       1.8
+      ],
+      [
+       "secs",
+       1.861,
+       2.102
+      ],
+      [
+       ":",
+       2.366,
+       2.631
+      ],
+      [
+       "figues,",
+       2.687,
+       3.385
+      ],
+      [
+       "amandes,",
+       3.435,
+       4.14
+      ],
+      [
+       "noisettes",
+       4.19,
+       4.895
+      ],
+      [
+       "et…",
+       5.02,
+       5.31
+      ],
+      [
+       "?",
+       5.329,
+       5.348
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/36-a.mp3",
+     "sec": 1.956168,
+     "text": "Réponse : raisins secs !",
+     "words": [
+      [
+       "Réponse",
+       0.19,
+       0.522
+      ],
+      [
+       ":",
+       0.786,
+       1.051
+      ],
+      [
+       "raisins",
+       1.096,
+       1.352
+      ],
+      [
+       "secs",
+       1.443,
+       1.805
+      ],
+      [
+       "!",
+       1.881,
+       1.956
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En quelle année le premier sapin a-t-il été cité à Sélestat ?",
+    "choices": [
+     "1521",
+     "1221",
+     "1721",
+     "1921"
+    ],
+    "correct": 0
+   },
+   "answer": "1521",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/37-q.mp3",
+     "sec": 3.090204,
+     "text": "En quelle année le premier sapin a-t-il été cité à Sélestat ?",
+     "words": [
+      [
+       "En",
+       0.114,
+       0.134
+      ],
+      [
+       "quelle",
+       0.156,
+       0.285
+      ],
+      [
+       "année",
+       0.335,
+       0.587
+      ],
+      [
+       "le",
+       0.637,
+       0.738
+      ],
+      [
+       "premier",
+       0.785,
+       1.115
+      ],
+      [
+       "sapin",
+       1.172,
+       1.492
+      ],
+      [
+       "a-t-il",
+       1.53,
+       1.794
+      ],
+      [
+       "été",
+       1.851,
+       2.021
+      ],
+      [
+       "cité",
+       2.077,
+       2.323
+      ],
+      [
+       "à",
+       2.398,
+       2.474
+      ],
+      [
+       "Sélestat",
+       2.524,
+       3.077
+      ],
+      [
+       "?",
+       3.077,
+       3.077
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/37-a.mp3",
+     "sec": 2.269819,
+     "text": "Réponse : 1521 !",
+     "words": [
+      [
+       "Réponse",
+       0.201,
+       0.604
+      ],
+      [
+       ":",
+       0.906,
+       1.208
+      ],
+      [
+       "1521",
+       1.283,
+       2.189
+      ],
+      [
+       "!",
+       2.226,
+       2.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel pays du Pacifique accueille parmi les premiers la nouvelle année ?",
+    "choices": [
+     "Japon",
+     "Australie",
+     "Chili",
+     "Kiribati"
+    ],
+    "correct": 3
+   },
+   "answer": "Kiribati",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/38-q.mp3",
+     "sec": 4.873333,
+     "text": "On continue. Quel pays du Pacifique accueille parmi les premiers la nouvelle année ?",
+     "words": [
+      [
+       "On",
+       0.014,
+       0.024
+      ],
+      [
+       "continue.",
+       0.065,
+       0.477
+      ],
+      [
+       "Quel",
+       0.628,
+       1.081
+      ],
+      [
+       "pays",
+       1.141,
+       1.382
+      ],
+      [
+       "du",
+       1.432,
+       1.533
+      ],
+      [
+       "Pacifique",
+       1.59,
+       2.137
+      ],
+      [
+       "accueille",
+       2.25,
+       2.816
+      ],
+      [
+       "parmi",
+       2.854,
+       3.043
+      ],
+      [
+       "les",
+       3.099,
+       3.269
+      ],
+      [
+       "premiers",
+       3.314,
+       3.647
+      ],
+      [
+       "la",
+       3.772,
+       4.024
+      ],
+      [
+       "nouvelle",
+       4.065,
+       4.401
+      ],
+      [
+       "année",
+       4.451,
+       4.703
+      ],
+      [
+       "?",
+       6.59,
+       8.477
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/38-a.mp3",
+     "sec": 1.316599,
+     "text": "Kiribati, évidemment !",
+     "words": [
+      [
+       "Kiribati,",
+       0.156,
+       0.643
+      ],
+      [
+       "évidemment",
+       0.718,
+       1.171
+      ],
+      [
+       "!",
+       1.246,
+       1.322
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans quelle ville de Gironde le courrier au Père Noël est-il traité ?",
+    "choices": [
+     "Arcachon",
+     "Libourne",
+     "Bordeaux",
+     "Pessac"
+    ],
+    "correct": 1
+   },
+   "answer": "Libourne",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/39-q.mp3",
+     "sec": 4.071088,
+     "text": "Dans quelle ville de Gironde le courrier au Père Noël est-il traité ?",
+     "words": [
+      [
+       "Dans",
+       0.114,
+       0.138
+      ],
+      [
+       "quelle",
+       0.182,
+       0.44
+      ],
+      [
+       "ville",
+       0.478,
+       0.667
+      ],
+      [
+       "de",
+       0.717,
+       0.818
+      ],
+      [
+       "Gironde",
+       0.855,
+       1.346
+      ],
+      [
+       "le",
+       1.421,
+       1.572
+      ],
+      [
+       "courrier",
+       1.648,
+       2.252
+      ],
+      [
+       "au",
+       2.277,
+       2.327
+      ],
+      [
+       "Père",
+       2.365,
+       2.554
+      ],
+      [
+       "Noël",
+       2.604,
+       3.082
+      ],
+      [
+       "est-il",
+       3.12,
+       3.459
+      ],
+      [
+       "traité",
+       3.522,
+       3.912
+      ],
+      [
+       "?",
+       3.987,
+       4.063
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/39-a.mp3",
+     "sec": 1.858005,
+     "text": "Réponse : Libourne !",
+     "words": [
+      [
+       "Réponse",
+       0.085,
+       0.639
+      ],
+      [
+       ":",
+       0.903,
+       1.168
+      ],
+      [
+       "Libourne",
+       1.224,
+       1.771
+      ],
+      [
+       "!",
+       1.809,
+       1.847
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Les premiers marchés de Noël allemands datent du 20e siècle.",
+   "answer": false,
+   "fact": "Ils remontent au Moyen Âge : celui de Dresde existe depuis 1434.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/i0-q.mp3",
+     "sec": 5.768413,
+     "text": "Petite pause ! Vrai ou faux : Les premiers marchés de Noël allemands datent du 20e siècle.",
+     "words": [
+      [
+       "Petite",
+       0.239,
+       0.291
+      ],
+      [
+       "pause",
+       0.354,
+       0.668
+      ],
+      [
+       "!",
+       0.706,
+       0.744
+      ],
+      [
+       "Vrai",
+       1.008,
+       1.423
+      ],
+      [
+       "ou",
+       1.449,
+       1.499
+      ],
+      [
+       "faux",
+       1.559,
+       1.8
+      ],
+      [
+       ":",
+       1.989,
+       2.178
+      ],
+      [
+       "Les",
+       2.215,
+       2.329
+      ],
+      [
+       "premiers",
+       2.374,
+       2.706
+      ],
+      [
+       "marchés",
+       2.732,
+       3.008
+      ],
+      [
+       "de",
+       3.033,
+       3.083
+      ],
+      [
+       "Noël",
+       3.133,
+       3.385
+      ],
+      [
+       "allemands",
+       3.446,
+       3.838
+      ],
+      [
+       "datent",
+       3.97,
+       4.517
+      ],
+      [
+       "du",
+       4.567,
+       4.668
+      ],
+      [
+       "20e",
+       4.819,
+       5.121
+      ],
+      [
+       "siècle.",
+       5.178,
+       5.725
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/i0-a.mp3",
+     "sec": 0.799138,
+     "text": "C'est faux !",
+     "words": [
+      [
+       "C'est",
+       0.033,
+       0.222
+      ],
+      [
+       "faux",
+       0.297,
+       0.599
+      ],
+      [
+       "!",
+       0.863,
+       1.127
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-12-noel/i0-f.mp3",
+     "sec": 6.718413,
+     "text": "Détail amusant : Ils remontent au Moyen Âge : celui de Dresde existe depuis 1434.",
+     "words": [
+      [
+       "Détail",
+       0.06,
+       0.369
+      ],
+      [
+       "amusant",
+       0.419,
+       0.747
+      ],
+      [
+       ":",
+       0.973,
+       1.2
+      ],
+      [
+       "Ils",
+       1.237,
+       1.351
+      ],
+      [
+       "remontent",
+       1.426,
+       1.954
+      ],
+      [
+       "au",
+       2.004,
+       2.105
+      ],
+      [
+       "Moyen",
+       2.162,
+       2.483
+      ],
+      [
+       "Âge",
+       2.558,
+       2.86
+      ],
+      [
+       ":",
+       3.086,
+       3.313
+      ],
+      [
+       "celui",
+       3.363,
+       3.615
+      ],
+      [
+       "de",
+       3.64,
+       3.69
+      ],
+      [
+       "Dresde",
+       3.766,
+       4.143
+      ],
+      [
+       "existe",
+       4.262,
+       4.973
+      ],
+      [
+       "depuis",
+       5.017,
+       5.275
+      ],
+      [
+       "1434.",
+       5.426,
+       6.709
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel animal tire le traîneau du père Noël ?",
+   "choices": [
+    "Les rennes",
+    "Les chevaux",
+    "Les ânes"
+   ],
+   "correct": 0,
+   "fact": "Le renne est le seul cervidé domestiqué au monde, élevé surtout dans le nord de l'Europe.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/i1-q.mp3",
+     "sec": 6.843333,
+     "text": "Petite pause ! Quel animal tire le traîneau du père Noël : Les rennes, Les chevaux, ou Les ânes ?",
+     "words": [
+      [
+       "Petite",
+       0.216,
+       0.268
+      ],
+      [
+       "pause",
+       0.343,
+       0.721
+      ],
+      [
+       "!",
+       0.985,
+       1.249
+      ],
+      [
+       "Quel",
+       1.275,
+       1.4
+      ],
+      [
+       "animal",
+       1.465,
+       1.853
+      ],
+      [
+       "tire",
+       1.928,
+       2.23
+      ],
+      [
+       "le",
+       2.256,
+       2.306
+      ],
+      [
+       "traîneau",
+       2.381,
+       2.759
+      ],
+      [
+       "du",
+       2.809,
+       2.91
+      ],
+      [
+       "père",
+       2.947,
+       3.136
+      ],
+      [
+       "Noël",
+       3.186,
+       3.513
+      ],
+      [
+       ":",
+       3.815,
+       4.117
+      ],
+      [
+       "Les",
+       4.155,
+       4.268
+      ],
+      [
+       "rennes,",
+       4.325,
+       5.023
+      ],
+      [
+       "Les",
+       5.06,
+       5.174
+      ],
+      [
+       "chevaux,",
+       5.23,
+       6.004
+      ],
+      [
+       "ou",
+       6.029,
+       6.079
+      ],
+      [
+       "Les",
+       6.117,
+       6.23
+      ],
+      [
+       "ânes",
+       6.343,
+       6.683
+      ],
+      [
+       "?",
+       6.759,
+       6.834
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/i1-a.mp3",
+     "sec": 1.437846,
+     "text": "Eh oui : Les rennes !",
+     "words": [
+      [
+       "Eh",
+       0.123,
+       0.143
+      ],
+      [
+       "oui",
+       0.219,
+       0.445
+      ],
+      [
+       ":",
+       0.596,
+       0.747
+      ],
+      [
+       "Les",
+       0.785,
+       0.898
+      ],
+      [
+       "rennes",
+       0.973,
+       1.351
+      ],
+      [
+       "!",
+       1.389,
+       1.426
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-12-noel/i1-f.mp3",
+     "sec": 5.955283,
+     "text": "Petit bonus : Le renne est le seul cervidé domestiqué au monde, élevé surtout dans le nord de l'Europe.",
+     "words": [
+      [
+       "Petit",
+       0.112,
+       0.15
+      ],
+      [
+       "bonus",
+       0.225,
+       0.603
+      ],
+      [
+       ":",
+       0.829,
+       1.055
+      ],
+      [
+       "Le",
+       1.105,
+       1.206
+      ],
+      [
+       "renne",
+       1.244,
+       1.508
+      ],
+      [
+       "est",
+       1.565,
+       1.735
+      ],
+      [
+       "le",
+       1.785,
+       1.886
+      ],
+      [
+       "seul",
+       1.946,
+       2.188
+      ],
+      [
+       "cervidé",
+       2.248,
+       2.791
+      ],
+      [
+       "domestiqué",
+       2.835,
+       3.32
+      ],
+      [
+       "au",
+       3.345,
+       3.395
+      ],
+      [
+       "monde,",
+       3.458,
+       4.074
+      ],
+      [
+       "élevé",
+       4.112,
+       4.376
+      ],
+      [
+       "surtout",
+       4.433,
+       4.829
+      ],
+      [
+       "dans",
+       4.844,
+       4.905
+      ],
+      [
+       "le",
+       4.955,
+       5.055
+      ],
+      [
+       "nord",
+       5.116,
+       5.357
+      ],
+      [
+       "de",
+       5.383,
+       5.433
+      ],
+      [
+       "l'Europe.",
+       5.452,
+       5.961
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "En France, on s'embrasse sous le gui au moment du nouvel an.",
+   "answer": true,
+   "fact": "On dit à cette occasion une formule rimée, une tradition qui existe depuis très longtemps.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/i2-q.mp3",
+     "sec": 6.477778,
+     "text": "On souffle une seconde. Vrai ou faux : En France, on s'embrasse sous le gui au moment du nouvel an.",
+     "words": [
+      [
+       "On",
+       0.051,
+       0.063
+      ],
+      [
+       "souffle",
+       0.12,
+       0.44
+      ],
+      [
+       "une",
+       0.459,
+       0.516
+      ],
+      [
+       "seconde.",
+       0.591,
+       1.195
+      ],
+      [
+       "Vrai",
+       1.572,
+       2.101
+      ],
+      [
+       "ou",
+       2.151,
+       2.252
+      ],
+      [
+       "faux",
+       2.312,
+       2.554
+      ],
+      [
+       ":",
+       2.742,
+       2.931
+      ],
+      [
+       "En",
+       2.956,
+       3.006
+      ],
+      [
+       "France,",
+       3.092,
+       3.837
+      ],
+      [
+       "on",
+       3.862,
+       3.912
+      ],
+      [
+       "s'embrasse",
+       4.025,
+       4.591
+      ],
+      [
+       "sous",
+       4.622,
+       4.742
+      ],
+      [
+       "le",
+       4.792,
+       4.893
+      ],
+      [
+       "gui",
+       4.95,
+       5.12
+      ],
+      [
+       "au",
+       5.245,
+       5.497
+      ],
+      [
+       "moment",
+       5.54,
+       5.799
+      ],
+      [
+       "du",
+       5.824,
+       5.874
+      ],
+      [
+       "nouvel",
+       5.928,
+       6.252
+      ],
+      [
+       "an.",
+       6.302,
+       6.478
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/i2-a.mp3",
+     "sec": 0.953832,
+     "text": "C'est vrai !",
+     "words": [
+      [
+       "C'est",
+       0.162,
+       0.276
+      ],
+      [
+       "vrai",
+       0.321,
+       0.502
+      ],
+      [
+       "!",
+       0.728,
+       0.955
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-12-noel/i2-f.mp3",
+     "sec": 7.400068,
+     "text": "Pour briller en société : On dit à cette occasion une formule rimée, une tradition qui existe depuis très longtemps.",
+     "words": [
+      [
+       "Pour",
+       0.126,
+       0.151
+      ],
+      [
+       "briller",
+       0.252,
+       0.679
+      ],
+      [
+       "en",
+       0.705,
+       0.755
+      ],
+      [
+       "société",
+       0.83,
+       1.358
+      ],
+      [
+       ":",
+       1.811,
+       2.264
+      ],
+      [
+       "On",
+       2.314,
+       2.415
+      ],
+      [
+       "dit",
+       2.453,
+       2.566
+      ],
+      [
+       "à",
+       2.604,
+       2.642
+      ],
+      [
+       "cette",
+       2.667,
+       2.792
+      ],
+      [
+       "occasion",
+       2.851,
+       3.321
+      ],
+      [
+       "une",
+       3.396,
+       3.623
+      ],
+      [
+       "formule",
+       3.698,
+       4.151
+      ],
+      [
+       "rimée,",
+       4.264,
+       5.132
+      ],
+      [
+       "une",
+       5.17,
+       5.283
+      ],
+      [
+       "tradition",
+       5.328,
+       5.736
+      ],
+      [
+       "qui",
+       5.774,
+       5.887
+      ],
+      [
+       "existe",
+       5.941,
+       6.264
+      ],
+      [
+       "depuis",
+       6.318,
+       6.642
+      ],
+      [
+       "très",
+       6.687,
+       6.868
+      ],
+      [
+       "longtemps.",
+       6.913,
+       7.396
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Que met-on souvent au sommet du sapin ?",
+   "choices": [
+    "Un ballon",
+    "Une pomme",
+    "Une étoile"
+   ],
+   "correct": 2,
+   "fact": "Certaines familles y mettent plutôt un ange ou une pointe en verre brillante.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-12-noel/i3-q.mp3",
+     "sec": 6.348821,
+     "text": "Petite pause ! Que met-on souvent au sommet du sapin : Un ballon, Une pomme, ou Une étoile ?",
+     "words": [
+      [
+       "Petite",
+       0.172,
+       0.224
+      ],
+      [
+       "pause",
+       0.287,
+       0.601
+      ],
+      [
+       "!",
+       0.903,
+       1.205
+      ],
+      [
+       "Que",
+       1.224,
+       1.28
+      ],
+      [
+       "met-on",
+       1.318,
+       1.582
+      ],
+      [
+       "souvent",
+       1.648,
+       2.11
+      ],
+      [
+       "au",
+       2.136,
+       2.186
+      ],
+      [
+       "sommet",
+       2.261,
+       2.639
+      ],
+      [
+       "du",
+       2.664,
+       2.714
+      ],
+      [
+       "sapin",
+       2.79,
+       3.167
+      ],
+      [
+       ":",
+       3.356,
+       3.544
+      ],
+      [
+       "Un",
+       3.594,
+       3.695
+      ],
+      [
+       "ballon,",
+       3.756,
+       4.224
+      ],
+      [
+       "Une",
+       4.337,
+       4.676
+      ],
+      [
+       "pomme,",
+       4.752,
+       5.129
+      ],
+      [
+       "ou",
+       5.255,
+       5.507
+      ],
+      [
+       "Une",
+       5.544,
+       5.658
+      ],
+      [
+       "étoile",
+       5.733,
+       6.186
+      ],
+      [
+       "?",
+       6.261,
+       6.337
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-12-noel/i3-a.mp3",
+     "sec": 1.88839,
+     "text": "Réponse : Une étoile.",
+     "words": [
+      [
+       "Réponse",
+       0.122,
+       0.6
+      ],
+      [
+       ":",
+       0.827,
+       1.053
+      ],
+      [
+       "Une",
+       1.091,
+       1.204
+      ],
+      [
+       "étoile.",
+       1.317,
+       1.883
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-12-noel/i3-f.mp3",
+     "sec": 6.091927,
+     "text": "Pour briller en société : Certaines familles y mettent plutôt un ange ou une pointe en verre brillante.",
+     "words": [
+      [
+       "Pour",
+       0.099,
+       0.123
+      ],
+      [
+       "briller",
+       0.199,
+       0.576
+      ],
+      [
+       "en",
+       0.601,
+       0.651
+      ],
+      [
+       "société",
+       0.717,
+       1.18
+      ],
+      [
+       ":",
+       1.519,
+       1.859
+      ],
+      [
+       "Certaines",
+       1.897,
+       2.236
+      ],
+      [
+       "familles",
+       2.293,
+       2.765
+      ],
+      [
+       "y",
+       2.84,
+       2.916
+      ],
+      [
+       "mettent",
+       2.934,
+       3.142
+      ],
+      [
+       "plutôt",
+       3.185,
+       3.444
+      ],
+      [
+       "un",
+       3.519,
+       3.67
+      ],
+      [
+       "ange",
+       3.776,
+       4.199
+      ],
+      [
+       "ou",
+       4.324,
+       4.576
+      ],
+      [
+       "une",
+       4.614,
+       4.727
+      ],
+      [
+       "pointe",
+       4.777,
+       5.104
+      ],
+      [
+       "en",
+       5.13,
+       5.18
+      ],
+      [
+       "verre",
+       5.217,
+       5.406
+      ],
+      [
+       "brillante.",
+       5.444,
+       6.085
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 3,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Le même quiz en version jouable : youqwiz.com"
+ },
+ "meta": {
+  "description": "Quiz NOËL en 40 questions, du niveau facile au niveau génie. Niveaux : 11 facile, 13 moyens, 10 difficiles, 6 impossible. Compte tes points et dis ton score en commentaire 👇 Le meilleur score est félicité dès le lendemain 🏆\n\n🎮 Joue à la version interactive et défie tes proches : https://youqwiz.com/quiz-du-jour/2026-12-12-noel\n🔔 Un nouveau quiz chaque jour, abonne-toi !\n\n#quiz #noel #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n03:09 Niveau moyen\n07:04 Niveau difficile\n10:22 Niveau impossible\n12:23 Ton score\n12:37 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "noel",
+   "noël",
+   "fêtes de fin d'année",
+   "quiz de noël",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Culture G",
+   "line2": "40 QUESTIONS de NOËL",
+   "emoji": "🎁",
+   "sticker": "PERSONNE N'Y ARRIVE",
+   "layouts": [
+    0,
+    3
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "La 8e est impossible 😱 40 QUESTIONS spécial NOËL #Shorts",
+  "shortDescription": "Vidéo complète avec les 40 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "TU TIENS 8 QUESTIONS ?",
+   "line": "3 secondes chacune ⏱️"
+  },
+  "short2": {
+   "title": "Mode EXPERT activé 🧠🔥 40 QUESTIONS spécial NOËL #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (40 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "PERSONNE N'Y ARRIVE",
+   "line": "sur les 8 plus dures 🧠"
+  },
+  "short3": {
+   "title": "8 questions, 3 secondes chacune ⏱️ 40 QUESTIONS spécial NOËL #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (40 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "ÇA SE CORSE",
+   "line": "8 questions, 3 secondes chacune ⏱️"
+  },
+  "social": {
+   "caption": "40 QUESTIONS de NOËL à deviner aujourd'hui sur YouQwiz 🎯 Ton score en commentaire !",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "noel",
+    "noël"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 189.76666666666668,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 424.73333333333335,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 622.0333333333333,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 743.7666666666667,
+    "title": "Ton score"
+   },
+   {
+    "at": 757.7666666666667,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/139b82cf3489857f.mp3",
+   "sec": 2.583492,
+   "text": "Premier niveau, zéro pression. On démarre.",
+   "words": [
+    [
+     "Premier",
+     0.183,
+     0.236
+    ],
+    [
+     "niveau,",
+     0.279,
+     0.839
+    ],
+    [
+     "zéro",
+     0.915,
+     1.141
+    ],
+    [
+     "pression.",
+     1.191,
+     1.821
+    ],
+    [
+     "On",
+     1.871,
+     1.972
+    ],
+    [
+     "démarre.",
+     2.022,
+     2.575
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/7b9799f8be85d949.mp3",
+   "sec": 2.344853,
+   "text": "Niveau moyen. Les choses sérieuses commencent.",
+   "words": [
+    [
+     "Niveau",
+     0.06,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.282,
+     0.671
+    ],
+    [
+     "Les",
+     0.765,
+     1.049
+    ],
+    [
+     "choses",
+     1.102,
+     1.426
+    ],
+    [
+     "sérieuses",
+     1.464,
+     1.803
+    ],
+    [
+     "commencent.",
+     1.833,
+     2.332
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ca1313e1df6c785d.mp3",
+   "sec": 1.969546,
+   "text": "Niveau difficile. Accroche-toi !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.362,
+     1.17
+    ],
+    [
+     "Accroche-toi",
+     1.236,
+     1.811
+    ],
+    [
+     "!",
+     1.887,
+     1.962
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/eb9d320715cf9f27.mp3",
+   "sec": 3.322834,
+   "text": "Niveau impossible. Même moi, je sèche sur certains.",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.453
+    ],
+    [
+     "impossible.",
+     0.535,
+     1.434
+    ],
+    [
+     "Même",
+     1.698,
+     2.113
+    ],
+    [
+     "moi,",
+     2.17,
+     2.34
+    ],
+    [
+     "je",
+     2.39,
+     2.491
+    ],
+    [
+     "sèche",
+     2.566,
+     2.792
+    ],
+    [
+     "sur",
+     2.83,
+     2.943
+    ],
+    [
+     "certains.",
+     2.985,
+     3.321
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/67848db59130f312.mp3",
+   "sec": 8.157664,
+   "text": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+   "words": [
+    [
+     "C'est",
+     0.181,
+     0.226
+    ],
+    [
+     "l'heure",
+     0.264,
+     0.528
+    ],
+    [
+     "des",
+     0.547,
+     0.604
+    ],
+    [
+     "comptes",
+     0.679,
+     1.132
+    ],
+    [
+     "!",
+     1.358,
+     1.585
+    ],
+    [
+     "Ton",
+     1.623,
+     1.736
+    ],
+    [
+     "score",
+     1.786,
+     2.038
+    ],
+    [
+     "en",
+     2.088,
+     2.189
+    ],
+    [
+     "commentaire",
+     2.233,
+     2.717
+    ],
+    [
+     ":",
+     2.906,
+     3.094
+    ],
+    [
+     "le",
+     3.12,
+     3.17
+    ],
+    [
+     "meilleur",
+     3.228,
+     3.698
+    ],
+    [
+     "de",
+     3.724,
+     3.774
+    ],
+    [
+     "la",
+     3.799,
+     3.849
+    ],
+    [
+     "journée",
+     3.906,
+     4.302
+    ],
+    [
+     "est",
+     4.396,
+     4.679
+    ],
+    [
+     "félicité",
+     4.729,
+     5.208
+    ],
+    [
+     "demain,",
+     5.264,
+     5.962
+    ],
+    [
+     "et",
+     6.012,
+     6.113
+    ],
+    [
+     "le",
+     6.139,
+     6.189
+    ],
+    [
+     "champion",
+     6.239,
+     6.642
+    ],
+    [
+     "de",
+     6.667,
+     6.717
+    ],
+    [
+     "la",
+     6.742,
+     6.792
+    ],
+    [
+     "semaine",
+     6.877,
+     7.472
+    ],
+    [
+     "passe",
+     7.509,
+     7.698
+    ],
+    [
+     "lundi",
+     7.736,
+     8
+    ],
+    [
+     "!",
+     8.075,
+     8.151
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/68a36803090a9d38.mp3",
+   "sec": 3.247392,
+   "text": "Si tu aimes, abonne-toi. Ça aide la chaîne, et ça ne coûte rien.",
+   "words": [
+    [
+     "Si",
+     0.065,
+     0.075
+    ],
+    [
+     "tu",
+     0.151,
+     0.302
+    ],
+    [
+     "aimes,",
+     0.34,
+     0.679
+    ],
+    [
+     "abonne-toi.",
+     0.729,
+     1.283
+    ],
+    [
+     "Ça",
+     1.434,
+     1.66
+    ],
+    [
+     "aide",
+     1.691,
+     1.811
+    ],
+    [
+     "la",
+     1.837,
+     1.887
+    ],
+    [
+     "chaîne,",
+     1.943,
+     2.415
+    ],
+    [
+     "et",
+     2.441,
+     2.491
+    ],
+    [
+     "ça",
+     2.541,
+     2.642
+    ],
+    [
+     "ne",
+     2.667,
+     2.717
+    ],
+    [
+     "coûte",
+     2.742,
+     2.943
+    ],
+    [
+     "rien.",
+     2.989,
+     3.245
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/683be11645daf955.mp3",
+   "sec": 2.869342,
+   "text": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !",
+   "words": [
+    [
+     "Bravo",
+     0.314,
+     0.377
+    ],
+    [
+     "d'être",
+     0.415,
+     0.604
+    ],
+    [
+     "allé",
+     0.623,
+     0.755
+    ],
+    [
+     "jusqu'au",
+     0.792,
+     1.132
+    ],
+    [
+     "bout.",
+     1.147,
+     1.585
+    ],
+    [
+     "Abonne-toi",
+     1.635,
+     2.038
+    ],
+    [
+     "et",
+     2.163,
+     2.415
+    ],
+    [
+     "à",
+     2.491,
+     2.566
+    ],
+    [
+     "demain",
+     2.585,
+     2.717
+    ],
+    [
+     "!",
+     2.792,
+     2.868
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/4eebf4c192667d60.mp3",
+   "sec": 3.843175,
+   "text": "Content de te revoir sur YouQwiz ! Appelle la famille, on joue ensemble !",
+   "words": [
+    [
+     "Content",
+     0.228,
+     0.281
+    ],
+    [
+     "de",
+     0.306,
+     0.356
+    ],
+    [
+     "te",
+     0.406,
+     0.507
+    ],
+    [
+     "revoir",
+     0.557,
+     0.884
+    ],
+    [
+     "sur",
+     0.903,
+     0.96
+    ],
+    [
+     "YouQwiz",
+     1.035,
+     1.564
+    ],
+    [
+     "!",
+     1.752,
+     1.941
+    ],
+    [
+     "Appelle",
+     1.979,
+     2.167
+    ],
+    [
+     "la",
+     2.217,
+     2.318
+    ],
+    [
+     "famille,",
+     2.356,
+     2.847
+    ],
+    [
+     "on",
+     2.897,
+     2.998
+    ],
+    [
+     "joue",
+     3.054,
+     3.488
+    ],
+    [
+     "ensemble",
+     3.517,
+     3.752
+    ],
+    [
+     "!",
+     3.79,
+     3.828
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-12-noel/intro.mp3",
+   "sec": 3.855011,
+   "text": "40 Questions spécial NOËL ! Attache ta ceinture, c'est parti !",
+   "words": [
+    [
+     "40",
+     0.252,
+     0.302
+    ],
+    [
+     "Questions",
+     0.347,
+     0.755
+    ],
+    [
+     "spécial",
+     0.821,
+     1.283
+    ],
+    [
+     "NOËL",
+     1.333,
+     1.66
+    ],
+    [
+     "!",
+     1.925,
+     2.189
+    ],
+    [
+     "Attache",
+     2.226,
+     2.491
+    ],
+    [
+     "ta",
+     2.516,
+     2.566
+    ],
+    [
+     "ceinture,",
+     2.592,
+     3.245
+    ],
+    [
+     "c'est",
+     3.283,
+     3.472
+    ],
+    [
+     "parti",
+     3.522,
+     3.774
+    ],
+    [
+     "!",
+     3.811,
+     3.849
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/7ca8243e8488ba4b.mp3",
+   "sec": 5.334989,
+   "text": "Crée gratuitement tes quiz personnalisés, à partager avec tes amis, sur youqwiz point com.",
+   "words": [
+    [
+     "Crée",
+     0.031,
+     0.192
+    ],
+    [
+     "gratuitement",
+     0.233,
+     0.72
+    ],
+    [
+     "tes",
+     0.777,
+     0.947
+    ],
+    [
+     "quiz",
+     1.007,
+     1.249
+    ],
+    [
+     "personnalisés,",
+     1.286,
+     2.154
+    ],
+    [
+     "à",
+     2.192,
+     2.23
+    ],
+    [
+     "partager",
+     2.271,
+     2.607
+    ],
+    [
+     "avec",
+     2.652,
+     2.834
+    ],
+    [
+     "tes",
+     2.871,
+     2.984
+    ],
+    [
+     "amis,",
+     3.045,
+     3.664
+    ],
+    [
+     "sur",
+     3.758,
+     4.041
+    ],
+    [
+     "youqwiz",
+     4.098,
+     4.645
+    ],
+    [
+     "point",
+     4.657,
+     4.72
+    ],
+    [
+     "com.",
+     4.834,
+     5.324
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/7b54f11b901372ae.mp3",
+   "sec": 4.389637,
+   "text": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !",
+   "words": [
+    [
+     "Ne",
+     0.131,
+     0.151
+    ],
+    [
+     "t'arrête",
+     0.189,
+     0.453
+    ],
+    [
+     "pas",
+     0.491,
+     0.604
+    ],
+    [
+     "là",
+     0.654,
+     0.755
+    ],
+    [
+     ":",
+     0.906,
+     1.057
+    ],
+    [
+     "ton",
+     1.094,
+     1.208
+    ],
+    [
+     "prochain",
+     1.264,
+     1.585
+    ],
+    [
+     "quiz",
+     1.675,
+     2.038
+    ],
+    [
+     "est",
+     2.094,
+     2.264
+    ],
+    [
+     "juste",
+     2.314,
+     2.566
+    ],
+    [
+     "ici,",
+     2.642,
+     3.245
+    ],
+    [
+     "clique",
+     3.289,
+     3.547
+    ],
+    [
+     "sur",
+     3.585,
+     3.698
+    ],
+    [
+     "une",
+     3.736,
+     3.849
+    ],
+    [
+     "des",
+     3.868,
+     3.925
+    ],
+    [
+     "vidéos",
+     3.978,
+     4.302
+    ],
+    [
+     "!",
+     4.34,
+     4.377
+    ]
+   ]
+  }
+ }
+}
