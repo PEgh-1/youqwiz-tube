@@ -1,0 +1,5482 @@
+{
+ "id": "2026-12-13-generations",
+ "pillar": "generations",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 4,
+ "style": {
+  "pattern": "stripes",
+  "timer": "digits",
+  "reveal": "slide",
+  "card": "tilt",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Installe-toi, le quiz du jour commence !",
+   "voice": "Content de te revoir sur YouQwiz ! Installe-toi, le quiz du jour commence !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "✍️ Note tes points, on compare à la fin",
+  "subscribe": {
+   "title": "Un quiz par jour, gratuit",
+   "sub": "abonne-toi pour ne pas rater le prochain 🔔",
+   "voice": "Un quiz par jour, gratuit. Abonne-toi pour ne pas rater le prochain."
+  },
+  "levels": {
+   "facile": {
+    "card": "Tout le monde peut les avoir 😎",
+    "voice": "Niveau facile. Tout le monde peut les avoir. Enfin, presque."
+   },
+   "moyen": {
+    "card": "Attention aux pièges ⚠️",
+    "voice": "Niveau moyen. Attention, il y a des pièges."
+   },
+   "difficile": {
+    "card": "Respect si tu continues 🔥",
+    "voice": "Niveau difficile. Respect si tu continues sans faute."
+   },
+   "impossible": {
+    "card": "Personne ne les a tous 🤯",
+    "voice": "Niveau impossible. Personne ne les a tous. Prouve-moi le contraire."
+   }
+  },
+  "scoreVoice": "Compte tes points et écris ton score en commentaire : le meilleur score est félicité dès demain !",
+  "outro": {
+   "title": "Bravo d'être allé jusqu'au bout 🏁",
+   "voice": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !"
+  },
+  "packshot": {
+   "headline": "Crée GRATUITEMENT tes quiz personnalisés",
+   "sub": "à partager avec tes amis 🎉",
+   "cta": "👉 youqwiz.com",
+   "voice": "Crée gratuitement tes quiz personnalisés, à partager avec tes amis, sur youqwiz point com."
+  },
+  "rule": "4 réponses, une seule bonne 📼 Fouille ta mémoire avant la fin du chrono ⭐",
+  "ruleVoice": "Quatre réponses, une seule bonne. Fouille ta mémoire avant la fin du chrono !",
+  "nextQuizVoice": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !"
+ },
+ "title": "Te rappelles-tu de tout ça ? 📺📼☎️ 30 souvenirs des années 60 à 90",
+ "question": "",
+ "intro": {
+  "hook": "Seuls ceux nés AVANT 1975 réussiront",
+  "sub": "Tu as vécu ça ? Prouve-le 😏"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Sur un vieux téléphone, que faisait-on tourner pour composer un numéro ?",
+    "choices": [
+     "Le cadran",
+     "Le clavier",
+     "Le bouton",
+     "La manivelle"
+    ],
+    "correct": 0
+   },
+   "answer": "Le cadran",
+   "level": "facile",
+   "fact": "À l'époque, le 0 était le chiffre le plus long à composer, car le cadran devait revenir de dix crans.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/0-q.mp3",
+     "sec": 3.756576,
+     "text": "Sur un vieux téléphone, que faisait-on tourner pour composer un numéro ?",
+     "words": [
+      [
+       "Sur",
+       0.171,
+       0.204
+      ],
+      [
+       "un",
+       0.23,
+       0.28
+      ],
+      [
+       "vieux",
+       0.318,
+       0.506
+      ],
+      [
+       "téléphone,",
+       0.567,
+       1.488
+      ],
+      [
+       "que",
+       1.506,
+       1.563
+      ],
+      [
+       "faisait-on",
+       1.608,
+       2.091
+      ],
+      [
+       "tourner",
+       2.121,
+       2.469
+      ],
+      [
+       "pour",
+       2.499,
+       2.62
+      ],
+      [
+       "composer",
+       2.678,
+       3.148
+      ],
+      [
+       "un",
+       3.173,
+       3.223
+      ],
+      [
+       "numéro",
+       3.288,
+       3.676
+      ],
+      [
+       "?",
+       3.714,
+       3.752
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/0-a.mp3",
+     "sec": 1.80712,
+     "text": "Réponse : Le cadran !",
+     "words": [
+      [
+       "Réponse",
+       0.186,
+       0.589
+      ],
+      [
+       ":",
+       0.777,
+       0.966
+      ],
+      [
+       "Le",
+       1.016,
+       1.117
+      ],
+      [
+       "cadran",
+       1.211,
+       1.721
+      ],
+      [
+       "!",
+       1.758,
+       1.796
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-13-generations/0-f.mp3",
+     "sec": 8.684739,
+     "text": "Pour briller en société : À l'époque, le 0 était le chiffre le plus long à composer, car le cadran devait revenir de dix crans.",
+     "words": [
+      [
+       "Pour",
+       0.131,
+       0.151
+      ],
+      [
+       "briller",
+       0.226,
+       0.679
+      ],
+      [
+       "en",
+       0.705,
+       0.755
+      ],
+      [
+       "société",
+       0.84,
+       1.434
+      ],
+      [
+       ":",
+       1.849,
+       2.264
+      ],
+      [
+       "À",
+       2.302,
+       2.34
+      ],
+      [
+       "l'époque,",
+       2.377,
+       3.019
+      ],
+      [
+       "le",
+       3.094,
+       3.245
+      ],
+      [
+       "0",
+       3.396,
+       3.774
+      ],
+      [
+       "était",
+       3.824,
+       4.075
+      ],
+      [
+       "le",
+       4.101,
+       4.151
+      ],
+      [
+       "chiffre",
+       4.201,
+       4.604
+      ],
+      [
+       "le",
+       4.654,
+       4.755
+      ],
+      [
+       "plus",
+       4.785,
+       4.906
+      ],
+      [
+       "long",
+       4.951,
+       5.132
+      ],
+      [
+       "à",
+       5.17,
+       5.208
+      ],
+      [
+       "composer,",
+       5.275,
+       6.264
+      ],
+      [
+       "car",
+       6.302,
+       6.415
+      ],
+      [
+       "le",
+       6.465,
+       6.566
+      ],
+      [
+       "cadran",
+       6.623,
+       7.019
+      ],
+      [
+       "devait",
+       7.057,
+       7.321
+      ],
+      [
+       "revenir",
+       7.371,
+       7.774
+      ],
+      [
+       "de",
+       7.875,
+       8.075
+      ],
+      [
+       "dix",
+       8.113,
+       8.302
+      ],
+      [
+       "crans.",
+       8.352,
+       8.679
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chante « Je l'aime à mourir » ?",
+    "choices": [
+     "Alain Souchon",
+     "Michel Berger",
+     "Yves Duteil",
+     "Francis Cabrel"
+    ],
+    "correct": 3
+   },
+   "answer": "Francis Cabrel",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/1-q.mp3",
+     "sec": 1.974036,
+     "text": "Qui chante « Je l'aime à mourir » ?",
+     "words": [
+      [
+       "Qui",
+       0.057,
+       0.085
+      ],
+      [
+       "chante",
+       0.135,
+       0.538
+      ],
+      [
+       "«",
+       0.651,
+       0.764
+      ],
+      [
+       "Je",
+       0.84,
+       0.991
+      ],
+      [
+       "l'aime",
+       1.029,
+       1.217
+      ],
+      [
+       "à",
+       1.255,
+       1.293
+      ],
+      [
+       "mourir",
+       1.338,
+       1.821
+      ],
+      [
+       "»",
+       1.859,
+       1.897
+      ],
+      [
+       "?",
+       1.934,
+       1.972
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/1-a.mp3",
+     "sec": 1.742585,
+     "text": "Francis Cabrel, évidemment !",
+     "words": [
+      [
+       "Francis",
+       0.436,
+       0.528
+      ],
+      [
+       "Cabrel,",
+       0.585,
+       1.094
+      ],
+      [
+       "évidemment",
+       1.113,
+       1.585
+      ],
+      [
+       "!",
+       1.66,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que faisaient les élèves avant d'entrer en classe ?",
+    "choices": [
+     "Ils chantaient",
+     "Ils couraient",
+     "Ils se mettaient en rang",
+     "Ils se saluaient"
+    ],
+    "correct": 2
+   },
+   "answer": "Ils se mettaient en rang",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/2-q.mp3",
+     "sec": 2.357166,
+     "text": "Que faisaient les élèves avant d'entrer en classe ?",
+     "words": [
+      [
+       "Que",
+       0.058,
+       0.081
+      ],
+      [
+       "faisaient",
+       0.131,
+       0.383
+      ],
+      [
+       "les",
+       0.401,
+       0.458
+      ],
+      [
+       "élèves",
+       0.508,
+       1.062
+      ],
+      [
+       "avant",
+       1.112,
+       1.364
+      ],
+      [
+       "d'entrer",
+       1.401,
+       1.666
+      ],
+      [
+       "en",
+       1.691,
+       1.741
+      ],
+      [
+       "classe",
+       1.816,
+       2.269
+      ],
+      [
+       "?",
+       2.307,
+       2.345
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/2-a.mp3",
+     "sec": 1.672902,
+     "text": "Ils se mettaient en rang, évidemment !",
+     "words": [
+      [
+       "Ils",
+       0.054,
+       0.077
+      ],
+      [
+       "se",
+       0.127,
+       0.227
+      ],
+      [
+       "mettaient",
+       0.284,
+       0.605
+      ],
+      [
+       "en",
+       0.655,
+       0.756
+      ],
+      [
+       "rang,",
+       0.801,
+       1.058
+      ],
+      [
+       "évidemment",
+       1.133,
+       1.51
+      ],
+      [
+       "!",
+       1.586,
+       1.661
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelles petites boules de verre échange-t-on à la récré ?",
+    "choices": [
+     "Des billes",
+     "Des perles",
+     "Des dés",
+     "Des osselets"
+    ],
+    "correct": 0
+   },
+   "answer": "Des billes",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/3-q.mp3",
+     "sec": 2.568571,
+     "text": "Quelles petites boules de verre échange-t-on à la récré ?",
+     "words": [
+      [
+       "Quelles",
+       0.065,
+       0.302
+      ],
+      [
+       "petites",
+       0.349,
+       0.679
+      ],
+      [
+       "boules",
+       0.717,
+       0.906
+      ],
+      [
+       "de",
+       0.956,
+       1.057
+      ],
+      [
+       "verre",
+       1.113,
+       1.358
+      ],
+      [
+       "échange-t-on",
+       1.434,
+       1.962
+      ],
+      [
+       "à",
+       2,
+       2.038
+      ],
+      [
+       "la",
+       2.063,
+       2.113
+      ],
+      [
+       "récré",
+       2.163,
+       2.491
+      ],
+      [
+       "?",
+       2.528,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/3-a.mp3",
+     "sec": 1.656553,
+     "text": "Réponse : Des billes !",
+     "words": [
+      [
+       "Réponse",
+       0.171,
+       0.586
+      ],
+      [
+       ":",
+       0.812,
+       1.039
+      ],
+      [
+       "Des",
+       1.076,
+       1.19
+      ],
+      [
+       "billes",
+       1.246,
+       1.567
+      ],
+      [
+       "!",
+       1.605,
+       1.642
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En quelle année la France remporte-t-elle sa première Coupe du monde de football ?",
+    "choices": [
+     "1982",
+     "1986",
+     "1998",
+     "2006"
+    ],
+    "correct": 2
+   },
+   "answer": "1998",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/4-q.mp3",
+     "sec": 4.129342,
+     "text": "En quelle année la France remporte-t-elle sa première Coupe du monde de football ?",
+     "words": [
+      [
+       "En",
+       0.039,
+       0.049
+      ],
+      [
+       "quelle",
+       0.081,
+       0.276
+      ],
+      [
+       "année",
+       0.313,
+       0.502
+      ],
+      [
+       "la",
+       0.552,
+       0.653
+      ],
+      [
+       "France",
+       0.729,
+       1.181
+      ],
+      [
+       "remporte-t-elle",
+       1.257,
+       2.012
+      ],
+      [
+       "sa",
+       2.112,
+       2.313
+      ],
+      [
+       "première",
+       2.363,
+       2.766
+      ],
+      [
+       "Coupe",
+       2.816,
+       3.068
+      ],
+      [
+       "du",
+       3.094,
+       3.144
+      ],
+      [
+       "monde",
+       3.181,
+       3.37
+      ],
+      [
+       "de",
+       3.396,
+       3.446
+      ],
+      [
+       "football",
+       3.504,
+       3.974
+      ],
+      [
+       "?",
+       4.049,
+       4.125
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/4-a.mp3",
+     "sec": 2.167596,
+     "text": "C'était 1998.",
+     "words": [
+      [
+       "C'était",
+       0.006,
+       0.421
+      ],
+      [
+       "1998.",
+       0.572,
+       2.157
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que glisse-t-on dans un magnétoscope pour regarder un film ?",
+    "choices": [
+     "Une disquette",
+     "Une cassette vidéo",
+     "Un disque vinyle",
+     "Une pellicule photo"
+    ],
+    "correct": 1
+   },
+   "answer": "Une cassette vidéo",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/5-q.mp3",
+     "sec": 3.246281,
+     "text": "Que glisse-t-on dans un magnétoscope pour regarder un film ?",
+     "words": [
+      [
+       "Que",
+       0.064,
+       0.075
+      ],
+      [
+       "glisse-t-on",
+       0.101,
+       0.604
+      ],
+      [
+       "dans",
+       0.649,
+       0.83
+      ],
+      [
+       "un",
+       0.88,
+       0.981
+      ],
+      [
+       "magnétoscope",
+       1.026,
+       1.811
+      ],
+      [
+       "pour",
+       1.887,
+       2.189
+      ],
+      [
+       "regarder",
+       2.242,
+       2.642
+      ],
+      [
+       "un",
+       2.667,
+       2.717
+      ],
+      [
+       "film",
+       2.823,
+       3.245
+      ],
+      [
+       "?",
+       3.245,
+       3.245
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/5-a.mp3",
+     "sec": 2.594422,
+     "text": "La bonne réponse, c'est Une cassette vidéo.",
+     "words": [
+      [
+       "La",
+       0.078,
+       0.091
+      ],
+      [
+       "bonne",
+       0.128,
+       0.317
+      ],
+      [
+       "réponse,",
+       0.374,
+       0.845
+      ],
+      [
+       "c'est",
+       0.883,
+       1.072
+      ],
+      [
+       "Une",
+       1.185,
+       1.525
+      ],
+      [
+       "cassette",
+       1.583,
+       2.053
+      ],
+      [
+       "vidéo.",
+       2.128,
+       2.581
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chantait « Alexandrie Alexandra » ?",
+    "choices": [
+     "Sacha Distel",
+     "Michel Delpech",
+     "Claude François",
+     "Gérard Lenorman"
+    ],
+    "correct": 2
+   },
+   "answer": "Claude François",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/6-q.mp3",
+     "sec": 3.278322,
+     "text": "Question suivante. Qui chantait « Alexandrie Alexandra » ?",
+     "words": [
+      [
+       "Question",
+       0.195,
+       0.262
+      ],
+      [
+       "suivante.",
+       0.307,
+       0.866
+      ],
+      [
+       "Qui",
+       0.96,
+       1.243
+      ],
+      [
+       "chantait",
+       1.293,
+       1.696
+      ],
+      [
+       "«",
+       1.809,
+       1.922
+      ],
+      [
+       "Alexandrie",
+       1.979,
+       2.526
+      ],
+      [
+       "Alexandra",
+       2.586,
+       3.13
+      ],
+      [
+       "»",
+       3.168,
+       3.205
+      ],
+      [
+       "?",
+       3.243,
+       3.281
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/6-a.mp3",
+     "sec": 1.452132,
+     "text": "Claude François, évidemment !",
+     "words": [
+      [
+       "Claude",
+       0.188,
+       0.226
+      ],
+      [
+       "François,",
+       0.276,
+       0.755
+      ],
+      [
+       "évidemment",
+       0.792,
+       1.208
+      ],
+      [
+       "!",
+       1.547,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que recevait un élève sage pour récompenser son travail ?",
+    "choices": [
+     "Une pièce",
+     "Un bonbon",
+     "Un bon point",
+     "Un diplôme"
+    ],
+    "correct": 2
+   },
+   "answer": "Un bon point",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/7-q.mp3",
+     "sec": 3.320862,
+     "text": "Que recevait un élève sage pour récompenser son travail ?",
+     "words": [
+      [
+       "Que",
+       0.054,
+       0.065
+      ],
+      [
+       "recevait",
+       0.125,
+       0.669
+      ],
+      [
+       "un",
+       0.719,
+       0.82
+      ],
+      [
+       "élève",
+       0.87,
+       1.122
+      ],
+      [
+       "sage",
+       1.242,
+       1.725
+      ],
+      [
+       "pour",
+       1.771,
+       1.952
+      ],
+      [
+       "récompenser",
+       2.027,
+       2.631
+      ],
+      [
+       "son",
+       2.669,
+       2.782
+      ],
+      [
+       "travail",
+       2.839,
+       3.235
+      ],
+      [
+       "?",
+       3.273,
+       3.31
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/7-a.mp3",
+     "sec": 1.500431,
+     "text": "C'était Un bon point.",
+     "words": [
+      [
+       "C'était",
+       0.06,
+       0.445
+      ],
+      [
+       "Un",
+       0.596,
+       0.898
+      ],
+      [
+       "bon",
+       0.954,
+       1.124
+      ],
+      [
+       "point.",
+       1.162,
+       1.502
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel pantalon est à la mode dans les années 70 ?",
+    "choices": [
+     "Le pantalon cigarette",
+     "Le pantalon pattes d'éléphant",
+     "Le jogging",
+     "Le bermuda"
+    ],
+    "correct": 1
+   },
+   "answer": "Le pantalon pattes d'éléphant",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/8-q.mp3",
+     "sec": 2.750522,
+     "text": "Quel pantalon est à la mode dans les années 70 ?",
+     "words": [
+      [
+       "Quel",
+       0.011,
+       0.097
+      ],
+      [
+       "pantalon",
+       0.157,
+       0.625
+      ],
+      [
+       "est",
+       0.663,
+       0.776
+      ],
+      [
+       "à",
+       0.814,
+       0.851
+      ],
+      [
+       "la",
+       0.877,
+       0.927
+      ],
+      [
+       "mode",
+       1.018,
+       1.38
+      ],
+      [
+       "dans",
+       1.41,
+       1.531
+      ],
+      [
+       "les",
+       1.568,
+       1.682
+      ],
+      [
+       "années",
+       1.714,
+       1.908
+      ],
+      [
+       "70",
+       1.984,
+       2.663
+      ],
+      [
+       "?",
+       2.701,
+       2.738
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/8-a.mp3",
+     "sec": 2.081723,
+     "text": "Le pantalon pattes d'éléphant, évidemment !",
+     "words": [
+      [
+       "Le",
+       0.159,
+       0.189
+      ],
+      [
+       "pantalon",
+       0.234,
+       0.642
+      ],
+      [
+       "pattes",
+       0.702,
+       0.981
+      ],
+      [
+       "d'éléphant,",
+       1,
+       1.472
+      ],
+      [
+       "évidemment",
+       1.51,
+       1.925
+      ],
+      [
+       "!",
+       2,
+       2.076
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel instrument à manivelle jouait des airs dans les rues ?",
+    "choices": [
+     "L'accordéon",
+     "L'orgue de Barbarie",
+     "La harpe",
+     "Le clavecin"
+    ],
+    "correct": 1
+   },
+   "answer": "L'orgue de Barbarie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/9-q.mp3",
+     "sec": 3.227642,
+     "text": "Quel instrument à manivelle jouait des airs dans les rues ?",
+     "words": [
+      [
+       "Quel",
+       0.042,
+       0.128
+      ],
+      [
+       "instrument",
+       0.176,
+       0.656
+      ],
+      [
+       "à",
+       0.732,
+       0.807
+      ],
+      [
+       "manivelle",
+       0.864,
+       1.562
+      ],
+      [
+       "jouait",
+       1.656,
+       2.015
+      ],
+      [
+       "des",
+       2.071,
+       2.241
+      ],
+      [
+       "airs",
+       2.332,
+       2.694
+      ],
+      [
+       "dans",
+       2.709,
+       2.769
+      ],
+      [
+       "les",
+       2.807,
+       2.92
+      ],
+      [
+       "rues",
+       2.996,
+       3.147
+      ],
+      [
+       "?",
+       3.184,
+       3.222
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/9-a.mp3",
+     "sec": 1.981088,
+     "text": "Eh oui : L'orgue de Barbarie !",
+     "words": [
+      [
+       "Eh",
+       0.075,
+       0.087
+      ],
+      [
+       "oui",
+       0.144,
+       0.314
+      ],
+      [
+       ":",
+       0.54,
+       0.767
+      ],
+      [
+       "L'orgue",
+       0.804,
+       1.219
+      ],
+      [
+       "de",
+       1.245,
+       1.295
+      ],
+      [
+       "Barbarie",
+       1.36,
+       1.823
+      ],
+      [
+       "!",
+       1.899,
+       1.974
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chante « Mistral gagnant » ?",
+    "choices": [
+     "Francis Cabrel",
+     "Renaud",
+     "Yves Duteil",
+     "Jean-Jacques Goldman"
+    ],
+    "correct": 1
+   },
+   "answer": "Renaud",
+   "level": "facile",
+   "fact": "À l'époque, « Mistral gagnant » est sorti en 1985 et parle de bonbons d'enfance.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/10-q.mp3",
+     "sec": 1.822132,
+     "text": "Qui chante « Mistral gagnant » ?",
+     "words": [
+      [
+       "Qui",
+       0.192,
+       0.226
+      ],
+      [
+       "chante",
+       0.276,
+       0.679
+      ],
+      [
+       "«",
+       0.755,
+       0.83
+      ],
+      [
+       "Mistral",
+       0.891,
+       1.283
+      ],
+      [
+       "gagnant",
+       1.358,
+       1.736
+      ],
+      [
+       "»",
+       1.774,
+       1.811
+      ],
+      [
+       "?",
+       1.811,
+       1.811
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/10-a.mp3",
+     "sec": 1.659819,
+     "text": "Eh oui : Renaud !",
+     "words": [
+      [
+       "Eh",
+       0.129,
+       0.141
+      ],
+      [
+       "oui",
+       0.198,
+       0.367
+      ],
+      [
+       ":",
+       0.518,
+       0.669
+      ],
+      [
+       "Renaud",
+       0.745,
+       1.122
+      ],
+      [
+       "!",
+       1.386,
+       1.65
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-13-generations/10-f.mp3",
+     "sec": 6.866077,
+     "text": "Détail amusant : À l'époque, « Mistral gagnant » est sorti en 1985 et parle de bonbons d'enfance.",
+     "words": [
+      [
+       "Détail",
+       0.177,
+       0.366
+      ],
+      [
+       "amusant",
+       0.416,
+       0.743
+      ],
+      [
+       ":",
+       0.894,
+       1.045
+      ],
+      [
+       "À",
+       1.12,
+       1.196
+      ],
+      [
+       "l'époque,",
+       1.234,
+       1.724
+      ],
+      [
+       "«",
+       1.762,
+       1.8
+      ],
+      [
+       "Mistral",
+       1.845,
+       2.177
+      ],
+      [
+       "gagnant",
+       2.215,
+       2.554
+      ],
+      [
+       "»",
+       2.63,
+       2.705
+      ],
+      [
+       "est",
+       2.743,
+       2.856
+      ],
+      [
+       "sorti",
+       2.902,
+       3.234
+      ],
+      [
+       "en",
+       3.284,
+       3.385
+      ],
+      [
+       "1985",
+       3.951,
+       4.518
+      ],
+      [
+       "et",
+       4.718,
+       5.12
+      ],
+      [
+       "parle",
+       5.177,
+       5.498
+      ],
+      [
+       "de",
+       5.548,
+       5.649
+      ],
+      [
+       "bonbons",
+       5.724,
+       6.102
+      ],
+      [
+       "d'enfance.",
+       6.158,
+       6.856
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que posait-on sur une page écrite à l'encre pour la sécher ?",
+    "choices": [
+     "Un mouchoir",
+     "Un chiffon",
+     "Une gomme",
+     "Un buvard"
+    ],
+    "correct": 3
+   },
+   "answer": "Un buvard",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/11-q.mp3",
+     "sec": 4.533288,
+     "text": "Beaucoup se trompent ici. Que posait-on sur une page écrite à l'encre pour la sécher ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.065,
+       0.302
+      ],
+      [
+       "se",
+       0.352,
+       0.453
+      ],
+      [
+       "trompent",
+       0.498,
+       0.755
+      ],
+      [
+       "ici.",
+       0.83,
+       1.132
+      ],
+      [
+       "Que",
+       1.302,
+       1.811
+      ],
+      [
+       "posait-on",
+       1.868,
+       2.34
+      ],
+      [
+       "sur",
+       2.377,
+       2.491
+      ],
+      [
+       "une",
+       2.528,
+       2.642
+      ],
+      [
+       "page",
+       2.687,
+       2.868
+      ],
+      [
+       "écrite",
+       2.918,
+       3.245
+      ],
+      [
+       "à",
+       3.283,
+       3.321
+      ],
+      [
+       "l'encre",
+       3.358,
+       3.698
+      ],
+      [
+       "pour",
+       3.743,
+       3.925
+      ],
+      [
+       "la",
+       3.95,
+       4
+      ],
+      [
+       "sécher",
+       4.075,
+       4.377
+      ],
+      [
+       "?",
+       4.453,
+       4.528
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/11-a.mp3",
+     "sec": 1.973401,
+     "text": "Bravo si tu avais dit Un buvard.",
+     "words": [
+      [
+       "Bravo",
+       0.252,
+       0.302
+      ],
+      [
+       "si",
+       0.377,
+       0.528
+      ],
+      [
+       "tu",
+       0.554,
+       0.604
+      ],
+      [
+       "avais",
+       0.654,
+       0.83
+      ],
+      [
+       "dit",
+       0.868,
+       0.981
+      ],
+      [
+       "Un",
+       1.107,
+       1.358
+      ],
+      [
+       "buvard.",
+       1.408,
+       1.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle émission de Georges Pernoud est consacrée à la mer ?",
+    "choices": [
+     "Thalassa",
+     "Océanos",
+     "Mer et Marée",
+     "Bleu Marine"
+    ],
+    "correct": 0
+   },
+   "answer": "Thalassa",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/12-q.mp3",
+     "sec": 3.036417,
+     "text": "Quelle émission de Georges Pernoud est consacrée à la mer ?",
+     "words": [
+      [
+       "Quelle",
+       0,
+       0.082
+      ],
+      [
+       "émission",
+       0.12,
+       0.459
+      ],
+      [
+       "de",
+       0.509,
+       0.61
+      ],
+      [
+       "Georges",
+       0.657,
+       0.988
+      ],
+      [
+       "Pernoud",
+       1.025,
+       1.441
+      ],
+      [
+       "est",
+       1.516,
+       1.742
+      ],
+      [
+       "consacrée",
+       1.788,
+       2.195
+      ],
+      [
+       "à",
+       2.233,
+       2.271
+      ],
+      [
+       "la",
+       2.296,
+       2.346
+      ],
+      [
+       "mer",
+       2.478,
+       2.874
+      ],
+      [
+       "?",
+       2.95,
+       3.025
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/12-a.mp3",
+     "sec": 1.289229,
+     "text": "C'était Thalassa.",
+     "words": [
+      [
+       "C'était",
+       0.068,
+       0.528
+      ],
+      [
+       "Thalassa.",
+       0.604,
+       1.283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel footballeur français reçoit trois Ballons d'or de suite, de 1983 à 1985 ?",
+    "choices": [
+     "Jean-Pierre Papin",
+     "Michel Platini",
+     "Raymond Kopa",
+     "Zinédine Zidane"
+    ],
+    "correct": 1
+   },
+   "answer": "Michel Platini",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/13-q.mp3",
+     "sec": 6.776531,
+     "text": "Quel footballeur français reçoit trois Ballons d'or de suite, de 1983 à 1985 ?",
+     "words": [
+      [
+       "Quel",
+       0.138,
+       0.201
+      ],
+      [
+       "footballeur",
+       0.262,
+       0.805
+      ],
+      [
+       "français",
+       0.872,
+       1.409
+      ],
+      [
+       "reçoit",
+       1.51,
+       1.937
+      ],
+      [
+       "trois",
+       1.987,
+       2.239
+      ],
+      [
+       "Ballons",
+       2.269,
+       2.541
+      ],
+      [
+       "d'or",
+       2.579,
+       2.767
+      ],
+      [
+       "de",
+       2.793,
+       2.843
+      ],
+      [
+       "suite,",
+       2.918,
+       3.598
+      ],
+      [
+       "de",
+       3.648,
+       3.749
+      ],
+      [
+       "1983",
+       3.824,
+       5.183
+      ],
+      [
+       "à",
+       5.22,
+       5.258
+      ],
+      [
+       "1985",
+       5.409,
+       6.692
+      ],
+      [
+       "?",
+       6.73,
+       6.767
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/13-a.mp3",
+     "sec": 1.745805,
+     "text": "C'était Michel Platini.",
+     "words": [
+      [
+       "C'était",
+       0.34,
+       0.453
+      ],
+      [
+       "Michel",
+       0.528,
+       0.981
+      ],
+      [
+       "Platini.",
+       1.042,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle émission du dimanche, animée par Jacques Martin, fait chanter des enfants ?",
+    "choices": [
+     "L'École des fans",
+     "Les Jeux de 20 heures",
+     "Intervilles",
+     "La Chance aux chansons"
+    ],
+    "correct": 0
+   },
+   "answer": "L'École des fans",
+   "level": "moyen",
+   "fact": "À l'époque, « L'École des fans » est née en 1977 et a fait chanter des générations d'enfants.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/14-q.mp3",
+     "sec": 4.38415,
+     "text": "Quelle émission du dimanche, animée par Jacques Martin, fait chanter des enfants ?",
+     "words": [
+      [
+       "Quelle",
+       0.065,
+       0.151
+      ],
+      [
+       "émission",
+       0.226,
+       0.604
+      ],
+      [
+       "du",
+       0.654,
+       0.755
+      ],
+      [
+       "dimanche,",
+       0.811,
+       1.509
+      ],
+      [
+       "animée",
+       1.57,
+       1.962
+      ],
+      [
+       "par",
+       2,
+       2.113
+      ],
+      [
+       "Jacques",
+       2.151,
+       2.415
+      ],
+      [
+       "Martin,",
+       2.469,
+       3.094
+      ],
+      [
+       "fait",
+       3.155,
+       3.396
+      ],
+      [
+       "chanter",
+       3.426,
+       3.774
+      ],
+      [
+       "des",
+       3.811,
+       3.925
+      ],
+      [
+       "enfants",
+       3.981,
+       4.377
+      ],
+      [
+       "?",
+       4.377,
+       4.377
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/14-a.mp3",
+     "sec": 2.417438,
+     "text": "Bravo si tu avais dit L'École des fans.",
+     "words": [
+      [
+       "Bravo",
+       0.439,
+       0.527
+      ],
+      [
+       "si",
+       0.577,
+       0.678
+      ],
+      [
+       "tu",
+       0.728,
+       0.829
+      ],
+      [
+       "avais",
+       0.854,
+       1.055
+      ],
+      [
+       "dit",
+       1.093,
+       1.206
+      ],
+      [
+       "L'École",
+       1.319,
+       1.81
+      ],
+      [
+       "des",
+       1.848,
+       1.961
+      ],
+      [
+       "fans.",
+       2.051,
+       2.414
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-13-generations/14-f.mp3",
+     "sec": 7.070249,
+     "text": "Détail amusant : À l'époque, « L'École des fans » est née en 1977 et a fait chanter des générations d'enfants.",
+     "words": [
+      [
+       "Détail",
+       0.106,
+       0.34
+      ],
+      [
+       "amusant",
+       0.39,
+       0.717
+      ],
+      [
+       ":",
+       0.906,
+       1.095
+      ],
+      [
+       "À",
+       1.133,
+       1.17
+      ],
+      [
+       "l'époque,",
+       1.208,
+       1.85
+      ],
+      [
+       "«",
+       1.887,
+       1.925
+      ],
+      [
+       "L'École",
+       1.963,
+       2.302
+      ],
+      [
+       "des",
+       2.34,
+       2.453
+      ],
+      [
+       "fans",
+       2.529,
+       2.831
+      ],
+      [
+       "»",
+       2.906,
+       2.982
+      ],
+      [
+       "est",
+       3.019,
+       3.133
+      ],
+      [
+       "née",
+       3.17,
+       3.283
+      ],
+      [
+       "en",
+       3.333,
+       3.434
+      ],
+      [
+       "1977",
+       4,
+       4.717
+      ],
+      [
+       "et",
+       4.843,
+       5.095
+      ],
+      [
+       "a",
+       5.17,
+       5.246
+      ],
+      [
+       "fait",
+       5.276,
+       5.397
+      ],
+      [
+       "chanter",
+       5.427,
+       5.699
+      ],
+      [
+       "des",
+       5.736,
+       5.85
+      ],
+      [
+       "générations",
+       5.925,
+       6.604
+      ],
+      [
+       "d'enfants.",
+       6.642,
+       7.057
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle chanteuse interprète « Il venait d'avoir 18 ans » ?",
+    "choices": [
+     "Sheila",
+     "Sylvie Vartan",
+     "Dalida",
+     "Françoise Hardy"
+    ],
+    "correct": 2
+   },
+   "answer": "Dalida",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/15-q.mp3",
+     "sec": 6.041791,
+     "text": "Facile, celle-là. Enfin, je crois. Quelle chanteuse interprète « Il venait d'avoir 18 ans » ?",
+     "words": [
+      [
+       "Facile,",
+       0.253,
+       0.56
+      ],
+      [
+       "celle-là.",
+       0.579,
+       0.899
+      ],
+      [
+       "Enfin,",
+       1.05,
+       1.579
+      ],
+      [
+       "je",
+       1.654,
+       1.805
+      ],
+      [
+       "crois.",
+       1.862,
+       2.182
+      ],
+      [
+       "Quelle",
+       2.333,
+       2.786
+      ],
+      [
+       "chanteuse",
+       2.836,
+       3.314
+      ],
+      [
+       "interprète",
+       3.402,
+       4.145
+      ],
+      [
+       "«",
+       4.258,
+       4.371
+      ],
+      [
+       "Il",
+       4.421,
+       4.522
+      ],
+      [
+       "venait",
+       4.597,
+       4.975
+      ],
+      [
+       "d'avoir",
+       5.012,
+       5.352
+      ],
+      [
+       "18",
+       5.428,
+       5.805
+      ],
+      [
+       "ans",
+       5.843,
+       5.956
+      ],
+      [
+       "»",
+       5.994,
+       6.031
+      ],
+      [
+       "?",
+       6.031,
+       6.031
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/15-a.mp3",
+     "sec": 1.226395,
+     "text": "C'était Dalida.",
+     "words": [
+      [
+       "C'était",
+       0.268,
+       0.359
+      ],
+      [
+       "Dalida.",
+       0.453,
+       1.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chante « Quand la musique est bonne » ?",
+    "choices": [
+     "Jean-Jacques Goldman",
+     "Daniel Balavoine",
+     "Michel Berger",
+     "Renaud"
+    ],
+    "correct": 0
+   },
+   "answer": "Jean-Jacques Goldman",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/16-q.mp3",
+     "sec": 2.195351,
+     "text": "Qui chante « Quand la musique est bonne » ?",
+     "words": [
+      [
+       "Qui",
+       0.128,
+       0.151
+      ],
+      [
+       "chante",
+       0.226,
+       0.679
+      ],
+      [
+       "«",
+       0.755,
+       0.83
+      ],
+      [
+       "Quand",
+       0.856,
+       0.981
+      ],
+      [
+       "la",
+       1.007,
+       1.057
+      ],
+      [
+       "musique",
+       1.113,
+       1.509
+      ],
+      [
+       "est",
+       1.547,
+       1.66
+      ],
+      [
+       "bonne",
+       1.724,
+       2.038
+      ],
+      [
+       "»",
+       2.075,
+       2.113
+      ],
+      [
+       "?",
+       2.151,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/16-a.mp3",
+     "sec": 1.649116,
+     "text": "C'était Jean-Jacques Goldman.",
+     "words": [
+      [
+       "C'était",
+       0.34,
+       0.453
+      ],
+      [
+       "Jean-Jacques",
+       0.513,
+       0.981
+      ],
+      [
+       "Goldman.",
+       1.038,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel roi du rock'n'roll meurt en 1977 ?",
+    "choices": [
+     "Jerry Lee Lewis",
+     "Little Richard",
+     "Elvis Presley",
+     "Buddy Holly"
+    ],
+    "correct": 2
+   },
+   "answer": "Elvis Presley",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/17-q.mp3",
+     "sec": 3.629728,
+     "text": "Quel roi du rock'n'roll meurt en 1977 ?",
+     "words": [
+      [
+       "Quel",
+       0.176,
+       0.226
+      ],
+      [
+       "roi",
+       0.321,
+       0.604
+      ],
+      [
+       "du",
+       0.654,
+       0.755
+      ],
+      [
+       "rock'n'roll",
+       0.815,
+       1.509
+      ],
+      [
+       "meurt",
+       1.61,
+       1.962
+      ],
+      [
+       "en",
+       1.988,
+       2.038
+      ],
+      [
+       "1977",
+       2.113,
+       3.472
+      ],
+      [
+       "?",
+       3.547,
+       3.623
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/17-a.mp3",
+     "sec": 1.443968,
+     "text": "Elvis Presley, évidemment !",
+     "words": [
+      [
+       "Elvis",
+       0.314,
+       0.377
+      ],
+      [
+       "Presley,",
+       0.423,
+       0.83
+      ],
+      [
+       "évidemment",
+       0.868,
+       1.283
+      ],
+      [
+       "!",
+       1.358,
+       1.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chantait « Le Sud » ?",
+    "choices": [
+     "Michel Sardou",
+     "Claude François",
+     "Nino Ferrer",
+     "Joe Dassin"
+    ],
+    "correct": 2
+   },
+   "answer": "Nino Ferrer",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/18-q.mp3",
+     "sec": 4.38771,
+     "text": "Réfléchis bien avant de répondre. Qui chantait « Le Sud » ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.261,
+       0.679
+      ],
+      [
+       "bien",
+       0.74,
+       0.981
+      ],
+      [
+       "avant",
+       1.019,
+       1.208
+      ],
+      [
+       "de",
+       1.258,
+       1.358
+      ],
+      [
+       "répondre.",
+       1.412,
+       2.264
+      ],
+      [
+       "Qui",
+       2.358,
+       2.642
+      ],
+      [
+       "chantait",
+       2.729,
+       3.321
+      ],
+      [
+       "«",
+       3.472,
+       3.623
+      ],
+      [
+       "Le",
+       3.648,
+       3.698
+      ],
+      [
+       "Sud",
+       3.83,
+       4.226
+      ],
+      [
+       "»",
+       4.264,
+       4.302
+      ],
+      [
+       "?",
+       4.34,
+       4.377
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/18-a.mp3",
+     "sec": 1.581224,
+     "text": "C'était Nino Ferrer.",
+     "words": [
+      [
+       "C'était",
+       0.126,
+       0.513
+      ],
+      [
+       "Nino",
+       0.589,
+       0.891
+      ],
+      [
+       "Ferrer.",
+       0.951,
+       1.57
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle émission diffusait des pièces de théâtre filmées après le dîner ?",
+    "choices": [
+     "Les Dossiers de l'écran",
+     "La Piste aux étoiles",
+     "Au théâtre ce soir",
+     "Apostrophes"
+    ],
+    "correct": 2
+   },
+   "answer": "Au théâtre ce soir",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/19-q.mp3",
+     "sec": 7.784467,
+     "text": "On continue. Quelle émission diffusait des pièces de théâtre filmées après le dîner ?",
+     "words": [
+      [
+       "On",
+       0.046,
+       0.056
+      ],
+      [
+       "continue.",
+       0.098,
+       0.509
+      ],
+      [
+       "Quelle",
+       0.71,
+       1.188
+      ],
+      [
+       "émission",
+       1.264,
+       1.717
+      ],
+      [
+       "diffusait",
+       1.777,
+       2.245
+      ],
+      [
+       "des",
+       2.264,
+       2.321
+      ],
+      [
+       "pièces",
+       2.377,
+       2.622
+      ],
+      [
+       "de",
+       2.648,
+       2.698
+      ],
+      [
+       "théâtre",
+       2.755,
+       3.151
+      ],
+      [
+       "filmées",
+       3.256,
+       4.056
+      ],
+      [
+       "après",
+       4.12,
+       4.434
+      ],
+      [
+       "le",
+       4.459,
+       4.509
+      ],
+      [
+       "dîner",
+       4.547,
+       4.811
+      ],
+      [
+       "?",
+       6.358,
+       7.905
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/19-a.mp3",
+     "sec": 1.953061,
+     "text": "Eh oui : Au théâtre ce soir !",
+     "words": [
+      [
+       "Eh",
+       0.034,
+       0.054
+      ],
+      [
+       "oui",
+       0.129,
+       0.356
+      ],
+      [
+       ":",
+       0.469,
+       0.582
+      ],
+      [
+       "Au",
+       0.608,
+       0.658
+      ],
+      [
+       "théâtre",
+       0.733,
+       1.261
+      ],
+      [
+       "ce",
+       1.287,
+       1.337
+      ],
+      [
+       "soir",
+       1.443,
+       1.865
+      ],
+      [
+       "!",
+       1.903,
+       1.941
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Depuis 1992, quel composant équipe toutes les cartes bancaires françaises ?",
+    "choices": [
+     "La puce électronique",
+     "La photo",
+     "Le hologramme",
+     "La bande dorée"
+    ],
+    "correct": 0
+   },
+   "answer": "La puce électronique",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/20-q.mp3",
+     "sec": 8.378322,
+     "text": "Facile, celle-là. Enfin, je crois. Depuis 1992, quel composant équipe toutes les cartes bancaires françaises ?",
+     "words": [
+      [
+       "Facile,",
+       0.321,
+       0.528
+      ],
+      [
+       "celle-là.",
+       0.566,
+       0.981
+      ],
+      [
+       "Enfin,",
+       1.132,
+       1.811
+      ],
+      [
+       "je",
+       1.837,
+       1.887
+      ],
+      [
+       "crois.",
+       1.943,
+       2.264
+      ],
+      [
+       "Depuis",
+       2.434,
+       3.17
+      ],
+      [
+       "1992,",
+       3.321,
+       4.981
+      ],
+      [
+       "quel",
+       5.026,
+       5.208
+      ],
+      [
+       "composant",
+       5.283,
+       5.887
+      ],
+      [
+       "équipe",
+       6.038,
+       6.415
+      ],
+      [
+       "toutes",
+       6.469,
+       6.792
+      ],
+      [
+       "les",
+       6.83,
+       6.943
+      ],
+      [
+       "cartes",
+       6.989,
+       7.245
+      ],
+      [
+       "bancaires",
+       7.283,
+       7.623
+      ],
+      [
+       "françaises",
+       7.673,
+       8.302
+      ],
+      [
+       "?",
+       8.34,
+       8.377
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/20-a.mp3",
+     "sec": 2.924649,
+     "text": "Bravo si tu avais dit La puce électronique.",
+     "words": [
+      [
+       "Bravo",
+       0.343,
+       0.421
+      ],
+      [
+       "si",
+       0.497,
+       0.647
+      ],
+      [
+       "tu",
+       0.697,
+       0.798
+      ],
+      [
+       "avais",
+       0.824,
+       1.025
+      ],
+      [
+       "dit",
+       1.063,
+       1.176
+      ],
+      [
+       "La",
+       1.352,
+       1.704
+      ],
+      [
+       "puce",
+       1.817,
+       2.157
+      ],
+      [
+       "électronique.",
+       2.195,
+       2.912
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que font les Shadoks toute la journée ?",
+    "choices": [
+     "Ils construisent",
+     "Ils pompent",
+     "Ils chantent",
+     "Ils pêchent"
+    ],
+    "correct": 1
+   },
+   "answer": "Ils pompent",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/21-q.mp3",
+     "sec": 7.723515,
+     "text": "Facile, celle-là. Enfin, je crois. Que font les Shadoks toute la journée ?",
+     "words": [
+      [
+       "Facile,",
+       0.21,
+       0.519
+      ],
+      [
+       "celle-là.",
+       0.538,
+       0.859
+      ],
+      [
+       "Enfin,",
+       1.01,
+       1.689
+      ],
+      [
+       "je",
+       1.739,
+       1.84
+      ],
+      [
+       "crois.",
+       1.878,
+       2.218
+      ],
+      [
+       "Que",
+       2.406,
+       2.972
+      ],
+      [
+       "font",
+       3.033,
+       3.274
+      ],
+      [
+       "les",
+       3.312,
+       3.425
+      ],
+      [
+       "Shadoks",
+       3.451,
+       4.029
+      ],
+      [
+       "toute",
+       4.067,
+       4.255
+      ],
+      [
+       "la",
+       4.281,
+       4.331
+      ],
+      [
+       "journée",
+       4.378,
+       4.708
+      ],
+      [
+       "?",
+       6.218,
+       7.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/21-a.mp3",
+     "sec": 1.279138,
+     "text": "Eh oui : Ils pompent !",
+     "words": [
+      [
+       "Eh",
+       0.053,
+       0.065
+      ],
+      [
+       "oui",
+       0.103,
+       0.216
+      ],
+      [
+       ":",
+       0.405,
+       0.593
+      ],
+      [
+       "Ils",
+       0.631,
+       0.744
+      ],
+      [
+       "pompent",
+       0.805,
+       1.122
+      ],
+      [
+       "!",
+       1.197,
+       1.273
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En quelle année la troisième chaîne de télévision française apparaît-elle ?",
+    "choices": [
+     "1964",
+     "1972",
+     "1969",
+     "1975"
+    ],
+    "correct": 1
+   },
+   "answer": "1972",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/22-q.mp3",
+     "sec": 3.698095,
+     "text": "En quelle année la troisième chaîne de télévision française apparaît-elle ?",
+     "words": [
+      [
+       "En",
+       0.124,
+       0.144
+      ],
+      [
+       "quelle",
+       0.165,
+       0.294
+      ],
+      [
+       "année",
+       0.332,
+       0.521
+      ],
+      [
+       "la",
+       0.571,
+       0.672
+      ],
+      [
+       "troisième",
+       0.728,
+       1.125
+      ],
+      [
+       "chaîne",
+       1.181,
+       1.427
+      ],
+      [
+       "de",
+       1.477,
+       1.578
+      ],
+      [
+       "télévision",
+       1.623,
+       2.03
+      ],
+      [
+       "française",
+       2.091,
+       2.634
+      ],
+      [
+       "apparaît-elle",
+       2.728,
+       3.54
+      ],
+      [
+       "?",
+       3.615,
+       3.691
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/22-a.mp3",
+     "sec": 2.793492,
+     "text": "Bravo si tu avais dit 1972.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.453,
+       0.603
+      ],
+      [
+       "tu",
+       0.653,
+       0.754
+      ],
+      [
+       "avais",
+       0.78,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "1972.",
+       1.358,
+       2.792
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chante « Les Corons » ?",
+    "choices": [
+     "Daniel Balavoine",
+     "Jean-Jacques Goldman",
+     "Renaud",
+     "Pierre Bachelet"
+    ],
+    "correct": 3
+   },
+   "answer": "Pierre Bachelet",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/23-q.mp3",
+     "sec": 3.517392,
+     "text": "Celle-ci est pour les experts. Qui chante « Les Corons » ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.1,
+       0.411
+      ],
+      [
+       "est",
+       0.487,
+       0.713
+      ],
+      [
+       "pour",
+       0.743,
+       0.864
+      ],
+      [
+       "les",
+       0.883,
+       0.939
+      ],
+      [
+       "experts.",
+       1.015,
+       1.544
+      ],
+      [
+       "Qui",
+       1.694,
+       2.147
+      ],
+      [
+       "chante",
+       2.222,
+       2.6
+      ],
+      [
+       "«",
+       2.713,
+       2.826
+      ],
+      [
+       "Les",
+       2.864,
+       2.977
+      ],
+      [
+       "Corons",
+       3.034,
+       3.354
+      ],
+      [
+       "»",
+       3.392,
+       3.43
+      ],
+      [
+       "?",
+       3.468,
+       3.505
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/23-a.mp3",
+     "sec": 1.566803,
+     "text": "Eh oui : Pierre Bachelet !",
+     "words": [
+      [
+       "Eh",
+       0.108,
+       0.128
+      ],
+      [
+       "oui",
+       0.185,
+       0.355
+      ],
+      [
+       ":",
+       0.505,
+       0.656
+      ],
+      [
+       "Pierre",
+       0.7,
+       0.958
+      ],
+      [
+       "Bachelet",
+       0.996,
+       1.487
+      ],
+      [
+       "!",
+       1.524,
+       1.562
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En quelle année la loi Veil autorise-t-elle l'IVG ?",
+    "choices": [
+     "1968",
+     "1975",
+     "1981",
+     "1989"
+    ],
+    "correct": 1
+   },
+   "answer": "1975",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/24-q.mp3",
+     "sec": 2.708503,
+     "text": "En quelle année la loi Veil autorise-t-elle l'IVG ?",
+     "words": [
+      [
+       "En",
+       0.116,
+       0.141
+      ],
+      [
+       "quelle",
+       0.163,
+       0.292
+      ],
+      [
+       "année",
+       0.342,
+       0.594
+      ],
+      [
+       "la",
+       0.644,
+       0.745
+      ],
+      [
+       "loi",
+       0.802,
+       0.971
+      ],
+      [
+       "Veil",
+       1.047,
+       1.424
+      ],
+      [
+       "autorise-t-elle",
+       1.474,
+       2.103
+      ],
+      [
+       "l'IVG",
+       2.141,
+       2.632
+      ],
+      [
+       "?",
+       2.67,
+       2.707
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/24-a.mp3",
+     "sec": 2.564717,
+     "text": "Bravo si tu avais dit 1975.",
+     "words": [
+      [
+       "Bravo",
+       0.307,
+       0.37
+      ],
+      [
+       "si",
+       0.445,
+       0.596
+      ],
+      [
+       "tu",
+       0.646,
+       0.747
+      ],
+      [
+       "avais",
+       0.773,
+       0.974
+      ],
+      [
+       "dit",
+       1.011,
+       1.125
+      ],
+      [
+       "1975.",
+       1.276,
+       2.559
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel spationaute français vole sur la navette américaine en 1985 ?",
+    "choices": [
+     "Patrick Baudry",
+     "Michel Tognini",
+     "Jean-Pierre Haigneré",
+     "Philippe Perrin"
+    ],
+    "correct": 0
+   },
+   "answer": "Patrick Baudry",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/25-q.mp3",
+     "sec": 4.753923,
+     "text": "Quel spationaute français vole sur la navette américaine en 1985 ?",
+     "words": [
+      [
+       "Quel",
+       0.106,
+       0.148
+      ],
+      [
+       "spationaute",
+       0.223,
+       0.827
+      ],
+      [
+       "français",
+       0.885,
+       1.355
+      ],
+      [
+       "vole",
+       1.431,
+       1.732
+      ],
+      [
+       "sur",
+       1.77,
+       1.883
+      ],
+      [
+       "la",
+       1.909,
+       1.959
+      ],
+      [
+       "navette",
+       2.015,
+       2.336
+      ],
+      [
+       "américaine",
+       2.386,
+       3.015
+      ],
+      [
+       "en",
+       3.141,
+       3.393
+      ],
+      [
+       "1985",
+       3.959,
+       4.676
+      ],
+      [
+       "?",
+       4.714,
+       4.751
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/25-a.mp3",
+     "sec": 2.270023,
+     "text": "La bonne réponse, c'est Patrick Baudry.",
+     "words": [
+      [
+       "La",
+       0.131,
+       0.151
+      ],
+      [
+       "bonne",
+       0.189,
+       0.377
+      ],
+      [
+       "réponse,",
+       0.443,
+       1.132
+      ],
+      [
+       "c'est",
+       1.189,
+       1.358
+      ],
+      [
+       "Patrick",
+       1.406,
+       1.736
+      ],
+      [
+       "Baudry.",
+       1.774,
+       2.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel navigateur boucle un tour du monde en solitaire en 1974 ?",
+    "choices": [
+     "Alain Colas",
+     "Éric Tabarly",
+     "Gérard d'Aboville",
+     "Titouan Lamazou"
+    ],
+    "correct": 0
+   },
+   "answer": "Alain Colas",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/26-q.mp3",
+     "sec": 6.569637,
+     "text": "Celle-ci est pour les experts. Quel navigateur boucle un tour du monde en solitaire en 1974 ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.109,
+       0.373
+      ],
+      [
+       "est",
+       0.449,
+       0.675
+      ],
+      [
+       "pour",
+       0.706,
+       0.826
+      ],
+      [
+       "les",
+       0.864,
+       0.977
+      ],
+      [
+       "experts.",
+       1.043,
+       1.581
+      ],
+      [
+       "Quel",
+       1.707,
+       2.034
+      ],
+      [
+       "navigateur",
+       2.101,
+       2.713
+      ],
+      [
+       "boucle",
+       2.789,
+       3.09
+      ],
+      [
+       "un",
+       3.14,
+       3.241
+      ],
+      [
+       "tour",
+       3.287,
+       3.468
+      ],
+      [
+       "du",
+       3.518,
+       3.619
+      ],
+      [
+       "monde",
+       3.644,
+       3.77
+      ],
+      [
+       "en",
+       3.82,
+       3.921
+      ],
+      [
+       "solitaire",
+       3.958,
+       4.524
+      ],
+      [
+       "en",
+       4.625,
+       4.826
+      ],
+      [
+       "1974",
+       4.977,
+       6.487
+      ],
+      [
+       "?",
+       6.524,
+       6.562
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/26-a.mp3",
+     "sec": 1.952608,
+     "text": "Réponse : Alain Colas !",
+     "words": [
+      [
+       "Réponse",
+       0.111,
+       0.576
+      ],
+      [
+       ":",
+       0.802,
+       1.028
+      ],
+      [
+       "Alain",
+       1.078,
+       1.33
+      ],
+      [
+       "Colas",
+       1.387,
+       1.783
+      ],
+      [
+       "!",
+       1.859,
+       1.934
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel pays gagne le tout premier concours de l'Eurovision en 1956 ?",
+    "choices": [
+     "La Suisse",
+     "La Belgique",
+     "La France",
+     "L'Italie"
+    ],
+    "correct": 0
+   },
+   "answer": "La Suisse",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/27-q.mp3",
+     "sec": 4.363515,
+     "text": "Quel pays gagne le tout premier concours de l'Eurovision en 1956 ?",
+     "words": [
+      [
+       "Quel",
+       0.035,
+       0.121
+      ],
+      [
+       "pays",
+       0.196,
+       0.498
+      ],
+      [
+       "gagne",
+       0.573,
+       0.875
+      ],
+      [
+       "le",
+       0.951,
+       1.102
+      ],
+      [
+       "tout",
+       1.132,
+       1.253
+      ],
+      [
+       "premier",
+       1.29,
+       1.555
+      ],
+      [
+       "concours",
+       1.6,
+       1.932
+      ],
+      [
+       "de",
+       1.982,
+       2.083
+      ],
+      [
+       "l'Eurovision",
+       2.121,
+       2.913
+      ],
+      [
+       "en",
+       2.963,
+       3.064
+      ],
+      [
+       "1956",
+       3.139,
+       4.271
+      ],
+      [
+       "?",
+       4.309,
+       4.347
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/27-a.mp3",
+     "sec": 1.707914,
+     "text": "Réponse : La Suisse !",
+     "words": [
+      [
+       "Réponse",
+       0.154,
+       0.637
+      ],
+      [
+       ":",
+       0.826,
+       1.015
+      ],
+      [
+       "La",
+       1.04,
+       1.09
+      ],
+      [
+       "Suisse",
+       1.166,
+       1.619
+      ],
+      [
+       "!",
+       1.656,
+       1.694
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel code tapait-on sur le Minitel pour l'annuaire électronique ?",
+    "choices": [
+     "3611",
+     "3615",
+     "3614",
+     "3617"
+    ],
+    "correct": 0
+   },
+   "answer": "3611",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/28-q.mp3",
+     "sec": 5.405986,
+     "text": "Question suivante. Quel code tapait-on sur le Minitel pour l'annuaire électronique ?",
+     "words": [
+      [
+       "Question",
+       0.225,
+       0.278
+      ],
+      [
+       "suivante.",
+       0.324,
+       0.882
+      ],
+      [
+       "Quel",
+       1.008,
+       1.41
+      ],
+      [
+       "code",
+       1.471,
+       1.712
+      ],
+      [
+       "tapait-on",
+       1.788,
+       2.316
+      ],
+      [
+       "sur",
+       2.373,
+       2.542
+      ],
+      [
+       "le",
+       2.592,
+       2.693
+      ],
+      [
+       "Minitel",
+       2.731,
+       3.297
+      ],
+      [
+       "pour",
+       3.388,
+       3.75
+      ],
+      [
+       "l'annuaire",
+       3.826,
+       4.278
+      ],
+      [
+       "électronique",
+       4.392,
+       5.109
+      ],
+      [
+       "?",
+       5.184,
+       5.788
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/28-a.mp3",
+     "sec": 2.274263,
+     "text": "3611, évidemment !",
+     "words": [
+      [
+       "3611,",
+       0.629,
+       0.981
+      ],
+      [
+       "évidemment",
+       1.057,
+       1.509
+      ],
+      [
+       "!",
+       1.585,
+       1.66
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui chante « Il est libre Max » ?",
+    "choices": [
+     "Hervé Cristiani",
+     "Julien Clerc",
+     "Alain Chamfort",
+     "Michel Delpech"
+    ],
+    "correct": 0
+   },
+   "answer": "Hervé Cristiani",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/29-q.mp3",
+     "sec": 6.188458,
+     "text": "Nouvelle question. Qui chante « Il est libre Max » ?",
+     "words": [
+      [
+       "Nouvelle",
+       0.051,
+       0.239
+      ],
+      [
+       "question.",
+       0.289,
+       0.768
+      ],
+      [
+       "Qui",
+       0.918,
+       1.371
+      ],
+      [
+       "chante",
+       1.421,
+       1.749
+      ],
+      [
+       "«",
+       1.9,
+       2.051
+      ],
+      [
+       "Il",
+       2.076,
+       2.126
+      ],
+      [
+       "est",
+       2.145,
+       2.201
+      ],
+      [
+       "libre",
+       2.265,
+       2.579
+      ],
+      [
+       "Max",
+       2.711,
+       3.107
+      ],
+      [
+       "»",
+       3.881,
+       4.654
+      ],
+      [
+       "?",
+       5.428,
+       6.201
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/29-a.mp3",
+     "sec": 1.655714,
+     "text": "Hervé Cristiani, évidemment !",
+     "words": [
+      [
+       "Hervé",
+       0.16,
+       0.292
+      ],
+      [
+       "Cristiani,",
+       0.355,
+       1.047
+      ],
+      [
+       "évidemment",
+       1.085,
+       1.5
+      ],
+      [
+       "!",
+       1.575,
+       1.651
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Le Minitel est arrivé après le web grand public.",
+   "answer": false,
+   "fact": "Le Minitel date de 1982, et il a précédé le web grand public de plus de 10 ans.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/i0-q.mp3",
+     "sec": 6.266281,
+     "text": "Une question à côté, pour le plaisir : Vrai ou faux : Le Minitel est arrivé après le web grand public.",
+     "words": [
+      [
+       "Une",
+       0.128,
+       0.151
+      ],
+      [
+       "question",
+       0.185,
+       0.453
+      ],
+      [
+       "à",
+       0.491,
+       0.528
+      ],
+      [
+       "côté,",
+       0.589,
+       0.906
+      ],
+      [
+       "pour",
+       0.936,
+       1.057
+      ],
+      [
+       "le",
+       1.082,
+       1.132
+      ],
+      [
+       "plaisir",
+       1.179,
+       1.509
+      ],
+      [
+       ":",
+       1.736,
+       1.962
+      ],
+      [
+       "Vrai",
+       2,
+       2.189
+      ],
+      [
+       "ou",
+       2.214,
+       2.264
+      ],
+      [
+       "faux",
+       2.309,
+       2.491
+      ],
+      [
+       ":",
+       2.717,
+       2.943
+      ],
+      [
+       "Le",
+       2.969,
+       3.019
+      ],
+      [
+       "Minitel",
+       3.094,
+       3.698
+      ],
+      [
+       "est",
+       3.792,
+       4.075
+      ],
+      [
+       "arrivé",
+       4.125,
+       4.453
+      ],
+      [
+       "après",
+       4.554,
+       5.057
+      ],
+      [
+       "le",
+       5.132,
+       5.283
+      ],
+      [
+       "web",
+       5.34,
+       5.509
+      ],
+      [
+       "grand",
+       5.547,
+       5.736
+      ],
+      [
+       "public.",
+       5.801,
+       6.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/i0-a.mp3",
+     "sec": 1.419138,
+     "text": "Eh non, c'est faux.",
+     "words": [
+      [
+       "Eh",
+       0.107,
+       0.137
+      ],
+      [
+       "non,",
+       0.194,
+       0.514
+      ],
+      [
+       "c'est",
+       0.552,
+       0.741
+      ],
+      [
+       "faux.",
+       0.786,
+       1.043
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-13-generations/i0-f.mp3",
+     "sec": 7.709637,
+     "text": "Pour briller en société : Le Minitel date de 1982, et il a précédé le web grand public de plus de 10 ans.",
+     "words": [
+      [
+       "Pour",
+       0.126,
+       0.151
+      ],
+      [
+       "briller",
+       0.226,
+       0.604
+      ],
+      [
+       "en",
+       0.629,
+       0.679
+      ],
+      [
+       "société",
+       0.755,
+       1.283
+      ],
+      [
+       ":",
+       1.547,
+       1.811
+      ],
+      [
+       "Le",
+       1.837,
+       1.887
+      ],
+      [
+       "Minitel",
+       1.962,
+       2.491
+      ],
+      [
+       "date",
+       2.536,
+       2.717
+      ],
+      [
+       "de",
+       2.767,
+       2.868
+      ],
+      [
+       "1982,",
+       2.943,
+       4.528
+      ],
+      [
+       "et",
+       4.554,
+       4.604
+      ],
+      [
+       "il",
+       4.629,
+       4.679
+      ],
+      [
+       "a",
+       4.717,
+       4.755
+      ],
+      [
+       "précédé",
+       4.8,
+       5.208
+      ],
+      [
+       "le",
+       5.258,
+       5.358
+      ],
+      [
+       "web",
+       5.434,
+       5.66
+      ],
+      [
+       "grand",
+       5.698,
+       5.887
+      ],
+      [
+       "public",
+       5.952,
+       6.34
+      ],
+      [
+       "de",
+       6.491,
+       6.792
+      ],
+      [
+       "plus",
+       6.838,
+       7.019
+      ],
+      [
+       "de",
+       7.044,
+       7.094
+      ],
+      [
+       "10",
+       7.245,
+       7.472
+      ],
+      [
+       "ans.",
+       7.509,
+       7.698
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "En quelle année est sorti le film La Grande Vadrouille ?",
+   "choices": [
+    "1976",
+    "1966",
+    "1956"
+   ],
+   "correct": 1,
+   "fact": "Il a attiré plus de 17 millions de spectateurs dans les salles françaises.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/i1-q.mp3",
+     "sec": 10.421451,
+     "text": "On souffle une seconde. En quelle année est sorti le film La Grande Vadrouille : 1976, 1966, ou 1956 ?",
+     "words": [
+      [
+       "On",
+       0.128,
+       0.148
+      ],
+      [
+       "souffle",
+       0.204,
+       0.525
+      ],
+      [
+       "une",
+       0.544,
+       0.6
+      ],
+      [
+       "seconde.",
+       0.676,
+       1.129
+      ],
+      [
+       "En",
+       1.305,
+       1.657
+      ],
+      [
+       "quelle",
+       1.7,
+       1.959
+      ],
+      [
+       "année",
+       2.009,
+       2.261
+      ],
+      [
+       "est",
+       2.336,
+       2.563
+      ],
+      [
+       "sorti",
+       2.608,
+       2.865
+      ],
+      [
+       "le",
+       2.915,
+       3.016
+      ],
+      [
+       "film",
+       3.076,
+       3.317
+      ],
+      [
+       "La",
+       3.443,
+       3.695
+      ],
+      [
+       "Grande",
+       3.749,
+       4.072
+      ],
+      [
+       "Vadrouille",
+       4.129,
+       4.676
+      ],
+      [
+       ":",
+       4.902,
+       5.129
+      ],
+      [
+       "1976,",
+       5.204,
+       6.563
+      ],
+      [
+       "1966,",
+       6.94,
+       8.563
+      ],
+      [
+       "ou",
+       8.626,
+       8.751
+      ],
+      [
+       "1956",
+       8.902,
+       10.261
+      ],
+      [
+       "?",
+       10.336,
+       10.412
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/i1-a.mp3",
+     "sec": 2.183968,
+     "text": "C'est 1966 !",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "1966",
+       0.301,
+       1.735
+      ],
+      [
+       "!",
+       1.773,
+       1.811
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-13-generations/i1-f.mp3",
+     "sec": 4.682154,
+     "text": "Tu savais ? Il a attiré plus de 17 millions de spectateurs dans les salles françaises.",
+     "words": [
+      [
+       "Tu",
+       0.062,
+       0.072
+      ],
+      [
+       "savais",
+       0.129,
+       0.374
+      ],
+      [
+       "?",
+       0.6,
+       0.827
+      ],
+      [
+       "Il",
+       0.852,
+       0.902
+      ],
+      [
+       "a",
+       0.94,
+       0.978
+      ],
+      [
+       "attiré",
+       1.053,
+       1.506
+      ],
+      [
+       "plus",
+       1.536,
+       1.657
+      ],
+      [
+       "de",
+       1.733,
+       1.883
+      ],
+      [
+       "17",
+       2.148,
+       2.412
+      ],
+      [
+       "millions",
+       2.446,
+       2.714
+      ],
+      [
+       "de",
+       2.764,
+       2.865
+      ],
+      [
+       "spectateurs",
+       2.915,
+       3.544
+      ],
+      [
+       "dans",
+       3.559,
+       3.619
+      ],
+      [
+       "les",
+       3.657,
+       3.77
+      ],
+      [
+       "salles",
+       3.808,
+       3.997
+      ],
+      [
+       "françaises.",
+       4.06,
+       4.676
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Le réseau de téléphone mobile Radiocom 2000 est apparu en 1986.",
+   "answer": true,
+   "fact": "Ses premiers appareils étaient lourds comme une petite valise.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-13-generations/i2-q.mp3",
+     "sec": 8.058866,
+     "text": "On souffle une seconde. Vrai ou faux : Le réseau de téléphone mobile Radiocom 2000 est apparu en 1986.",
+     "words": [
+      [
+       "On",
+       0.03,
+       0.041
+      ],
+      [
+       "souffle",
+       0.078,
+       0.342
+      ],
+      [
+       "une",
+       0.361,
+       0.418
+      ],
+      [
+       "seconde.",
+       0.468,
+       0.946
+      ],
+      [
+       "Vrai",
+       1.248,
+       1.701
+      ],
+      [
+       "ou",
+       1.726,
+       1.776
+      ],
+      [
+       "faux",
+       1.837,
+       2.078
+      ],
+      [
+       ":",
+       2.267,
+       2.456
+      ],
+      [
+       "Le",
+       2.506,
+       2.607
+      ],
+      [
+       "réseau",
+       2.672,
+       3.059
+      ],
+      [
+       "de",
+       3.085,
+       3.135
+      ],
+      [
+       "téléphone",
+       3.18,
+       3.588
+      ],
+      [
+       "mobile",
+       3.653,
+       4.041
+      ],
+      [
+       "Radiocom",
+       4.131,
+       4.871
+      ],
+      [
+       "2000",
+       4.946,
+       5.324
+      ],
+      [
+       "est",
+       5.437,
+       5.776
+      ],
+      [
+       "apparu",
+       5.814,
+       6.229
+      ],
+      [
+       "en",
+       6.33,
+       6.531
+      ],
+      [
+       "1986.",
+       6.607,
+       8.041
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-13-generations/i2-a.mp3",
+     "sec": 1.132653,
+     "text": "C'est vrai !",
+     "words": [
+      [
+       "C'est",
+       0.11,
+       0.223
+      ],
+      [
+       "vrai",
+       0.284,
+       0.525
+      ],
+      [
+       "!",
+       1.053,
+       1.129
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-13-generations/i2-f.mp3",
+     "sec": 4.41576,
+     "text": "Petit bonus : Ses premiers appareils étaient lourds comme une petite valise.",
+     "words": [
+      [
+       "Petit",
+       0.189,
+       0.226
+      ],
+      [
+       "bonus",
+       0.302,
+       0.679
+      ],
+      [
+       ":",
+       0.868,
+       1.057
+      ],
+      [
+       "Ses",
+       1.113,
+       1.283
+      ],
+      [
+       "premiers",
+       1.328,
+       1.585
+      ],
+      [
+       "appareils",
+       1.639,
+       2.113
+      ],
+      [
+       "étaient",
+       2.16,
+       2.491
+      ],
+      [
+       "lourds",
+       2.528,
+       2.943
+      ],
+      [
+       "comme",
+       2.981,
+       3.17
+      ],
+      [
+       "une",
+       3.208,
+       3.321
+      ],
+      [
+       "petite",
+       3.364,
+       3.623
+      ],
+      [
+       "valise.",
+       3.679,
+       6.415
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 5,
+  "reveal": 2,
+  "slow": true
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Le même quiz en version jouable : youqwiz.com"
+ },
+ "meta": {
+  "description": "30 souvenirs des années 60 à 90, à faire en famille. Niveaux : 12 facile, 8 moyens, 4 difficiles, 6 impossible. 3 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Joue à la version interactive et défie tes proches : https://youqwiz.com/quiz-du-jour/2026-12-13-generations\n🔔 Nouveau quiz tous les jours, active la cloche.\n\n#quiz #generations #youqwiz #nostalgie\n\n⏱️ Chapitres\n00:00 Intro\n00:10 Niveau facile\n04:09 Niveau moyen\n07:02 Niveau difficile\n08:39 Niveau impossible\n10:48 Ton score\n10:59 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "generations",
+   "souvenirs",
+   "années 70",
+   "années 80",
+   "quiz seniors",
+   "devinette",
+   "facile à impossible",
+   "nostalgie",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Tu te rappelles ?",
+   "line2": "30 SOUVENIRS",
+   "emoji": "📺",
+   "sticker": "30 QUESTIONS",
+   "layouts": [
+    0,
+    2
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Seuls les génies finissent 🧠 Seuls ceux nés AVANT 1975 réussiront #Shorts",
+  "shortDescription": "La réponse + 30 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "ES-TU UN GÉNIE ?",
+   "line": "8 questions pour le savoir 🧠"
+  },
+  "short2": {
+   "title": "Seuls 1 % ont la dernière 😱 Seuls ceux nés AVANT 1975 réussiront #Shorts",
+   "description": "Vidéo complète avec les 30 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "1 % RÉUSSISSENT",
+   "line": "aux 8 questions les plus dures 🔥"
+  },
+  "short3": {
+   "title": "8 questions, 3 secondes chacune ⏱️ Seuls ceux nés AVANT 1975 réussiront #Shorts",
+   "description": "La réponse + 30 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU PASSES LA 5e ?",
+   "line": "niveau moyen-difficile 😏"
+  },
+  "social": {
+   "caption": "Quiz du jour : Seuls ceux nés AVANT 1975 réussiront ⏱️ 3 secondes par question, personne ne finit 😱",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "generations",
+    "souvenirs"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 10.666666666666666,
+    "title": "Niveau facile"
+   },
+   {
+    "at": 249.26666666666668,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 422.1666666666667,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 519.5666666666667,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 648.6,
+    "title": "Ton score"
+   },
+   {
+    "at": 659.8333333333334,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/f4f6d2babe435216.mp3",
+   "sec": 3.905578,
+   "text": "Niveau facile. Tout le monde peut les avoir. Enfin, presque.",
+   "words": [
+    [
+     "Niveau",
+     0.052,
+     0.286
+    ],
+    [
+     "facile.",
+     0.361,
+     0.889
+    ],
+    [
+     "Tout",
+     0.965,
+     1.267
+    ],
+    [
+     "le",
+     1.292,
+     1.342
+    ],
+    [
+     "monde",
+     1.38,
+     1.569
+    ],
+    [
+     "peut",
+     1.584,
+     1.644
+    ],
+    [
+     "les",
+     1.682,
+     1.795
+    ],
+    [
+     "avoir.",
+     1.883,
+     2.588
+    ],
+    [
+     "Enfin,",
+     2.675,
+     3.154
+    ],
+    [
+     "presque.",
+     3.244,
+     3.757
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/dd39c2bdca6b08b9.mp3",
+   "sec": 2.786054,
+   "text": "Niveau moyen. Attention, il y a des pièges.",
+   "words": [
+    [
+     "Niveau",
+     0.059,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.293,
+     0.746
+    ],
+    [
+     "Attention,",
+     0.829,
+     1.652
+    ],
+    [
+     "il",
+     1.753,
+     1.954
+    ],
+    [
+     "y",
+     1.992,
+     2.029
+    ],
+    [
+     "a",
+     2.067,
+     2.105
+    ],
+    [
+     "des",
+     2.143,
+     2.256
+    ],
+    [
+     "pièges.",
+     2.312,
+     2.784
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/9292c5c2b3eaf3b8.mp3",
+   "sec": 3.17585,
+   "text": "Niveau difficile. Respect si tu continues sans faute.",
+   "words": [
+    [
+     "Niveau",
+     0.066,
+     0.3
+    ],
+    [
+     "difficile.",
+     0.36,
+     1.356
+    ],
+    [
+     "Respect",
+     1.413,
+     1.809
+    ],
+    [
+     "si",
+     1.859,
+     1.96
+    ],
+    [
+     "tu",
+     2.01,
+     2.111
+    ],
+    [
+     "continues",
+     2.156,
+     2.564
+    ],
+    [
+     "sans",
+     2.594,
+     2.715
+    ],
+    [
+     "faute.",
+     2.765,
+     3.168
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/258c2695de1ff813.mp3",
+   "sec": 4.613515,
+   "text": "Niveau impossible. Personne ne les a tous. Prouve-moi le contraire.",
+   "words": [
+    [
+     "Niveau",
+     0.287,
+     0.377
+    ],
+    [
+     "impossible.",
+     0.459,
+     1.358
+    ],
+    [
+     "Personne",
+     1.456,
+     2.113
+    ],
+    [
+     "ne",
+     2.139,
+     2.189
+    ],
+    [
+     "les",
+     2.226,
+     2.34
+    ],
+    [
+     "a",
+     2.377,
+     2.415
+    ],
+    [
+     "tous.",
+     2.506,
+     3.057
+    ],
+    [
+     "Prouve-moi",
+     3.151,
+     3.547
+    ],
+    [
+     "le",
+     3.573,
+     3.623
+    ],
+    [
+     "contraire.",
+     3.666,
+     4.151
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/337535e57436b915.mp3",
+   "sec": 5.369025,
+   "text": "Compte tes points et écris ton score en commentaire : le meilleur score est félicité dès demain !",
+   "words": [
+    [
+     "Compte",
+     0.059,
+     0.221
+    ],
+    [
+     "tes",
+     0.24,
+     0.297
+    ],
+    [
+     "points",
+     0.351,
+     0.674
+    ],
+    [
+     "et",
+     0.75,
+     0.901
+    ],
+    [
+     "écris",
+     0.976,
+     1.278
+    ],
+    [
+     "ton",
+     1.297,
+     1.353
+    ],
+    [
+     "score",
+     1.417,
+     1.731
+    ],
+    [
+     "en",
+     1.781,
+     1.882
+    ],
+    [
+     "commentaire",
+     1.932,
+     2.485
+    ],
+    [
+     ":",
+     2.674,
+     2.863
+    ],
+    [
+     "le",
+     2.938,
+     3.089
+    ],
+    [
+     "meilleur",
+     3.115,
+     3.316
+    ],
+    [
+     "score",
+     3.391,
+     3.768
+    ],
+    [
+     "est",
+     3.844,
+     4.07
+    ],
+    [
+     "félicité",
+     4.12,
+     4.674
+    ],
+    [
+     "dès",
+     4.75,
+     4.976
+    ],
+    [
+     "demain",
+     5.014,
+     5.278
+    ],
+    [
+     "!",
+     5.316,
+     5.353
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/d36feb65eb633a4a.mp3",
+   "sec": 3.694399,
+   "text": "Un quiz par jour, gratuit. Abonne-toi pour ne pas rater le prochain.",
+   "words": [
+    [
+     "Un",
+     0.053,
+     0.063
+    ],
+    [
+     "quiz",
+     0.139,
+     0.441
+    ],
+    [
+     "par",
+     0.479,
+     0.592
+    ],
+    [
+     "jour,",
+     0.652,
+     1.12
+    ],
+    [
+     "gratuit.",
+     1.177,
+     2.026
+    ],
+    [
+     "Abonne-toi",
+     2.076,
+     2.479
+    ],
+    [
+     "pour",
+     2.524,
+     2.705
+    ],
+    [
+     "ne",
+     2.755,
+     2.856
+    ],
+    [
+     "pas",
+     2.875,
+     2.931
+    ],
+    [
+     "rater",
+     2.969,
+     3.158
+    ],
+    [
+     "le",
+     3.183,
+     3.233
+    ],
+    [
+     "prochain.",
+     3.29,
+     3.686
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/683be11645daf955.mp3",
+   "sec": 2.869342,
+   "text": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !",
+   "words": [
+    [
+     "Bravo",
+     0.314,
+     0.377
+    ],
+    [
+     "d'être",
+     0.415,
+     0.604
+    ],
+    [
+     "allé",
+     0.623,
+     0.755
+    ],
+    [
+     "jusqu'au",
+     0.792,
+     1.132
+    ],
+    [
+     "bout.",
+     1.147,
+     1.585
+    ],
+    [
+     "Abonne-toi",
+     1.635,
+     2.038
+    ],
+    [
+     "et",
+     2.163,
+     2.415
+    ],
+    [
+     "à",
+     2.491,
+     2.566
+    ],
+    [
+     "demain",
+     2.585,
+     2.717
+    ],
+    [
+     "!",
+     2.792,
+     2.868
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/1a935a7e5ed5935e.mp3",
+   "sec": 4.429569,
+   "text": "Content de te revoir sur YouQwiz ! Installe-toi, le quiz du jour commence !",
+   "words": [
+    [
+     "Content",
+     0.215,
+     0.268
+    ],
+    [
+     "de",
+     0.293,
+     0.343
+    ],
+    [
+     "te",
+     0.393,
+     0.494
+    ],
+    [
+     "revoir",
+     0.544,
+     0.872
+    ],
+    [
+     "sur",
+     0.909,
+     1.023
+    ],
+    [
+     "YouQwiz",
+     1.079,
+     1.551
+    ],
+    [
+     "!",
+     1.702,
+     1.853
+    ],
+    [
+     "Installe-toi,",
+     1.898,
+     2.758
+    ],
+    [
+     "le",
+     2.808,
+     2.909
+    ],
+    [
+     "quiz",
+     2.97,
+     3.211
+    ],
+    [
+     "du",
+     3.261,
+     3.362
+    ],
+    [
+     "jour",
+     3.438,
+     3.74
+    ],
+    [
+     "commence",
+     3.807,
+     4.343
+    ],
+    [
+     "!",
+     4.381,
+     4.419
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-13-generations/intro.mp3",
+   "sec": 4.90941,
+   "text": "Seuls ceux nés Avant 1975 réussiront ! Prêt ? C'est parti !",
+   "words": [
+    [
+     "Seuls",
+     0.139,
+     0.302
+    ],
+    [
+     "ceux",
+     0.362,
+     0.604
+    ],
+    [
+     "nés",
+     0.642,
+     0.83
+    ],
+    [
+     "Avant",
+     0.906,
+     1.208
+    ],
+    [
+     "1975",
+     1.283,
+     2.34
+    ],
+    [
+     "réussiront",
+     2.39,
+     2.943
+    ],
+    [
+     "!",
+     3.283,
+     3.623
+    ],
+    [
+     "Prêt",
+     3.648,
+     3.774
+    ],
+    [
+     "?",
+     4.075,
+     4.377
+    ],
+    [
+     "C'est",
+     4.396,
+     4.453
+    ],
+    [
+     "parti",
+     4.516,
+     4.83
+    ],
+    [
+     "!",
+     4.868,
+     4.906
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/7ca8243e8488ba4b.mp3",
+   "sec": 5.334989,
+   "text": "Crée gratuitement tes quiz personnalisés, à partager avec tes amis, sur youqwiz point com.",
+   "words": [
+    [
+     "Crée",
+     0.031,
+     0.192
+    ],
+    [
+     "gratuitement",
+     0.233,
+     0.72
+    ],
+    [
+     "tes",
+     0.777,
+     0.947
+    ],
+    [
+     "quiz",
+     1.007,
+     1.249
+    ],
+    [
+     "personnalisés,",
+     1.286,
+     2.154
+    ],
+    [
+     "à",
+     2.192,
+     2.23
+    ],
+    [
+     "partager",
+     2.271,
+     2.607
+    ],
+    [
+     "avec",
+     2.652,
+     2.834
+    ],
+    [
+     "tes",
+     2.871,
+     2.984
+    ],
+    [
+     "amis,",
+     3.045,
+     3.664
+    ],
+    [
+     "sur",
+     3.758,
+     4.041
+    ],
+    [
+     "youqwiz",
+     4.098,
+     4.645
+    ],
+    [
+     "point",
+     4.657,
+     4.72
+    ],
+    [
+     "com.",
+     4.834,
+     5.324
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/c41e7f0ef97df384.mp3",
+   "sec": 5.895624,
+   "text": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !",
+   "words": [
+    [
+     "Envie",
+     0.128,
+     0.226
+    ],
+    [
+     "de",
+     0.252,
+     0.302
+    ],
+    [
+     "continuer",
+     0.345,
+     0.755
+    ],
+    [
+     "?",
+     1.019,
+     1.283
+    ],
+    [
+     "Clique",
+     1.321,
+     1.585
+    ],
+    [
+     "sur",
+     1.642,
+     1.811
+    ],
+    [
+     "une",
+     1.868,
+     2.038
+    ],
+    [
+     "vidéo",
+     2.113,
+     2.491
+    ],
+    [
+     "pour",
+     2.521,
+     2.642
+    ],
+    [
+     "ton",
+     2.698,
+     2.868
+    ],
+    [
+     "prochain",
+     2.925,
+     3.245
+    ],
+    [
+     "quiz,",
+     3.321,
+     4
+    ],
+    [
+     "ou",
+     4.025,
+     4.075
+    ],
+    [
+     "abonne-toi",
+     4.176,
+     4.755
+    ],
+    [
+     "pour",
+     4.83,
+     5.132
+    ],
+    [
+     "celui",
+     5.182,
+     5.434
+    ],
+    [
+     "de",
+     5.459,
+     5.509
+    ],
+    [
+     "demain",
+     5.566,
+     5.811
+    ],
+    [
+     "!",
+     5.849,
+     5.887
+    ]
+   ]
+  }
+ }
+}
