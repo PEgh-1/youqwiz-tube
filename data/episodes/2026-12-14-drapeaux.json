@@ -1,0 +1,5611 @@
+{
+ "id": "2026-12-14-drapeaux",
+ "pillar": "devine",
+ "template": "DevineEn3s",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 1,
+ "style": {
+  "pattern": "confetti",
+  "timer": "digits",
+  "reveal": "slide",
+  "card": "tilt",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Appelle la famille, on joue ensemble !",
+   "voice": "Content de te revoir sur YouQwiz ! Appelle la famille, on joue ensemble !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🏆 Compte tes points, dis ton score en commentaire",
+  "subscribe": {
+   "title": "Rejoins les joueurs YouQwiz",
+   "sub": "abonne-toi, le prochain quiz arrive demain 🔔",
+   "voice": "Rejoins les joueurs YouQwiz : abonne-toi, le prochain quiz arrive demain."
+  },
+  "levels": {
+   "facile": {
+    "card": "Tranquille pour commencer ☕",
+    "voice": "Niveau facile. Tranquille pour commencer."
+   },
+   "moyen": {
+    "card": "Les choses sérieuses commencent 💪",
+    "voice": "Niveau moyen. Les choses sérieuses commencent."
+   },
+   "difficile": {
+    "card": "Accroche-toi 😰",
+    "voice": "Niveau difficile. Accroche-toi !"
+   },
+   "impossible": {
+    "card": "Même moi je sèche 😈",
+    "voice": "Niveau impossible. Même moi, je sèche sur certains."
+   }
+  },
+  "scoreVoice": "Alors, combien de points ? Écris ton score en commentaire, le meilleur est félicité dès demain !",
+  "outro": {
+   "title": "Bravo d'être allé jusqu'au bout 🏁",
+   "voice": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !"
+  },
+  "packshot": {
+   "headline": "Défie tes proches sur youqwiz.com",
+   "sub": "le quiz du jour, en version interactive 🎮",
+   "cta": "👉 youqwiz.com",
+   "voice": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive."
+  },
+  "rule": "Trouve le pays avant la fin du chrono 🌍 et compte tes points ⭐",
+  "ruleVoice": "Trouve le pays avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !"
+ },
+ "title": "Quiz DRAPEAUX 🚩🌍🧠 Combien tu en trouves sur 44 ?",
+ "question": "À quel pays appartient ce drapeau ?",
+ "intro": {
+  "hook": "Devine 44 DRAPEAUX du MONDE",
+  "sub": "Du facile à l'impossible, en 5 secondes 🔥"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇮🇩"
+   },
+   "answer": "Indonésie",
+   "rank": 4,
+   "voice": {
+    "q": {
+     "src": "tts-cache/127cd052443157ee.mp3",
+     "sec": 2.018345,
+     "text": "Allez, on s'échauffe ! Première question !",
+     "words": [
+      [
+       "Allez,",
+       0.043,
+       0.28
+      ],
+      [
+       "on",
+       0.33,
+       0.431
+      ],
+      [
+       "s'échauffe",
+       0.469,
+       0.884
+      ],
+      [
+       "!",
+       1.035,
+       1.186
+      ],
+      [
+       "Première",
+       1.216,
+       1.488
+      ],
+      [
+       "question",
+       1.529,
+       1.865
+      ],
+      [
+       "!",
+       1.941,
+       2.016
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/0-a.mp3",
+     "sec": 1.154104,
+     "text": "Indonésie !",
+     "words": [
+      [
+       "Indonésie",
+       0.257,
+       0.906
+      ],
+      [
+       "!",
+       1.208,
+       1.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇻🇳"
+   },
+   "answer": "Vietnam",
+   "rank": 13,
+   "voice": {
+    "q": {
+     "src": "tts-cache/c7782643c37abfee.mp3",
+     "sec": 0.815918,
+     "text": "Alors ?",
+     "words": [
+      [
+       "Alors",
+       0.109,
+       0.361
+      ],
+      [
+       "?",
+       0.739,
+       0.814
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/1-a.mp3",
+     "sec": 1.80644,
+     "text": "Bravo si tu as dit Vietnam.",
+     "words": [
+      [
+       "Bravo",
+       0.361,
+       0.437
+      ],
+      [
+       "si",
+       0.512,
+       0.663
+      ],
+      [
+       "tu",
+       0.713,
+       0.814
+      ],
+      [
+       "as",
+       0.864,
+       0.965
+      ],
+      [
+       "dit",
+       1.003,
+       1.116
+      ],
+      [
+       "Vietnam.",
+       1.182,
+       1.795
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇮🇷"
+   },
+   "answer": "Iran",
+   "rank": 17,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/2-a.mp3",
+     "sec": 0.980136,
+     "text": "Iran !",
+     "words": [
+      [
+       "Iran",
+       0.378,
+       0.451
+      ],
+      [
+       "!",
+       0.715,
+       0.979
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇹🇭"
+   },
+   "answer": "Thaïlande",
+   "fact": "Au centre du drapeau de la Thaïlande, la bande bleue est deux fois plus large que les autres.",
+   "rank": 21,
+   "voice": {
+    "q": {
+     "src": "tts-cache/4b286127aadc1be5.mp3",
+     "sec": 0.983741,
+     "text": "Suivant !",
+     "words": [
+      [
+       "Suivant",
+       0.1,
+       0.346
+      ],
+      [
+       "!",
+       0.874,
+       0.95
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/3-a.mp3",
+     "sec": 1.28898,
+     "text": "Eh oui, Thaïlande !",
+     "words": [
+      [
+       "Eh",
+       0.046,
+       0.071
+      ],
+      [
+       "oui,",
+       0.128,
+       0.599
+      ],
+      [
+       "Thaïlande",
+       0.625,
+       1.203
+      ],
+      [
+       "!",
+       1.241,
+       1.279
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/3-f.mp3",
+     "sec": 6.340159,
+     "text": "Au passage, Au centre du drapeau de la Thaïlande, la bande bleue est deux fois plus large que les autres.",
+     "words": [
+      [
+       "Au",
+       0.067,
+       0.075
+      ],
+      [
+       "passage,",
+       0.132,
+       0.906
+      ],
+      [
+       "Au",
+       0.956,
+       1.057
+      ],
+      [
+       "centre",
+       1.132,
+       1.585
+      ],
+      [
+       "du",
+       1.61,
+       1.66
+      ],
+      [
+       "drapeau",
+       1.698,
+       2.113
+      ],
+      [
+       "de",
+       2.139,
+       2.189
+      ],
+      [
+       "la",
+       2.214,
+       2.264
+      ],
+      [
+       "Thaïlande,",
+       2.29,
+       3.17
+      ],
+      [
+       "la",
+       3.22,
+       3.321
+      ],
+      [
+       "bande",
+       3.384,
+       3.698
+      ],
+      [
+       "bleue",
+       3.736,
+       3.925
+      ],
+      [
+       "est",
+       4.038,
+       4.377
+      ],
+      [
+       "deux",
+       4.408,
+       4.528
+      ],
+      [
+       "fois",
+       4.574,
+       4.755
+      ],
+      [
+       "plus",
+       4.8,
+       4.981
+      ],
+      [
+       "large",
+       5.031,
+       5.283
+      ],
+      [
+       "que",
+       5.321,
+       5.434
+      ],
+      [
+       "les",
+       5.472,
+       5.585
+      ],
+      [
+       "autres.",
+       5.639,
+       6.038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇨🇴"
+   },
+   "answer": "Colombie",
+   "rank": 27,
+   "voice": {
+    "q": {
+     "src": "tts-cache/2b76a4ce3cff8b7b.mp3",
+     "sec": 1.058776,
+     "text": "Et celui-ci ?",
+     "words": [
+      [
+       "Et",
+       0.065,
+       0.075
+      ],
+      [
+       "celui-ci",
+       0.125,
+       0.528
+      ],
+      [
+       "?",
+       0.604,
+       0.679
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/4-a.mp3",
+     "sec": 1.116168,
+     "text": "C'est Colombie.",
+     "words": [
+      [
+       "C'est",
+       0.053,
+       0.212
+      ],
+      [
+       "Colombie.",
+       0.249,
+       1.117
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇹🇿"
+   },
+   "answer": "Tanzanie",
+   "rank": 28,
+   "voice": {
+    "q": {
+     "src": "tts-cache/ec9062ffcd7d64d5.mp3",
+     "sec": 1.285329,
+     "text": "Concentre-toi.",
+     "words": [
+      [
+       "Concentre-toi.",
+       0.542,
+       1.278
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/5-a.mp3",
+     "sec": 1.787483,
+     "text": "Bravo si tu as dit Tanzanie.",
+     "words": [
+      [
+       "Bravo",
+       0.139,
+       0.453
+      ],
+      [
+       "si",
+       0.503,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "as",
+       0.78,
+       0.83
+      ],
+      [
+       "dit",
+       0.868,
+       0.981
+      ],
+      [
+       "Tanzanie.",
+       1.042,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇦🇷"
+   },
+   "answer": "Argentine",
+   "rank": 31,
+   "voice": {
+    "q": {
+     "src": "tts-cache/1f75ceb807c4aa4a.mp3",
+     "sec": 1.064603,
+     "text": "Vite, vite !",
+     "words": [
+      [
+       "Vite,",
+       0.068,
+       0.491
+      ],
+      [
+       "vite",
+       0.528,
+       0.679
+      ],
+      [
+       "!",
+       0.981,
+       1.057
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/6-a.mp3",
+     "sec": 1.60517,
+     "text": "Eh oui, Argentine !",
+     "words": [
+      [
+       "Eh",
+       0.205,
+       0.243
+      ],
+      [
+       "oui,",
+       0.299,
+       0.62
+      ],
+      [
+       "Argentine",
+       0.703,
+       1.45
+      ],
+      [
+       "!",
+       1.526,
+       1.601
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇲🇦"
+   },
+   "answer": "Maroc",
+   "fact": "Le drapeau du Maroc est rouge avec une étoile verte à cinq branches.",
+   "rank": 39,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/7-a.mp3",
+     "sec": 0.918186,
+     "text": "C'est Maroc.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.302
+      ],
+      [
+       "Maroc.",
+       0.34,
+       0.906
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/7-f.mp3",
+     "sec": 5.520136,
+     "text": "Et pour la culture : Le drapeau du Maroc est rouge avec une étoile verte à cinq branches.",
+     "words": [
+      [
+       "Et",
+       0.067,
+       0.075
+      ],
+      [
+       "pour",
+       0.106,
+       0.226
+      ],
+      [
+       "la",
+       0.252,
+       0.302
+      ],
+      [
+       "culture",
+       0.358,
+       0.755
+      ],
+      [
+       ":",
+       0.943,
+       1.132
+      ],
+      [
+       "Le",
+       1.158,
+       1.208
+      ],
+      [
+       "drapeau",
+       1.283,
+       1.66
+      ],
+      [
+       "du",
+       1.686,
+       1.736
+      ],
+      [
+       "Maroc",
+       1.774,
+       2.189
+      ],
+      [
+       "est",
+       2.264,
+       2.491
+      ],
+      [
+       "rouge",
+       2.554,
+       2.868
+      ],
+      [
+       "avec",
+       2.974,
+       3.396
+      ],
+      [
+       "une",
+       3.415,
+       3.472
+      ],
+      [
+       "étoile",
+       3.547,
+       3.849
+      ],
+      [
+       "verte",
+       3.937,
+       4.377
+      ],
+      [
+       "à",
+       4.491,
+       4.604
+      ],
+      [
+       "cinq",
+       4.642,
+       4.755
+      ],
+      [
+       "branches.",
+       4.83,
+       5.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇺🇿"
+   },
+   "answer": "Ouzbékistan",
+   "rank": 42,
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5eb8e0dcc2c2a6d.mp3",
+     "sec": 1.185351,
+     "text": "Ça te dit quelque chose ?",
+     "words": [
+      [
+       "Ça",
+       0.043,
+       0.126
+      ],
+      [
+       "te",
+       0.176,
+       0.276
+      ],
+      [
+       "dit",
+       0.333,
+       0.503
+      ],
+      [
+       "quelque",
+       0.531,
+       0.729
+      ],
+      [
+       "chose",
+       0.779,
+       1.031
+      ],
+      [
+       "?",
+       1.107,
+       1.182
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/8-a.mp3",
+     "sec": 1.449116,
+     "text": "C'est Ouzbékistan.",
+     "words": [
+      [
+       "C'est",
+       0.068,
+       0.151
+      ],
+      [
+       "Ouzbékistan.",
+       0.264,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇻🇪"
+   },
+   "answer": "Venezuela",
+   "rank": 44,
+   "voice": {
+    "q": {
+     "src": "tts-cache/8b386c7e7db5631c.mp3",
+     "sec": 2.502381,
+     "text": "On passe la question 10. Compte bien tes points.",
+     "words": [
+      [
+       "On",
+       0.056,
+       0.075
+      ],
+      [
+       "passe",
+       0.125,
+       0.377
+      ],
+      [
+       "la",
+       0.403,
+       0.453
+      ],
+      [
+       "question",
+       0.487,
+       0.755
+      ],
+      [
+       "10.",
+       0.83,
+       1.321
+      ],
+      [
+       "Compte",
+       1.368,
+       1.66
+      ],
+      [
+       "bien",
+       1.706,
+       1.887
+      ],
+      [
+       "tes",
+       1.925,
+       2.038
+      ],
+      [
+       "points.",
+       2.081,
+       2.491
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/9-a.mp3",
+     "sec": 1.875079,
+     "text": "Réponse : Venezuela.",
+     "words": [
+      [
+       "Réponse",
+       0.184,
+       0.663
+      ],
+      [
+       ":",
+       0.889,
+       1.115
+      ],
+      [
+       "Venezuela.",
+       1.183,
+       1.87
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇰🇵"
+   },
+   "answer": "Corée du Nord",
+   "rank": 50,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/10-a.mp3",
+     "sec": 1.191293,
+     "text": "Corée du Nord !",
+     "words": [
+      [
+       "Corée",
+       0.104,
+       0.202
+      ],
+      [
+       "du",
+       0.252,
+       0.353
+      ],
+      [
+       "Nord",
+       0.429,
+       0.73
+      ],
+      [
+       "!",
+       1.108,
+       1.183
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇦🇺"
+   },
+   "answer": "Australie",
+   "fact": "Le drapeau de l'Australie contient la Croix du Sud, une constellation de l'hémisphère sud.",
+   "rank": 53,
+   "voice": {
+    "q": {
+     "src": "tts-cache/cf6dc279aae3d244.mp3",
+     "sec": 1.057778,
+     "text": "Tu vois ce que c'est ?",
+     "words": [
+      [
+       "Tu",
+       0.131,
+       0.151
+      ],
+      [
+       "vois",
+       0.196,
+       0.377
+      ],
+      [
+       "ce",
+       0.403,
+       0.453
+      ],
+      [
+       "que",
+       0.491,
+       0.604
+      ],
+      [
+       "c'est",
+       0.642,
+       0.83
+      ],
+      [
+       "?",
+       0.868,
+       1.208
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/11-a.mp3",
+     "sec": 1.043288,
+     "text": "Australie !",
+     "words": [
+      [
+       "Australie",
+       0.285,
+       0.591
+      ],
+      [
+       "!",
+       0.968,
+       1.043
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/11-f.mp3",
+     "sec": 6.656871,
+     "text": "Petit bonus : Le drapeau de l'Australie contient la Croix du Sud, une constellation de l'hémisphère sud.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.314,
+       0.755
+      ],
+      [
+       ":",
+       0.981,
+       1.208
+      ],
+      [
+       "Le",
+       1.233,
+       1.283
+      ],
+      [
+       "drapeau",
+       1.358,
+       1.736
+      ],
+      [
+       "de",
+       1.761,
+       1.811
+      ],
+      [
+       "l'Australie",
+       1.83,
+       2.34
+      ],
+      [
+       "contient",
+       2.415,
+       2.868
+      ],
+      [
+       "la",
+       2.918,
+       3.019
+      ],
+      [
+       "Croix",
+       3.094,
+       3.396
+      ],
+      [
+       "du",
+       3.446,
+       3.547
+      ],
+      [
+       "Sud,",
+       3.642,
+       4.377
+      ],
+      [
+       "une",
+       4.434,
+       4.604
+      ],
+      [
+       "constellation",
+       4.663,
+       5.434
+      ],
+      [
+       "de",
+       5.484,
+       5.585
+      ],
+      [
+       "l'hémisphère",
+       5.66,
+       6.189
+      ],
+      [
+       "sud.",
+       6.283,
+       6.642
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇨🇱"
+   },
+   "answer": "Chili",
+   "rank": 59,
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/12-a.mp3",
+     "sec": 0.911519,
+     "text": "C'est Chili.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.151
+      ],
+      [
+       "Chili.",
+       0.214,
+       0.906
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇬🇹"
+   },
+   "answer": "Guatemala",
+   "rank": 65,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a25891246b62386.mp3",
+     "sec": 0.988481,
+     "text": "Celui-là ?",
+     "words": [
+      [
+       "Celui-là",
+       0.198,
+       0.453
+      ],
+      [
+       "?",
+       0.717,
+       0.981
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/13-a.mp3",
+     "sec": 1.205556,
+     "text": "C'est Guatemala.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "Guatemala.",
+       0.302,
+       1.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇸🇳"
+   },
+   "answer": "Sénégal",
+   "rank": 70,
+   "voice": {
+    "q": {
+     "src": "tts-cache/3f3615a3e7c5b1ad.mp3",
+     "sec": 0.699206,
+     "text": "On continue.",
+     "words": [
+      [
+       "On",
+       0.026,
+       0.036
+      ],
+      [
+       "continue.",
+       0.086,
+       1.093
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/14-a.mp3",
+     "sec": 1.974059,
+     "text": "Bravo si tu as dit Sénégal.",
+     "words": [
+      [
+       "Bravo",
+       0.073,
+       0.45
+      ],
+      [
+       "si",
+       0.5,
+       0.601
+      ],
+      [
+       "tu",
+       0.651,
+       0.752
+      ],
+      [
+       "as",
+       0.802,
+       0.903
+      ],
+      [
+       "dit",
+       0.941,
+       1.054
+      ],
+      [
+       "Sénégal.",
+       1.205,
+       1.96
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇧🇪"
+   },
+   "answer": "Belgique",
+   "rank": 74,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0e8964525b225b65.mp3",
+     "sec": 0.838073,
+     "text": "Je t'écoute.",
+     "words": [
+      [
+       "Je",
+       0.101,
+       0.151
+      ],
+      [
+       "t'écoute.",
+       0.189,
+       0.83
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/15-a.mp3",
+     "sec": 1.648912,
+     "text": "Réponse : Belgique.",
+     "words": [
+      [
+       "Réponse",
+       0.173,
+       0.576
+      ],
+      [
+       ":",
+       0.764,
+       0.953
+      ],
+      [
+       "Belgique.",
+       0.998,
+       1.632
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇭🇹"
+   },
+   "answer": "Haïti",
+   "rank": 80,
+   "voice": {
+    "q": {
+     "src": "tts-cache/9f07014517cde8c7.mp3",
+     "sec": 1.197755,
+     "text": "Réfléchis bien.",
+     "words": [
+      [
+       "Réfléchis",
+       0.177,
+       0.592
+      ],
+      [
+       "bien.",
+       0.652,
+       1.196
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/16-a.mp3",
+     "sec": 1.6639,
+     "text": "Eh oui, Haïti !",
+     "words": [
+      [
+       "Eh",
+       0.045,
+       0.146
+      ],
+      [
+       "oui,",
+       0.202,
+       0.599
+      ],
+      [
+       "Haïti",
+       0.649,
+       1.127
+      ],
+      [
+       "!",
+       1.165,
+       1.202
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇨🇿"
+   },
+   "answer": "Tchéquie",
+   "rank": 82,
+   "voice": {
+    "q": {
+     "src": "tts-cache/68158192e987d94d.mp3",
+     "sec": 0.563152,
+     "text": "Tu l'as ?",
+     "words": [
+      [
+       "Tu",
+       0.102,
+       0.122
+      ],
+      [
+       "l'as",
+       0.16,
+       0.273
+      ],
+      [
+       "?",
+       0.462,
+       0.65
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/17-a.mp3",
+     "sec": 1.722698,
+     "text": "Bravo si tu as dit Tchéquie.",
+     "words": [
+      [
+       "Bravo",
+       0.296,
+       0.359
+      ],
+      [
+       "si",
+       0.46,
+       0.661
+      ],
+      [
+       "tu",
+       0.711,
+       0.812
+      ],
+      [
+       "as",
+       0.837,
+       0.887
+      ],
+      [
+       "dit",
+       0.944,
+       1.113
+      ],
+      [
+       "Tchéquie.",
+       1.189,
+       1.717
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇧🇯"
+   },
+   "answer": "Bénin",
+   "rank": 86,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/18-a.mp3",
+     "sec": 1.597506,
+     "text": "Réponse : Bénin.",
+     "words": [
+      [
+       "Réponse",
+       0.151,
+       0.679
+      ],
+      [
+       ":",
+       0.906,
+       1.132
+      ],
+      [
+       "Bénin.",
+       1.17,
+       1.585
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇧🇮"
+   },
+   "answer": "Burundi",
+   "rank": 90,
+   "voice": {
+    "q": {
+     "src": "tts-cache/a19b0e752a8341bf.mp3",
+     "sec": 2.122132,
+     "text": "Question 20. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.238,
+       0.305
+      ],
+      [
+       "20.",
+       0.456,
+       0.682
+      ],
+      [
+       "Ta",
+       0.808,
+       1.06
+      ],
+      [
+       "série",
+       1.123,
+       1.437
+      ],
+      [
+       "tient",
+       1.475,
+       1.663
+      ],
+      [
+       "toujours",
+       1.697,
+       1.965
+      ],
+      [
+       "?",
+       2.041,
+       2.116
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/19-a.mp3",
+     "sec": 1.265578,
+     "text": "C'est Burundi.",
+     "words": [
+      [
+       "C'est",
+       0.026,
+       0.139
+      ],
+      [
+       "Burundi.",
+       0.215,
+       1.271
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇧🇾"
+   },
+   "answer": "Biélorussie",
+   "rank": 91,
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5eb8e0dcc2c2a6d.mp3",
+     "sec": 1.185351,
+     "text": "Ça te dit quelque chose ?",
+     "words": [
+      [
+       "Ça",
+       0.043,
+       0.126
+      ],
+      [
+       "te",
+       0.176,
+       0.276
+      ],
+      [
+       "dit",
+       0.333,
+       0.503
+      ],
+      [
+       "quelque",
+       0.531,
+       0.729
+      ],
+      [
+       "chose",
+       0.779,
+       1.031
+      ],
+      [
+       "?",
+       1.107,
+       1.182
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/20-a.mp3",
+     "sec": 1.714399,
+     "text": "Eh oui, Biélorussie !",
+     "words": [
+      [
+       "Eh",
+       0.101,
+       0.151
+      ],
+      [
+       "oui,",
+       0.208,
+       0.604
+      ],
+      [
+       "Biélorussie",
+       0.705,
+       1.509
+      ],
+      [
+       "!",
+       1.547,
+       1.585
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇮🇱"
+   },
+   "answer": "Israël",
+   "rank": 95,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/21-a.mp3",
+     "sec": 1.663696,
+     "text": "Bravo si tu as dit Israël.",
+     "words": [
+      [
+       "Bravo",
+       0.435,
+       0.522
+      ],
+      [
+       "si",
+       0.572,
+       0.673
+      ],
+      [
+       "tu",
+       0.723,
+       0.824
+      ],
+      [
+       "as",
+       0.85,
+       0.9
+      ],
+      [
+       "dit",
+       0.937,
+       1.051
+      ],
+      [
+       "Israël.",
+       1.126,
+       1.654
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇨🇭"
+   },
+   "answer": "Suisse",
+   "fact": "Le drapeau de la Suisse est carré, comme celui du Vatican.",
+   "rank": 96,
+   "voice": {
+    "q": {
+     "src": "tts-cache/cf6dc279aae3d244.mp3",
+     "sec": 1.057778,
+     "text": "Tu vois ce que c'est ?",
+     "words": [
+      [
+       "Tu",
+       0.131,
+       0.151
+      ],
+      [
+       "vois",
+       0.196,
+       0.377
+      ],
+      [
+       "ce",
+       0.403,
+       0.453
+      ],
+      [
+       "que",
+       0.491,
+       0.604
+      ],
+      [
+       "c'est",
+       0.642,
+       0.83
+      ],
+      [
+       "?",
+       0.868,
+       1.208
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/22-a.mp3",
+     "sec": 1.434807,
+     "text": "Bravo si tu as dit Suisse.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.427,
+       0.528
+      ],
+      [
+       "tu",
+       0.578,
+       0.679
+      ],
+      [
+       "as",
+       0.705,
+       0.755
+      ],
+      [
+       "dit",
+       0.792,
+       0.906
+      ],
+      [
+       "Suisse.",
+       0.943,
+       1.434
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/22-f.mp3",
+     "sec": 4.004218,
+     "text": "Petit bonus : Le drapeau de la Suisse est carré, comme celui du Vatican.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.302,
+       0.679
+      ],
+      [
+       ":",
+       0.83,
+       0.981
+      ],
+      [
+       "Le",
+       1.031,
+       1.132
+      ],
+      [
+       "drapeau",
+       1.208,
+       1.585
+      ],
+      [
+       "de",
+       1.61,
+       1.66
+      ],
+      [
+       "la",
+       1.686,
+       1.736
+      ],
+      [
+       "Suisse",
+       1.811,
+       2.038
+      ],
+      [
+       "est",
+       2.057,
+       2.113
+      ],
+      [
+       "carré,",
+       2.174,
+       2.566
+      ],
+      [
+       "comme",
+       2.629,
+       2.943
+      ],
+      [
+       "celui",
+       2.993,
+       3.245
+      ],
+      [
+       "du",
+       3.295,
+       3.396
+      ],
+      [
+       "Vatican.",
+       3.453,
+       4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇷🇸"
+   },
+   "answer": "Serbie",
+   "rank": 100,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/23-a.mp3",
+     "sec": 1.883016,
+     "text": "Bravo si tu as dit Serbie.",
+     "words": [
+      [
+       "Bravo",
+       0.151,
+       0.528
+      ],
+      [
+       "si",
+       0.604,
+       0.755
+      ],
+      [
+       "tu",
+       0.805,
+       0.906
+      ],
+      [
+       "as",
+       0.956,
+       1.057
+      ],
+      [
+       "dit",
+       1.094,
+       1.208
+      ],
+      [
+       "Serbie.",
+       1.302,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇸🇻"
+   },
+   "answer": "Salvador",
+   "rank": 106,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/24-a.mp3",
+     "sec": 1.971338,
+     "text": "Réponse : Salvador.",
+     "words": [
+      [
+       "Réponse",
+       0.201,
+       0.604
+      ],
+      [
+       ":",
+       0.868,
+       1.132
+      ],
+      [
+       "Salvador.",
+       1.216,
+       1.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇳🇮"
+   },
+   "answer": "Nicaragua",
+   "fact": "Le drapeau du Nicaragua affiche un arc-en-ciel au centre de son emblème.",
+   "rank": 110,
+   "voice": {
+    "q": {
+     "src": "tts-cache/7824a50440fc0e93.mp3",
+     "sec": 0.959456,
+     "text": "Accroche-toi.",
+     "words": [
+      [
+       "Accroche-toi.",
+       0.108,
+       0.583
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/25-a.mp3",
+     "sec": 1.536599,
+     "text": "C'est Nicaragua.",
+     "words": [
+      [
+       "C'est",
+       0.068,
+       0.302
+      ],
+      [
+       "Nicaragua.",
+       0.408,
+       1.434
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/25-f.mp3",
+     "sec": 5.297347,
+     "text": "Petit bonus : Le drapeau du Nicaragua affiche un arc-en-ciel au centre de son emblème.",
+     "words": [
+      [
+       "Petit",
+       0.13,
+       0.161
+      ],
+      [
+       "bonus",
+       0.237,
+       0.614
+      ],
+      [
+       ":",
+       0.878,
+       1.142
+      ],
+      [
+       "Le",
+       1.192,
+       1.293
+      ],
+      [
+       "drapeau",
+       1.331,
+       1.671
+      ],
+      [
+       "du",
+       1.721,
+       1.822
+      ],
+      [
+       "Nicaragua",
+       1.889,
+       2.501
+      ],
+      [
+       "affiche",
+       2.595,
+       3.029
+      ],
+      [
+       "un",
+       3.105,
+       3.256
+      ],
+      [
+       "arc-en-ciel",
+       3.312,
+       3.935
+      ],
+      [
+       "au",
+       3.96,
+       4.01
+      ],
+      [
+       "centre",
+       4.075,
+       4.463
+      ],
+      [
+       "de",
+       4.489,
+       4.539
+      ],
+      [
+       "son",
+       4.576,
+       4.689
+      ],
+      [
+       "emblème.",
+       4.739,
+       5.293
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇹🇲"
+   },
+   "answer": "Turkménistan",
+   "rank": 111,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/26-a.mp3",
+     "sec": 1.585556,
+     "text": "Eh oui, Turkménistan !",
+     "words": [
+      [
+       "Eh",
+       0.132,
+       0.157
+      ],
+      [
+       "oui,",
+       0.214,
+       0.686
+      ],
+      [
+       "Turkménistan",
+       0.742,
+       1.44
+      ],
+      [
+       "!",
+       1.516,
+       1.591
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇩🇰"
+   },
+   "answer": "Danemark",
+   "rank": 113,
+   "voice": {
+    "q": {
+     "src": "tts-cache/7c4d3be41931bc81.mp3",
+     "sec": 2.040408,
+     "text": "Celui-là, il est vicieux.",
+     "words": [
+      [
+       "Celui-là,",
+       0.257,
+       1.057
+      ],
+      [
+       "il",
+       1.107,
+       1.208
+      ],
+      [
+       "est",
+       1.264,
+       1.434
+      ],
+      [
+       "vicieux.",
+       1.491,
+       2.038
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/27-a.mp3",
+     "sec": 2.005374,
+     "text": "Bravo si tu as dit Danemark.",
+     "words": [
+      [
+       "Bravo",
+       0.035,
+       0.413
+      ],
+      [
+       "si",
+       0.488,
+       0.639
+      ],
+      [
+       "tu",
+       0.689,
+       0.79
+      ],
+      [
+       "as",
+       0.84,
+       0.941
+      ],
+      [
+       "dit",
+       0.979,
+       1.092
+      ],
+      [
+       "Danemark.",
+       1.186,
+       1.998
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇸🇰"
+   },
+   "answer": "Slovaquie",
+   "rank": 116,
+   "voice": {
+    "q": {
+     "src": "tts-cache/3da12bbc6536d993.mp3",
+     "sec": 1.445601,
+     "text": "Je parie que tu sèches.",
+     "words": [
+      [
+       "Je",
+       0.201,
+       0.226
+      ],
+      [
+       "parie",
+       0.302,
+       0.604
+      ],
+      [
+       "que",
+       0.623,
+       0.679
+      ],
+      [
+       "tu",
+       0.729,
+       0.83
+      ],
+      [
+       "sèches.",
+       0.906,
+       1.434
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/28-a.mp3",
+     "sec": 1.951746,
+     "text": "Bravo si tu as dit Slovaquie.",
+     "words": [
+      [
+       "Bravo",
+       0.358,
+       0.433
+      ],
+      [
+       "si",
+       0.509,
+       0.66
+      ],
+      [
+       "tu",
+       0.71,
+       0.811
+      ],
+      [
+       "as",
+       0.836,
+       0.886
+      ],
+      [
+       "dit",
+       0.943,
+       1.112
+      ],
+      [
+       "Slovaquie.",
+       1.207,
+       1.943
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇱🇷"
+   },
+   "answer": "Liberia",
+   "rank": 123,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6c46ef74da4efaac.mp3",
+     "sec": 2.505918,
+     "text": "Déjà la question 30 ! Tu tiens le rythme ?",
+     "words": [
+      [
+       "Déjà",
+       0.2,
+       0.313
+      ],
+      [
+       "la",
+       0.363,
+       0.464
+      ],
+      [
+       "question",
+       0.498,
+       0.766
+      ],
+      [
+       "30",
+       0.841,
+       1.219
+      ],
+      [
+       "!",
+       1.407,
+       1.596
+      ],
+      [
+       "Tu",
+       1.621,
+       1.671
+      ],
+      [
+       "tiens",
+       1.721,
+       1.898
+      ],
+      [
+       "le",
+       1.923,
+       1.973
+      ],
+      [
+       "rythme",
+       2.023,
+       2.351
+      ],
+      [
+       "?",
+       2.426,
+       2.502
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/29-a.mp3",
+     "sec": 1.446168,
+     "text": "Liberia !",
+     "words": [
+      [
+       "Liberia",
+       0.081,
+       0.675
+      ],
+      [
+       "!",
+       1.052,
+       1.43
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇴🇲"
+   },
+   "answer": "Oman",
+   "rank": 126,
+   "voice": {
+    "q": {
+     "src": "tts-cache/353e32743d4b4fc4.mp3",
+     "sec": 2.581247,
+     "text": "Attention, celui-là piège tout le monde.",
+     "words": [
+      [
+       "Attention,",
+       0.426,
+       0.981
+      ],
+      [
+       "celui-là",
+       1.031,
+       1.434
+      ],
+      [
+       "piège",
+       1.528,
+       1.887
+      ],
+      [
+       "tout",
+       1.917,
+       2.038
+      ],
+      [
+       "le",
+       2.063,
+       2.113
+      ],
+      [
+       "monde.",
+       2.163,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/30-a.mp3",
+     "sec": 0.801814,
+     "text": "Oman !",
+     "words": [
+      [
+       "Oman",
+       0.344,
+       0.417
+      ],
+      [
+       "!",
+       0.606,
+       0.794
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇺🇾"
+   },
+   "answer": "Uruguay",
+   "fact": "Le drapeau de l'Uruguay a aussi un soleil de Mai, comme celui de l'Argentine.",
+   "rank": 131,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/31-a.mp3",
+     "sec": 1.888866,
+     "text": "Bravo si tu as dit Uruguay.",
+     "words": [
+      [
+       "Bravo",
+       0.377,
+       0.453
+      ],
+      [
+       "si",
+       0.503,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "as",
+       0.805,
+       0.906
+      ],
+      [
+       "dit",
+       0.943,
+       1.057
+      ],
+      [
+       "Uruguay.",
+       1.151,
+       1.887
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/31-f.mp3",
+     "sec": 5.510658,
+     "text": "Détail amusant : Le drapeau de l'Uruguay a aussi un soleil de Mai, comme celui de l'Argentine.",
+     "words": [
+      [
+       "Détail",
+       0.069,
+       0.377
+      ],
+      [
+       "amusant",
+       0.427,
+       0.754
+      ],
+      [
+       ":",
+       0.943,
+       1.132
+      ],
+      [
+       "Le",
+       1.157,
+       1.207
+      ],
+      [
+       "drapeau",
+       1.283,
+       1.736
+      ],
+      [
+       "de",
+       1.761,
+       1.811
+      ],
+      [
+       "l'Uruguay",
+       1.849,
+       2.415
+      ],
+      [
+       "a",
+       2.528,
+       2.641
+      ],
+      [
+       "aussi",
+       2.704,
+       3.019
+      ],
+      [
+       "un",
+       3.069,
+       3.17
+      ],
+      [
+       "soleil",
+       3.215,
+       3.471
+      ],
+      [
+       "de",
+       3.497,
+       3.547
+      ],
+      [
+       "Mai,",
+       3.585,
+       4.226
+      ],
+      [
+       "comme",
+       4.264,
+       4.453
+      ],
+      [
+       "celui",
+       4.503,
+       4.754
+      ],
+      [
+       "de",
+       4.78,
+       4.83
+      ],
+      [
+       "l'Argentine.",
+       4.868,
+       5.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇦🇱"
+   },
+   "answer": "Albanie",
+   "rank": 136,
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/32-a.mp3",
+     "sec": 2.046531,
+     "text": "Bravo si tu as dit Albanie.",
+     "words": [
+      [
+       "Bravo",
+       0.434,
+       0.528
+      ],
+      [
+       "si",
+       0.604,
+       0.755
+      ],
+      [
+       "tu",
+       0.83,
+       0.981
+      ],
+      [
+       "as",
+       1.007,
+       1.057
+      ],
+      [
+       "dit",
+       1.094,
+       1.208
+      ],
+      [
+       "Albanie.",
+       1.308,
+       2.038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇬🇼"
+   },
+   "answer": "Guinée-Bissau",
+   "rank": 146,
+   "voice": {
+    "q": {
+     "src": "tts-cache/7c4d3be41931bc81.mp3",
+     "sec": 2.040408,
+     "text": "Celui-là, il est vicieux.",
+     "words": [
+      [
+       "Celui-là,",
+       0.257,
+       1.057
+      ],
+      [
+       "il",
+       1.107,
+       1.208
+      ],
+      [
+       "est",
+       1.264,
+       1.434
+      ],
+      [
+       "vicieux.",
+       1.491,
+       2.038
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/33-a.mp3",
+     "sec": 2.090862,
+     "text": "Bravo si tu as dit Guinée-Bissau.",
+     "words": [
+      [
+       "Bravo",
+       0.294,
+       0.357
+      ],
+      [
+       "si",
+       0.433,
+       0.584
+      ],
+      [
+       "tu",
+       0.659,
+       0.81
+      ],
+      [
+       "as",
+       0.836,
+       0.886
+      ],
+      [
+       "dit",
+       0.923,
+       1.037
+      ],
+      [
+       "Guinée-Bissau.",
+       1.112,
+       2.093
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇬🇦"
+   },
+   "answer": "Gabon",
+   "rank": 147,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/34-a.mp3",
+     "sec": 0.744467,
+     "text": "C'est Gabon.",
+     "words": [
+      [
+       "C'est",
+       0.068,
+       0.151
+      ],
+      [
+       "Gabon.",
+       0.226,
+       0.906
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇹🇹"
+   },
+   "answer": "Trinité-et-Tobago",
+   "rank": 149,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a25891246b62386.mp3",
+     "sec": 0.988481,
+     "text": "Celui-là ?",
+     "words": [
+      [
+       "Celui-là",
+       0.198,
+       0.453
+      ],
+      [
+       "?",
+       0.717,
+       0.981
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/35-a.mp3",
+     "sec": 1.822063,
+     "text": "Trinité-et-Tobago !",
+     "words": [
+      [
+       "Trinité-et-Tobago",
+       0.131,
+       1.358
+      ],
+      [
+       "!",
+       1.396,
+       1.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇲🇺"
+   },
+   "answer": "Maurice",
+   "rank": 152,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0e8964525b225b65.mp3",
+     "sec": 0.838073,
+     "text": "Je t'écoute.",
+     "words": [
+      [
+       "Je",
+       0.101,
+       0.151
+      ],
+      [
+       "t'écoute.",
+       0.189,
+       0.83
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/36-a.mp3",
+     "sec": 0.80839,
+     "text": "Maurice !",
+     "words": [
+      [
+       "Maurice",
+       0.481,
+       0.613
+      ],
+      [
+       "!",
+       0.802,
+       0.99
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇲🇪"
+   },
+   "answer": "Monténégro",
+   "rank": 161,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/37-a.mp3",
+     "sec": 1.896553,
+     "text": "Bravo si tu as dit Monténégro.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.453,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "as",
+       0.805,
+       0.906
+      ],
+      [
+       "dit",
+       0.943,
+       1.057
+      ],
+      [
+       "Monténégro.",
+       1.117,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇸🇷"
+   },
+   "answer": "Suriname",
+   "rank": 164,
+   "voice": {
+    "q": {
+     "src": "tts-cache/3da12bbc6536d993.mp3",
+     "sec": 1.445601,
+     "text": "Je parie que tu sèches.",
+     "words": [
+      [
+       "Je",
+       0.201,
+       0.226
+      ],
+      [
+       "parie",
+       0.302,
+       0.604
+      ],
+      [
+       "que",
+       0.623,
+       0.679
+      ],
+      [
+       "tu",
+       0.729,
+       0.83
+      ],
+      [
+       "sèches.",
+       0.906,
+       1.434
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/38-a.mp3",
+     "sec": 1.737347,
+     "text": "Réponse : Suriname.",
+     "words": [
+      [
+       "Réponse",
+       0.138,
+       0.527
+      ],
+      [
+       ":",
+       0.754,
+       0.98
+      ],
+      [
+       "Suriname.",
+       1.037,
+       1.735
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇻🇺"
+   },
+   "answer": "Vanuatu",
+   "rank": 173,
+   "voice": {
+    "q": {
+     "src": "tts-cache/a12f3c114d250fa5.mp3",
+     "sec": 2.270839,
+     "text": "Question 40. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.248,
+       0.302
+      ],
+      [
+       "40.",
+       0.377,
+       0.83
+      ],
+      [
+       "Ta",
+       0.956,
+       1.208
+      ],
+      [
+       "série",
+       1.271,
+       1.585
+      ],
+      [
+       "tient",
+       1.623,
+       1.811
+      ],
+      [
+       "toujours",
+       1.853,
+       2.189
+      ],
+      [
+       "?",
+       2.226,
+       2.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/39-a.mp3",
+     "sec": 1.800567,
+     "text": "Eh oui, Vanuatu !",
+     "words": [
+      [
+       "Eh",
+       0.12,
+       0.146
+      ],
+      [
+       "oui,",
+       0.221,
+       0.674
+      ],
+      [
+       "Vanuatu",
+       0.749,
+       1.353
+      ],
+      [
+       "!",
+       1.73,
+       1.806
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇸🇨"
+   },
+   "answer": "Seychelles",
+   "rank": 182,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/40-a.mp3",
+     "sec": 1.040748,
+     "text": "Seychelles !",
+     "words": [
+      [
+       "Seychelles",
+       0.259,
+       0.679
+      ],
+      [
+       "!",
+       1.132,
+       1.208
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇦🇬"
+   },
+   "answer": "Antigua-et-Barbuda",
+   "rank": 183,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/41-a.mp3",
+     "sec": 1.86542,
+     "text": "Eh oui, Antigua-et-Barbuda !",
+     "words": [
+      [
+       "Eh",
+       0.111,
+       0.123
+      ],
+      [
+       "oui,",
+       0.18,
+       0.651
+      ],
+      [
+       "Antigua-et-Barbuda",
+       0.727,
+       1.783
+      ],
+      [
+       "!",
+       1.821,
+       1.859
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇲🇨"
+   },
+   "answer": "Monaco",
+   "rank": 189,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b1f1fa65ff70d701.mp3",
+     "sec": 1.728753,
+     "text": "À quel pays appartient ce drapeau ?",
+     "words": [
+      [
+       "À",
+       0.058,
+       0.067
+      ],
+      [
+       "quel",
+       0.112,
+       0.293
+      ],
+      [
+       "pays",
+       0.354,
+       0.595
+      ],
+      [
+       "appartient",
+       0.639,
+       1.048
+      ],
+      [
+       "ce",
+       1.074,
+       1.124
+      ],
+      [
+       "drapeau",
+       1.161,
+       1.576
+      ],
+      [
+       "?",
+       1.652,
+       1.727
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/42-a.mp3",
+     "sec": 1.282245,
+     "text": "Eh oui, Monaco !",
+     "words": [
+      [
+       "Eh",
+       0.145,
+       0.171
+      ],
+      [
+       "oui,",
+       0.246,
+       0.623
+      ],
+      [
+       "Monaco",
+       0.699,
+       1.152
+      ],
+      [
+       "!",
+       1.227,
+       1.303
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🇳🇷"
+   },
+   "answer": "Nauru",
+   "rank": 193,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b86db5a53b4211a8.mp3",
+     "sec": 1.602834,
+     "text": "On termine en beauté.",
+     "words": [
+      [
+       "On",
+       0.01,
+       0.022
+      ],
+      [
+       "termine",
+       0.082,
+       0.475
+      ],
+      [
+       "en",
+       0.6,
+       0.852
+      ],
+      [
+       "beauté.",
+       0.89,
+       1.305
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/43-a.mp3",
+     "sec": 0.849615,
+     "text": "Nauru !",
+     "words": [
+      [
+       "Nauru",
+       0.068,
+       0.679
+      ],
+      [
+       "!",
+       1.208,
+       1.283
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Le drapeau de l'Italie est bleu, blanc et rouge.",
+   "answer": false,
+   "fact": "Il est vert, blanc et rouge, rangé en 3 bandes verticales de même largeur.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-14-drapeaux/i0-q.mp3",
+     "sec": 6.124558,
+     "text": "On souffle une seconde. Vrai ou faux : Le drapeau de l'Italie est bleu, blanc et rouge.",
+     "words": [
+      [
+       "On",
+       0.131,
+       0.151
+      ],
+      [
+       "souffle",
+       0.189,
+       0.453
+      ],
+      [
+       "une",
+       0.472,
+       0.528
+      ],
+      [
+       "seconde.",
+       0.578,
+       1.057
+      ],
+      [
+       "Vrai",
+       1.321,
+       1.736
+      ],
+      [
+       "ou",
+       1.861,
+       2.113
+      ],
+      [
+       "faux",
+       2.189,
+       2.491
+      ],
+      [
+       ":",
+       2.679,
+       2.868
+      ],
+      [
+       "Le",
+       2.918,
+       3.019
+      ],
+      [
+       "drapeau",
+       3.094,
+       3.547
+      ],
+      [
+       "de",
+       3.573,
+       3.623
+      ],
+      [
+       "l'Italie",
+       3.66,
+       4.151
+      ],
+      [
+       "est",
+       4.245,
+       4.528
+      ],
+      [
+       "bleu,",
+       4.604,
+       5.132
+      ],
+      [
+       "blanc",
+       5.17,
+       5.358
+      ],
+      [
+       "et",
+       5.459,
+       5.66
+      ],
+      [
+       "rouge.",
+       5.736,
+       6.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/i0-a.mp3",
+     "sec": 0.908821,
+     "text": "C'est faux !",
+     "words": [
+      [
+       "C'est",
+       0.132,
+       0.302
+      ],
+      [
+       "faux",
+       0.347,
+       0.528
+      ],
+      [
+       "!",
+       0.717,
+       0.906
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/i0-f.mp3",
+     "sec": 5.965714,
+     "text": "Détail amusant : Il est vert, blanc et rouge, rangé en 3 bandes verticales de même largeur.",
+     "words": [
+      [
+       "Détail",
+       0.17,
+       0.291
+      ],
+      [
+       "amusant",
+       0.341,
+       0.668
+      ],
+      [
+       ":",
+       0.857,
+       1.045
+      ],
+      [
+       "Il",
+       1.095,
+       1.196
+      ],
+      [
+       "est",
+       1.234,
+       1.347
+      ],
+      [
+       "vert,",
+       1.423,
+       1.8
+      ],
+      [
+       "blanc",
+       1.888,
+       2.328
+      ],
+      [
+       "et",
+       2.378,
+       2.479
+      ],
+      [
+       "rouge,",
+       2.555,
+       3.008
+      ],
+      [
+       "rangé",
+       3.098,
+       3.536
+      ],
+      [
+       "en",
+       3.611,
+       3.762
+      ],
+      [
+       "3",
+       3.876,
+       3.989
+      ],
+      [
+       "bandes",
+       4.034,
+       4.291
+      ],
+      [
+       "verticales",
+       4.321,
+       5.045
+      ],
+      [
+       "de",
+       5.071,
+       5.121
+      ],
+      [
+       "même",
+       5.181,
+       5.423
+      ],
+      [
+       "largeur.",
+       5.473,
+       5.951
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel pays a une croix bleue sur un drapeau blanc ?",
+   "choices": [
+    "Grèce",
+    "Finlande",
+    "Islande"
+   ],
+   "correct": 1,
+   "fact": "La Finlande a adopté ce drapeau en 1918, quelques mois après son indépendance.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-14-drapeaux/i1-q.mp3",
+     "sec": 7.851837,
+     "text": "On souffle une seconde. Quel pays a une croix bleue sur un drapeau blanc : Grèce, Finlande, ou Islande ?",
+     "words": [
+      [
+       "On",
+       0.131,
+       0.151
+      ],
+      [
+       "souffle",
+       0.208,
+       0.528
+      ],
+      [
+       "une",
+       0.547,
+       0.604
+      ],
+      [
+       "seconde.",
+       0.654,
+       1.132
+      ],
+      [
+       "Quel",
+       1.384,
+       1.962
+      ],
+      [
+       "pays",
+       2.038,
+       2.34
+      ],
+      [
+       "a",
+       2.415,
+       2.491
+      ],
+      [
+       "une",
+       2.528,
+       2.642
+      ],
+      [
+       "croix",
+       2.698,
+       2.943
+      ],
+      [
+       "bleue",
+       3.019,
+       3.321
+      ],
+      [
+       "sur",
+       3.415,
+       3.698
+      ],
+      [
+       "un",
+       3.724,
+       3.774
+      ],
+      [
+       "drapeau",
+       3.811,
+       4.151
+      ],
+      [
+       "blanc",
+       4.214,
+       4.528
+      ],
+      [
+       ":",
+       4.792,
+       5.057
+      ],
+      [
+       "Grèce,",
+       5.132,
+       5.887
+      ],
+      [
+       "Finlande,",
+       5.953,
+       6.566
+      ],
+      [
+       "ou",
+       6.692,
+       6.943
+      ],
+      [
+       "Islande",
+       7.041,
+       7.698
+      ],
+      [
+       "?",
+       7.774,
+       7.849
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/i1-a.mp3",
+     "sec": 1.14322,
+     "text": "C'est Finlande !",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "Finlande",
+       0.283,
+       0.755
+      ],
+      [
+       "!",
+       0.981,
+       1.208
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/i1-f.mp3",
+     "sec": 5.978549,
+     "text": "Au passage, La Finlande a adopté ce drapeau en 1918, quelques mois après son indépendance.",
+     "words": [
+      [
+       "Au",
+       0.478,
+       0.558
+      ],
+      [
+       "passage,",
+       0.574,
+       0.755
+      ],
+      [
+       "La",
+       0.83,
+       0.981
+      ],
+      [
+       "Finlande",
+       1.038,
+       1.509
+      ],
+      [
+       "a",
+       1.547,
+       1.585
+      ],
+      [
+       "adopté",
+       1.635,
+       1.962
+      ],
+      [
+       "ce",
+       2.012,
+       2.113
+      ],
+      [
+       "drapeau",
+       2.151,
+       2.491
+      ],
+      [
+       "en",
+       2.566,
+       2.717
+      ],
+      [
+       "1918,",
+       2.868,
+       4.151
+      ],
+      [
+       "quelques",
+       4.185,
+       4.453
+      ],
+      [
+       "mois",
+       4.498,
+       4.679
+      ],
+      [
+       "après",
+       4.717,
+       4.906
+      ],
+      [
+       "son",
+       4.962,
+       5.132
+      ],
+      [
+       "indépendance.",
+       5.17,
+       5.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Le drapeau de l'Irlande est vert, blanc et orange.",
+   "answer": true,
+   "fact": "Il ressemble à celui de la Côte d'Ivoire, mais avec l'ordre des couleurs inversé.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-14-drapeaux/i2-q.mp3",
+     "sec": 6.779388,
+     "text": "Petit bonus entre deux questions : Vrai ou faux : Le drapeau de l'Irlande est vert, blanc et orange.",
+     "words": [
+      [
+       "Petit",
+       0.166,
+       0.204
+      ],
+      [
+       "bonus",
+       0.267,
+       0.581
+      ],
+      [
+       "entre",
+       0.631,
+       0.883
+      ],
+      [
+       "deux",
+       0.928,
+       1.11
+      ],
+      [
+       "questions",
+       1.155,
+       1.562
+      ],
+      [
+       ":",
+       1.789,
+       2.015
+      ],
+      [
+       "Vrai",
+       2.053,
+       2.317
+      ],
+      [
+       "ou",
+       2.418,
+       2.619
+      ],
+      [
+       "faux",
+       2.679,
+       2.921
+      ],
+      [
+       ":",
+       3.11,
+       3.298
+      ],
+      [
+       "Le",
+       3.348,
+       3.449
+      ],
+      [
+       "drapeau",
+       3.487,
+       3.902
+      ],
+      [
+       "de",
+       3.927,
+       3.977
+      ],
+      [
+       "l'Irlande",
+       4.015,
+       4.581
+      ],
+      [
+       "est",
+       4.676,
+       4.959
+      ],
+      [
+       "vert,",
+       5.019,
+       5.487
+      ],
+      [
+       "blanc",
+       5.537,
+       5.789
+      ],
+      [
+       "et",
+       5.914,
+       6.166
+      ],
+      [
+       "orange.",
+       6.242,
+       6.77
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/i2-a.mp3",
+     "sec": 1.367982,
+     "text": "Eh oui, c'est vrai.",
+     "words": [
+      [
+       "Eh",
+       0.139,
+       0.151
+      ],
+      [
+       "oui,",
+       0.208,
+       0.453
+      ],
+      [
+       "c'est",
+       0.491,
+       0.604
+      ],
+      [
+       "vrai.",
+       0.649,
+       1.057
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/i2-f.mp3",
+     "sec": 6.275918,
+     "text": "Pour briller en société : Il ressemble à celui de la Côte d'Ivoire, mais avec l'ordre des couleurs inversé.",
+     "words": [
+      [
+       "Pour",
+       0.126,
+       0.151
+      ],
+      [
+       "briller",
+       0.201,
+       0.604
+      ],
+      [
+       "en",
+       0.654,
+       0.755
+      ],
+      [
+       "société",
+       0.811,
+       1.208
+      ],
+      [
+       ":",
+       1.472,
+       1.736
+      ],
+      [
+       "Il",
+       1.786,
+       1.887
+      ],
+      [
+       "ressemble",
+       1.962,
+       2.415
+      ],
+      [
+       "à",
+       2.491,
+       2.566
+      ],
+      [
+       "celui",
+       2.604,
+       2.792
+      ],
+      [
+       "de",
+       2.842,
+       2.943
+      ],
+      [
+       "la",
+       2.969,
+       3.019
+      ],
+      [
+       "Côte",
+       3.094,
+       3.245
+      ],
+      [
+       "d'Ivoire,",
+       3.283,
+       4.226
+      ],
+      [
+       "mais",
+       4.257,
+       4.377
+      ],
+      [
+       "avec",
+       4.423,
+       4.604
+      ],
+      [
+       "l'ordre",
+       4.679,
+       5.057
+      ],
+      [
+       "des",
+       5.094,
+       5.208
+      ],
+      [
+       "couleurs",
+       5.226,
+       5.585
+      ],
+      [
+       "inversé.",
+       5.65,
+       6.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quelle bande est la plus large sur le drapeau colombien ?",
+   "choices": [
+    "La jaune",
+    "La bleue",
+    "La rouge"
+   ],
+   "correct": 0,
+   "fact": "La bande jaune du haut occupe la moitié du drapeau, soit 2 fois plus que les autres.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-14-drapeaux/i3-q.mp3",
+     "sec": 7.907302,
+     "text": "Une question à côté, pour le plaisir : Quelle bande est la plus large sur le drapeau colombien : La jaune, La bleue, ou La rouge ?",
+     "words": [
+      [
+       "Une",
+       0.035,
+       0.047
+      ],
+      [
+       "question",
+       0.081,
+       0.349
+      ],
+      [
+       "à",
+       0.386,
+       0.424
+      ],
+      [
+       "côté,",
+       0.484,
+       0.801
+      ],
+      [
+       "pour",
+       0.832,
+       0.952
+      ],
+      [
+       "le",
+       0.978,
+       1.028
+      ],
+      [
+       "plaisir",
+       1.084,
+       1.481
+      ],
+      [
+       ":",
+       1.669,
+       1.858
+      ],
+      [
+       "Quelle",
+       1.884,
+       2.009
+      ],
+      [
+       "bande",
+       2.097,
+       2.537
+      ],
+      [
+       "est",
+       2.556,
+       2.613
+      ],
+      [
+       "la",
+       2.638,
+       2.688
+      ],
+      [
+       "plus",
+       2.734,
+       2.915
+      ],
+      [
+       "large",
+       2.99,
+       3.368
+      ],
+      [
+       "sur",
+       3.443,
+       3.669
+      ],
+      [
+       "le",
+       3.695,
+       3.745
+      ],
+      [
+       "drapeau",
+       3.82,
+       4.198
+      ],
+      [
+       "colombien",
+       4.241,
+       4.726
+      ],
+      [
+       ":",
+       4.99,
+       5.254
+      ],
+      [
+       "La",
+       5.304,
+       5.405
+      ],
+      [
+       "jaune,",
+       5.481,
+       5.858
+      ],
+      [
+       "La",
+       6.009,
+       6.311
+      ],
+      [
+       "bleue,",
+       6.368,
+       6.952
+      ],
+      [
+       "ou",
+       7.04,
+       7.217
+      ],
+      [
+       "La",
+       7.267,
+       7.368
+      ],
+      [
+       "rouge",
+       7.431,
+       7.745
+      ],
+      [
+       "?",
+       7.82,
+       7.896
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/i3-a.mp3",
+     "sec": 1.84551,
+     "text": "Réponse : La jaune.",
+     "words": [
+      [
+       "Réponse",
+       0.151,
+       0.559
+      ],
+      [
+       ":",
+       0.823,
+       1.087
+      ],
+      [
+       "La",
+       1.137,
+       1.238
+      ],
+      [
+       "jaune.",
+       1.314,
+       1.842
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/i3-f.mp3",
+     "sec": 5.601814,
+     "text": "Tu savais ? La bande jaune du haut occupe la moitié du drapeau, soit 2 fois plus que les autres.",
+     "words": [
+      [
+       "Tu",
+       0.065,
+       0.075
+      ],
+      [
+       "savais",
+       0.132,
+       0.377
+      ],
+      [
+       "?",
+       0.415,
+       0.453
+      ],
+      [
+       "La",
+       0.578,
+       0.83
+      ],
+      [
+       "bande",
+       0.893,
+       1.208
+      ],
+      [
+       "jaune",
+       1.258,
+       1.434
+      ],
+      [
+       "du",
+       1.509,
+       1.66
+      ],
+      [
+       "haut",
+       1.721,
+       1.962
+      ],
+      [
+       "occupe",
+       2.019,
+       2.34
+      ],
+      [
+       "la",
+       2.39,
+       2.491
+      ],
+      [
+       "moitié",
+       2.541,
+       2.943
+      ],
+      [
+       "du",
+       2.969,
+       3.019
+      ],
+      [
+       "drapeau,",
+       3.057,
+       3.774
+      ],
+      [
+       "soit",
+       3.834,
+       4.075
+      ],
+      [
+       "2",
+       4.226,
+       4.377
+      ],
+      [
+       "fois",
+       4.423,
+       4.604
+      ],
+      [
+       "plus",
+       4.664,
+       4.906
+      ],
+      [
+       "que",
+       4.925,
+       4.981
+      ],
+      [
+       "les",
+       5.019,
+       5.132
+      ],
+      [
+       "autres.",
+       5.186,
+       5.585
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Le drapeau du Bhoutan porte un dragon.",
+   "answer": true,
+   "fact": "Son dragon blanc fait écho au nom du pays, qui signifie le pays du dragon tonnerre.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-14-drapeaux/i4-q.mp3",
+     "sec": 4.215918,
+     "text": "Intermède ! Vrai ou faux : Le drapeau du Bhoutan porte un dragon.",
+     "words": [
+      [
+       "Intermède",
+       0.115,
+       0.515
+      ],
+      [
+       "!",
+       0.817,
+       1.119
+      ],
+      [
+       "Vrai",
+       1.157,
+       1.346
+      ],
+      [
+       "ou",
+       1.371,
+       1.421
+      ],
+      [
+       "faux",
+       1.466,
+       1.647
+      ],
+      [
+       ":",
+       1.874,
+       2.1
+      ],
+      [
+       "Le",
+       2.15,
+       2.251
+      ],
+      [
+       "drapeau",
+       2.327,
+       2.704
+      ],
+      [
+       "du",
+       2.754,
+       2.855
+      ],
+      [
+       "Bhoutan",
+       2.88,
+       3.232
+      ],
+      [
+       "porte",
+       3.308,
+       3.685
+      ],
+      [
+       "un",
+       3.711,
+       3.761
+      ],
+      [
+       "dragon.",
+       3.814,
+       4.214
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-14-drapeaux/i4-a.mp3",
+     "sec": 1.215646,
+     "text": "Vrai !",
+     "words": [
+      [
+       "Vrai",
+       0.142,
+       0.453
+      ],
+      [
+       "!",
+       0.83,
+       1.208
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-14-drapeaux/i4-f.mp3",
+     "sec": 6.129456,
+     "text": "Et pour la culture : Son dragon blanc fait écho au nom du pays, qui signifie le pays du dragon tonnerre.",
+     "words": [
+      [
+       "Et",
+       0.003,
+       0.014
+      ],
+      [
+       "pour",
+       0.044,
+       0.165
+      ],
+      [
+       "la",
+       0.19,
+       0.24
+      ],
+      [
+       "culture",
+       0.287,
+       0.617
+      ],
+      [
+       ":",
+       0.844,
+       1.07
+      ],
+      [
+       "Son",
+       1.108,
+       1.221
+      ],
+      [
+       "dragon",
+       1.275,
+       1.599
+      ],
+      [
+       "blanc",
+       1.649,
+       1.9
+      ],
+      [
+       "fait",
+       1.946,
+       2.127
+      ],
+      [
+       "écho",
+       2.202,
+       2.429
+      ],
+      [
+       "au",
+       2.479,
+       2.58
+      ],
+      [
+       "nom",
+       2.636,
+       2.806
+      ],
+      [
+       "du",
+       2.832,
+       2.882
+      ],
+      [
+       "pays,",
+       2.972,
+       3.523
+      ],
+      [
+       "qui",
+       3.57,
+       3.712
+      ],
+      [
+       "signifie",
+       3.757,
+       4.24
+      ],
+      [
+       "le",
+       4.341,
+       4.542
+      ],
+      [
+       "pays",
+       4.617,
+       4.919
+      ],
+      [
+       "du",
+       4.969,
+       5.07
+      ],
+      [
+       "dragon",
+       5.124,
+       5.448
+      ],
+      [
+       "tonnerre.",
+       5.504,
+       6.127
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 3,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Défie tes proches sur youqwiz.com"
+ },
+ "meta": {
+  "description": "Aujourd'hui : 44 DRAPEAUX. Tu as 5 secondes par image, ta série compte double. 6 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Compare ton score avec tes amis sur https://youqwiz.com/quiz-du-jour/2026-12-14-drapeaux\n🔔 Abonne-toi : un quiz par jour à 17 h 30.\n\n#quiz #drapeaux #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n02:46 Niveau moyen\n05:29 Niveau difficile\n08:59 Niveau impossible\n12:13 Ton score\n12:25 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "drapeaux",
+   "quiz drapeaux",
+   "pays du monde",
+   "géographie",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Devine",
+   "line2": "44 DRAPEAUX",
+   "emoji": "🌍",
+   "sticker": "5 SECONDES !",
+   "layouts": [
+    1,
+    3
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Seuls les génies finissent 🧠 Devine 44 DRAPEAUX du MONDE #Shorts",
+  "shortDescription": "La réponse + 44 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "3 SECONDES",
+   "line": "par question, pas une de plus ⏱️"
+  },
+  "short2": {
+   "title": "Les plus dures de drapeaux ⚠️ 3 secondes chrono #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (44 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "1 % RÉUSSISSENT",
+   "line": "aux 8 questions les plus dures 🔥"
+  },
+  "short3": {
+   "title": "Tu passes la 5e ? 😏 Devine 44 DRAPEAUX du MONDE #Shorts",
+   "description": "La réponse + 44 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "ÇA SE CORSE",
+   "line": "8 questions, 3 secondes chacune ⏱️"
+  },
+  "social": {
+   "caption": "Devine 44 DRAPEAUX du MONDE 🧠 Tu tiens combien de questions ? Réponds en commentaire 👇",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "drapeaux",
+    "quizdrapeaux"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 166.83333333333334,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 329.1,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 539,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 733.9333333333333,
+    "title": "Ton score"
+   },
+   {
+    "at": 745,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/1dc6cc820acd47d2.mp3",
+   "sec": 2.192313,
+   "text": "Niveau facile. Tranquille pour commencer.",
+   "words": [
+    [
+     "Niveau",
+     0.221,
+     0.289
+    ],
+    [
+     "facile.",
+     0.354,
+     1.044
+    ],
+    [
+     "Tranquille",
+     1.104,
+     1.497
+    ],
+    [
+     "pour",
+     1.542,
+     1.723
+    ],
+    [
+     "commencer.",
+     1.738,
+     2.176
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/7b9799f8be85d949.mp3",
+   "sec": 2.344853,
+   "text": "Niveau moyen. Les choses sérieuses commencent.",
+   "words": [
+    [
+     "Niveau",
+     0.06,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.282,
+     0.671
+    ],
+    [
+     "Les",
+     0.765,
+     1.049
+    ],
+    [
+     "choses",
+     1.102,
+     1.426
+    ],
+    [
+     "sérieuses",
+     1.464,
+     1.803
+    ],
+    [
+     "commencent.",
+     1.833,
+     2.332
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ca1313e1df6c785d.mp3",
+   "sec": 1.969546,
+   "text": "Niveau difficile. Accroche-toi !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.362,
+     1.17
+    ],
+    [
+     "Accroche-toi",
+     1.236,
+     1.811
+    ],
+    [
+     "!",
+     1.887,
+     1.962
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/eb9d320715cf9f27.mp3",
+   "sec": 3.322834,
+   "text": "Niveau impossible. Même moi, je sèche sur certains.",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.453
+    ],
+    [
+     "impossible.",
+     0.535,
+     1.434
+    ],
+    [
+     "Même",
+     1.698,
+     2.113
+    ],
+    [
+     "moi,",
+     2.17,
+     2.34
+    ],
+    [
+     "je",
+     2.39,
+     2.491
+    ],
+    [
+     "sèche",
+     2.566,
+     2.792
+    ],
+    [
+     "sur",
+     2.83,
+     2.943
+    ],
+    [
+     "certains.",
+     2.985,
+     3.321
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/ab5dfab8b92b7b99.mp3",
+   "sec": 5.211156,
+   "text": "Alors, combien de points ? Écris ton score en commentaire, le meilleur est félicité dès demain !",
+   "words": [
+    [
+     "Alors,",
+     0.065,
+     0.302
+    ],
+    [
+     "combien",
+     0.347,
+     0.604
+    ],
+    [
+     "de",
+     0.654,
+     0.755
+    ],
+    [
+     "points",
+     0.787,
+     0.981
+    ],
+    [
+     "?",
+     1.283,
+     1.585
+    ],
+    [
+     "Écris",
+     1.623,
+     1.811
+    ],
+    [
+     "ton",
+     1.849,
+     1.962
+    ],
+    [
+     "score",
+     2.012,
+     2.264
+    ],
+    [
+     "en",
+     2.314,
+     2.415
+    ],
+    [
+     "commentaire,",
+     2.465,
+     3.17
+    ],
+    [
+     "le",
+     3.245,
+     3.396
+    ],
+    [
+     "meilleur",
+     3.438,
+     3.774
+    ],
+    [
+     "est",
+     3.811,
+     3.925
+    ],
+    [
+     "félicité",
+     3.95,
+     4.453
+    ],
+    [
+     "dès",
+     4.547,
+     4.83
+    ],
+    [
+     "demain",
+     4.868,
+     5.057
+    ],
+    [
+     "!",
+     5.132,
+     5.208
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/ab071e4d28ebf644.mp3",
+   "sec": 3.707823,
+   "text": "Rejoins les joueurs YouQwiz : abonne-toi, le prochain quiz arrive demain.",
+   "words": [
+    [
+     "Rejoins",
+     0.201,
+     0.377
+    ],
+    [
+     "les",
+     0.396,
+     0.453
+    ],
+    [
+     "joueurs",
+     0.491,
+     0.755
+    ],
+    [
+     "YouQwiz",
+     0.811,
+     1.283
+    ],
+    [
+     ":",
+     1.434,
+     1.585
+    ],
+    [
+     "abonne-toi,",
+     1.61,
+     2.264
+    ],
+    [
+     "le",
+     2.34,
+     2.491
+    ],
+    [
+     "prochain",
+     2.528,
+     2.792
+    ],
+    [
+     "quiz",
+     2.853,
+     3.094
+    ],
+    [
+     "arrive",
+     3.138,
+     3.396
+    ],
+    [
+     "demain.",
+     3.434,
+     3.698
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/683be11645daf955.mp3",
+   "sec": 2.869342,
+   "text": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !",
+   "words": [
+    [
+     "Bravo",
+     0.314,
+     0.377
+    ],
+    [
+     "d'être",
+     0.415,
+     0.604
+    ],
+    [
+     "allé",
+     0.623,
+     0.755
+    ],
+    [
+     "jusqu'au",
+     0.792,
+     1.132
+    ],
+    [
+     "bout.",
+     1.147,
+     1.585
+    ],
+    [
+     "Abonne-toi",
+     1.635,
+     2.038
+    ],
+    [
+     "et",
+     2.163,
+     2.415
+    ],
+    [
+     "à",
+     2.491,
+     2.566
+    ],
+    [
+     "demain",
+     2.585,
+     2.717
+    ],
+    [
+     "!",
+     2.792,
+     2.868
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/4eebf4c192667d60.mp3",
+   "sec": 3.843175,
+   "text": "Content de te revoir sur YouQwiz ! Appelle la famille, on joue ensemble !",
+   "words": [
+    [
+     "Content",
+     0.228,
+     0.281
+    ],
+    [
+     "de",
+     0.306,
+     0.356
+    ],
+    [
+     "te",
+     0.406,
+     0.507
+    ],
+    [
+     "revoir",
+     0.557,
+     0.884
+    ],
+    [
+     "sur",
+     0.903,
+     0.96
+    ],
+    [
+     "YouQwiz",
+     1.035,
+     1.564
+    ],
+    [
+     "!",
+     1.752,
+     1.941
+    ],
+    [
+     "Appelle",
+     1.979,
+     2.167
+    ],
+    [
+     "la",
+     2.217,
+     2.318
+    ],
+    [
+     "famille,",
+     2.356,
+     2.847
+    ],
+    [
+     "on",
+     2.897,
+     2.998
+    ],
+    [
+     "joue",
+     3.054,
+     3.488
+    ],
+    [
+     "ensemble",
+     3.517,
+     3.752
+    ],
+    [
+     "!",
+     3.79,
+     3.828
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-14-drapeaux/intro.mp3",
+   "sec": 3.849433,
+   "text": "Devine 44 Drapeaux du Monde ! Allez, montre-moi ce que tu vaux !",
+   "words": [
+    [
+     "Devine",
+     0.192,
+     0.453
+    ],
+    [
+     "44",
+     0.528,
+     0.981
+    ],
+    [
+     "Drapeaux",
+     1.019,
+     1.283
+    ],
+    [
+     "du",
+     1.308,
+     1.358
+    ],
+    [
+     "Monde",
+     1.396,
+     1.66
+    ],
+    [
+     "!",
+     1.849,
+     2.038
+    ],
+    [
+     "Allez,",
+     2.088,
+     2.491
+    ],
+    [
+     "montre-moi",
+     2.536,
+     3.094
+    ],
+    [
+     "ce",
+     3.144,
+     3.245
+    ],
+    [
+     "que",
+     3.264,
+     3.321
+    ],
+    [
+     "tu",
+     3.371,
+     3.472
+    ],
+    [
+     "vaux",
+     3.522,
+     3.698
+    ],
+    [
+     "!",
+     3.774,
+     3.849
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/75e81ef3c4db3369.mp3",
+   "sec": 4.464807,
+   "text": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive.",
+   "words": [
+    [
+     "Défie",
+     0.139,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "proches",
+     0.509,
+     0.83
+    ],
+    [
+     "sur",
+     0.849,
+     0.906
+    ],
+    [
+     "youqwiz",
+     0.981,
+     1.358
+    ],
+    [
+     "point",
+     1.384,
+     1.509
+    ],
+    [
+     "com",
+     1.604,
+     1.887
+    ],
+    [
+     ":",
+     2.038,
+     2.189
+    ],
+    [
+     "le",
+     2.264,
+     2.415
+    ],
+    [
+     "quiz",
+     2.46,
+     2.642
+    ],
+    [
+     "du",
+     2.692,
+     2.792
+    ],
+    [
+     "jour,",
+     2.853,
+     3.245
+    ],
+    [
+     "en",
+     3.295,
+     3.396
+    ],
+    [
+     "version",
+     3.443,
+     3.774
+    ],
+    [
+     "interactive.",
+     3.824,
+     4.453
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/c41e7f0ef97df384.mp3",
+   "sec": 5.895624,
+   "text": "Envie de continuer ? Clique sur une vidéo pour ton prochain quiz, ou abonne-toi pour celui de demain !",
+   "words": [
+    [
+     "Envie",
+     0.128,
+     0.226
+    ],
+    [
+     "de",
+     0.252,
+     0.302
+    ],
+    [
+     "continuer",
+     0.345,
+     0.755
+    ],
+    [
+     "?",
+     1.019,
+     1.283
+    ],
+    [
+     "Clique",
+     1.321,
+     1.585
+    ],
+    [
+     "sur",
+     1.642,
+     1.811
+    ],
+    [
+     "une",
+     1.868,
+     2.038
+    ],
+    [
+     "vidéo",
+     2.113,
+     2.491
+    ],
+    [
+     "pour",
+     2.521,
+     2.642
+    ],
+    [
+     "ton",
+     2.698,
+     2.868
+    ],
+    [
+     "prochain",
+     2.925,
+     3.245
+    ],
+    [
+     "quiz,",
+     3.321,
+     4
+    ],
+    [
+     "ou",
+     4.025,
+     4.075
+    ],
+    [
+     "abonne-toi",
+     4.176,
+     4.755
+    ],
+    [
+     "pour",
+     4.83,
+     5.132
+    ],
+    [
+     "celui",
+     5.182,
+     5.434
+    ],
+    [
+     "de",
+     5.459,
+     5.509
+    ],
+    [
+     "demain",
+     5.566,
+     5.811
+    ],
+    [
+     "!",
+     5.849,
+     5.887
+    ]
+   ]
+  }
+ }
+}
