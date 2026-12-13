@@ -1,0 +1,7518 @@
+{
+ "id": "2026-12-15-classe-6e",
+ "pillar": "classe",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 6,
+ "style": {
+  "pattern": "grid",
+  "timer": "ring",
+  "reveal": "pop",
+  "card": "square",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Un quiz, et tu repars plus malin !",
+   "voice": "Content de te revoir sur YouQwiz ! Un quiz, et tu repars plus malin !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🔥 Garde ta série le plus longtemps possible",
+  "subscribe": {
+   "title": "Abonne-toi et active la cloche",
+   "sub": "pour être prévenu gratuitement du prochain quiz 🎁",
+   "voice": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !"
+  },
+  "levels": {
+   "facile": {
+    "card": "On s'échauffe 🔥",
+    "voice": "Niveau facile. On s'échauffe !"
+   },
+   "moyen": {
+    "card": "Attention aux pièges ⚠️",
+    "voice": "Niveau moyen. Attention, il y a des pièges."
+   },
+   "difficile": {
+    "card": "Accroche-toi 😰",
+    "voice": "Niveau difficile. Accroche-toi !"
+   },
+   "impossible": {
+    "card": "Même moi je sèche 😈",
+    "voice": "Niveau impossible. Même moi, je sèche sur certains."
+   }
+  },
+  "scoreVoice": "Compte tes points et écris ton score en commentaire : le meilleur score est félicité dès demain !",
+  "outro": {
+   "title": "À demain pour un nouveau quiz 👋",
+   "voice": "À demain pour un nouveau quiz. Pense à t'abonner !"
+  },
+  "packshot": {
+   "headline": "Défie tes proches sur youqwiz.com",
+   "sub": "le quiz du jour, en version interactive 🎮",
+   "cta": "👉 youqwiz.com",
+   "voice": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive."
+  },
+  "rule": "Programme de 6e, toutes matières 🎒 4 réponses, une seule bonne ⭐",
+  "ruleVoice": "Le programme de sixième, toutes matières confondues. Quatre réponses, une seule bonne : compte tes points !",
+  "nextQuizVoice": "Choisis ton prochain défi en cliquant sur une des deux vidéos !"
+ },
+ "title": "As-tu le NIVEAU 6e ? 🎒📚✏️ 31 questions, toutes les matières",
+ "question": "",
+ "intro": {
+  "hook": "As-tu le NIVEAU 6e ?",
+  "sub": "Compte tes points, niveau par niveau ⭐"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on un angle de 90° ?",
+    "choices": [
+     "Un angle obtus",
+     "Un angle droit",
+     "Un angle aigu",
+     "Un angle plat"
+    ],
+    "correct": 1
+   },
+   "answer": "Un angle droit",
+   "level": "facile",
+   "fact": "« Droit » vient du latin rectus : c'est aussi l'origine du mot rectangle.",
+   "subject": "Maths",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/0-q.mp3",
+     "sec": 7.853492,
+     "text": "Attention, question piège. Comment appelle-t-on un angle de 90° ?",
+     "words": [
+      [
+       "Attention,",
+       0.309,
+       0.453
+      ],
+      [
+       "question",
+       0.511,
+       0.981
+      ],
+      [
+       "piège.",
+       1.057,
+       1.585
+      ],
+      [
+       "Comment",
+       1.717,
+       2.642
+      ],
+      [
+       "appelle-t-on",
+       2.679,
+       3.094
+      ],
+      [
+       "un",
+       3.144,
+       3.245
+      ],
+      [
+       "angle",
+       3.295,
+       3.547
+      ],
+      [
+       "de",
+       3.673,
+       3.925
+      ],
+      [
+       "90°",
+       4,
+       4.906
+      ],
+      [
+       "?",
+       6.377,
+       7.849
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/0-a.mp3",
+     "sec": 2.189615,
+     "text": "Bravo si tu avais dit Un angle droit.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.427,
+       0.528
+      ],
+      [
+       "tu",
+       0.578,
+       0.679
+      ],
+      [
+       "avais",
+       0.729,
+       0.906
+      ],
+      [
+       "dit",
+       0.943,
+       1.057
+      ],
+      [
+       "Un",
+       1.208,
+       1.509
+      ],
+      [
+       "angle",
+       1.559,
+       1.811
+      ],
+      [
+       "droit.",
+       1.861,
+       2.189
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/0-f.mp3",
+     "sec": 6.122109,
+     "text": "Petit bonus : « Droit » vient du latin rectus : c'est aussi l'origine du mot rectangle.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.302,
+       0.679
+      ],
+      [
+       ":",
+       0.943,
+       1.208
+      ],
+      [
+       "«",
+       1.245,
+       1.283
+      ],
+      [
+       "Droit",
+       1.321,
+       1.66
+      ],
+      [
+       "»",
+       1.736,
+       1.811
+      ],
+      [
+       "vient",
+       1.861,
+       2.113
+      ],
+      [
+       "du",
+       2.139,
+       2.189
+      ],
+      [
+       "latin",
+       2.252,
+       2.566
+      ],
+      [
+       "rectus",
+       2.672,
+       3.396
+      ],
+      [
+       ":",
+       3.623,
+       3.849
+      ],
+      [
+       "c'est",
+       3.887,
+       4.075
+      ],
+      [
+       "aussi",
+       4.101,
+       4.226
+      ],
+      [
+       "l'origine",
+       4.264,
+       4.755
+      ],
+      [
+       "du",
+       4.805,
+       4.906
+      ],
+      [
+       "mot",
+       4.943,
+       5.057
+      ],
+      [
+       "rectangle.",
+       5.155,
+       6.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la moitié de 250 ?",
+    "choices": [
+     "120",
+     "150",
+     "115",
+     "125"
+    ],
+    "correct": 3
+   },
+   "answer": "125",
+   "level": "facile",
+   "fact": "Diviser par 2 revient à multiplier par 0,5 : c'est exactement le même calcul.",
+   "subject": "Maths",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/1-q.mp3",
+     "sec": 1.898526,
+     "text": "Quelle est la moitié de 250 ?",
+     "words": [
+      [
+       "Quelle",
+       0,
+       0.08
+      ],
+      [
+       "est",
+       0.099,
+       0.156
+      ],
+      [
+       "la",
+       0.181,
+       0.231
+      ],
+      [
+       "moitié",
+       0.281,
+       0.76
+      ],
+      [
+       "de",
+       0.81,
+       0.911
+      ],
+      [
+       "250",
+       0.986,
+       1.816
+      ],
+      [
+       "?",
+       1.854,
+       1.892
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/1-a.mp3",
+     "sec": 2.141542,
+     "text": "Eh oui : 125 !",
+     "words": [
+      [
+       "Eh",
+       0.077,
+       0.097
+      ],
+      [
+       "oui",
+       0.153,
+       0.323
+      ],
+      [
+       ":",
+       0.512,
+       0.7
+      ],
+      [
+       "125",
+       1.115,
+       1.531
+      ],
+      [
+       "!",
+       1.606,
+       1.682
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/1-f.mp3",
+     "sec": 7.56458,
+     "text": "Pour briller en société : Diviser par 2 revient à multiplier par 0,5 : c'est exactement le même calcul.",
+     "words": [
+      [
+       "Pour",
+       0.131,
+       0.151
+      ],
+      [
+       "briller",
+       0.226,
+       0.528
+      ],
+      [
+       "en",
+       0.578,
+       0.679
+      ],
+      [
+       "société",
+       0.736,
+       1.132
+      ],
+      [
+       ":",
+       1.396,
+       1.66
+      ],
+      [
+       "Diviser",
+       1.717,
+       2.113
+      ],
+      [
+       "par",
+       2.151,
+       2.264
+      ],
+      [
+       "2",
+       2.34,
+       2.566
+      ],
+      [
+       "revient",
+       2.679,
+       3.17
+      ],
+      [
+       "à",
+       3.245,
+       3.321
+      ],
+      [
+       "multiplier",
+       3.39,
+       4.075
+      ],
+      [
+       "par",
+       4.113,
+       4.226
+      ],
+      [
+       "0,5",
+       4.377,
+       5.283
+      ],
+      [
+       ":",
+       5.509,
+       5.736
+      ],
+      [
+       "c'est",
+       5.774,
+       5.962
+      ],
+      [
+       "exactement",
+       6.038,
+       6.642
+      ],
+      [
+       "le",
+       6.692,
+       6.792
+      ],
+      [
+       "même",
+       6.823,
+       6.943
+      ],
+      [
+       "calcul.",
+       7.008,
+       7.547
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quels sont les trois états de l'eau ?",
+    "choices": [
+     "Chaud, tiède, froid",
+     "Glace, neige, pluie",
+     "Doux, salé, pétillant",
+     "Solide, liquide, gazeux"
+    ],
+    "correct": 3
+   },
+   "answer": "Solide, liquide, gazeux",
+   "level": "facile",
+   "fact": "La vapeur d'eau est invisible : la « fumée » d'une casserole est faite de gouttelettes.",
+   "subject": "Sciences",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/2-q.mp3",
+     "sec": 4.008345,
+     "text": "Celle-ci est pour les experts. Quels sont les trois états de l'eau ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.142,
+       0.528
+      ],
+      [
+       "est",
+       0.604,
+       0.83
+      ],
+      [
+       "pour",
+       0.86,
+       0.981
+      ],
+      [
+       "les",
+       1.019,
+       1.132
+      ],
+      [
+       "experts.",
+       1.198,
+       1.736
+      ],
+      [
+       "Quels",
+       1.912,
+       2.491
+      ],
+      [
+       "sont",
+       2.536,
+       2.717
+      ],
+      [
+       "les",
+       2.755,
+       2.868
+      ],
+      [
+       "trois",
+       2.943,
+       3.321
+      ],
+      [
+       "états",
+       3.396,
+       3.623
+      ],
+      [
+       "de",
+       3.673,
+       3.774
+      ],
+      [
+       "l'eau",
+       3.811,
+       3.925
+      ],
+      [
+       "?",
+       3.962,
+       4
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/2-a.mp3",
+     "sec": 2.390771,
+     "text": "Eh oui : Solide, liquide, gazeux !",
+     "words": [
+      [
+       "Eh",
+       0.025,
+       0.035
+      ],
+      [
+       "oui",
+       0.092,
+       0.261
+      ],
+      [
+       ":",
+       0.412,
+       0.563
+      ],
+      [
+       "Solide,",
+       0.62,
+       1.167
+      ],
+      [
+       "liquide,",
+       1.242,
+       1.922
+      ],
+      [
+       "gazeux",
+       1.982,
+       2.299
+      ],
+      [
+       "!",
+       2.337,
+       2.375
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/2-f.mp3",
+     "sec": 6.158526,
+     "text": "Et pour la culture : La vapeur d'eau est invisible : la « fumée » d'une casserole est faite de gouttelettes.",
+     "words": [
+      [
+       "Et",
+       0.03,
+       0.039
+      ],
+      [
+       "pour",
+       0.069,
+       0.19
+      ],
+      [
+       "la",
+       0.215,
+       0.265
+      ],
+      [
+       "culture",
+       0.331,
+       0.793
+      ],
+      [
+       ":",
+       1.058,
+       1.322
+      ],
+      [
+       "La",
+       1.372,
+       1.473
+      ],
+      [
+       "vapeur",
+       1.518,
+       1.775
+      ],
+      [
+       "d'eau",
+       1.812,
+       2.001
+      ],
+      [
+       "est",
+       2.039,
+       2.152
+      ],
+      [
+       "invisible",
+       2.205,
+       2.68
+      ],
+      [
+       ":",
+       2.944,
+       3.209
+      ],
+      [
+       "la",
+       3.259,
+       3.359
+      ],
+      [
+       "«",
+       3.397,
+       3.435
+      ],
+      [
+       "fumée",
+       3.51,
+       3.812
+      ],
+      [
+       "»",
+       3.831,
+       3.85
+      ],
+      [
+       "d'une",
+       3.869,
+       3.963
+      ],
+      [
+       "casserole",
+       4.039,
+       4.567
+      ],
+      [
+       "est",
+       4.68,
+       5.02
+      ],
+      [
+       "faite",
+       5.07,
+       5.246
+      ],
+      [
+       "de",
+       5.296,
+       5.397
+      ],
+      [
+       "gouttelettes.",
+       5.435,
+       6.152
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelles sont les couleurs du drapeau français, dans l'ordre ?",
+    "choices": [
+     "Bleu, rouge, blanc",
+     "Blanc, bleu, rouge",
+     "Rouge, blanc, bleu",
+     "Bleu, blanc, rouge"
+    ],
+    "correct": 3
+   },
+   "answer": "Bleu, blanc, rouge",
+   "level": "facile",
+   "fact": "Le drapeau tricolore est né pendant la Révolution française.",
+   "subject": "EMC",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/3-q.mp3",
+     "sec": 5.247642,
+     "text": "Réfléchis bien avant de répondre. Quelles sont les couleurs du drapeau français, dans l'ordre ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.098,
+       0.501
+      ],
+      [
+       "bien",
+       0.531,
+       0.652
+      ],
+      [
+       "avant",
+       0.702,
+       0.954
+      ],
+      [
+       "de",
+       0.979,
+       1.029
+      ],
+      [
+       "répondre.",
+       1.083,
+       1.557
+      ],
+      [
+       "Quelles",
+       1.708,
+       2.161
+      ],
+      [
+       "sont",
+       2.206,
+       2.388
+      ],
+      [
+       "les",
+       2.425,
+       2.539
+      ],
+      [
+       "couleurs",
+       2.576,
+       2.991
+      ],
+      [
+       "du",
+       3.041,
+       3.142
+      ],
+      [
+       "drapeau",
+       3.18,
+       3.784
+      ],
+      [
+       "français,",
+       3.813,
+       4.35
+      ],
+      [
+       "dans",
+       4.41,
+       4.652
+      ],
+      [
+       "l'ordre",
+       4.689,
+       5.029
+      ],
+      [
+       "?",
+       5.067,
+       5.633
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/3-a.mp3",
+     "sec": 2.410499,
+     "text": "Bravo si tu avais dit Bleu, blanc, rouge.",
+     "words": [
+      [
+       "Bravo",
+       0.428,
+       0.515
+      ],
+      [
+       "si",
+       0.565,
+       0.666
+      ],
+      [
+       "tu",
+       0.716,
+       0.817
+      ],
+      [
+       "avais",
+       0.867,
+       1.119
+      ],
+      [
+       "dit",
+       1.157,
+       1.27
+      ],
+      [
+       "Bleu,",
+       1.327,
+       1.573
+      ],
+      [
+       "blanc,",
+       1.622,
+       1.949
+      ],
+      [
+       "rouge.",
+       2.013,
+       2.402
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/3-f.mp3",
+     "sec": 4.086689,
+     "text": "Tu savais ? Le drapeau tricolore est né pendant la Révolution française.",
+     "words": [
+      [
+       "Tu",
+       0.066,
+       0.074
+      ],
+      [
+       "savais",
+       0.131,
+       0.452
+      ],
+      [
+       "?",
+       0.603,
+       0.754
+      ],
+      [
+       "Le",
+       0.779,
+       0.829
+      ],
+      [
+       "drapeau",
+       0.904,
+       1.282
+      ],
+      [
+       "tricolore",
+       1.307,
+       1.81
+      ],
+      [
+       "est",
+       1.886,
+       2.112
+      ],
+      [
+       "né",
+       2.187,
+       2.338
+      ],
+      [
+       "pendant",
+       2.376,
+       2.64
+      ],
+      [
+       "la",
+       2.666,
+       2.716
+      ],
+      [
+       "Révolution",
+       2.791,
+       3.32
+      ],
+      [
+       "française.",
+       3.387,
+       4.074
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment dit-on « chien » en anglais ?",
+    "choices": [
+     "Cat",
+     "Duck",
+     "Dog",
+     "Horse"
+    ],
+    "correct": 2
+   },
+   "answer": "Dog",
+   "level": "facile",
+   "fact": "En anglais, un chien ne fait pas « ouaf » mais « woof ».",
+   "subject": "Anglais",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/4-q.mp3",
+     "sec": 1.963469,
+     "text": "Comment dit-on « chien » en anglais ?",
+     "words": [
+      [
+       "Comment",
+       0.177,
+       0.217
+      ],
+      [
+       "dit-on",
+       0.273,
+       0.594
+      ],
+      [
+       "«",
+       0.707,
+       0.82
+      ],
+      [
+       "chien",
+       0.87,
+       1.198
+      ],
+      [
+       "»",
+       1.311,
+       1.424
+      ],
+      [
+       "en",
+       1.474,
+       1.575
+      ],
+      [
+       "anglais",
+       1.613,
+       1.877
+      ],
+      [
+       "?",
+       1.915,
+       1.952
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/4-a.mp3",
+     "sec": 1.935873,
+     "text": "La bonne réponse, c'est Dog.",
+     "words": [
+      [
+       "La",
+       0.083,
+       0.184
+      ],
+      [
+       "bonne",
+       0.221,
+       0.41
+      ],
+      [
+       "réponse,",
+       0.476,
+       1.165
+      ],
+      [
+       "c'est",
+       1.203,
+       1.391
+      ],
+      [
+       "Dog.",
+       1.505,
+       1.92
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/4-f.mp3",
+     "sec": 4.812177,
+     "text": "Tu savais ? En anglais, un chien ne fait pas « ouaf » mais « woof ».",
+     "words": [
+      [
+       "Tu",
+       0.053,
+       0.061
+      ],
+      [
+       "savais",
+       0.118,
+       0.438
+      ],
+      [
+       "?",
+       0.627,
+       0.816
+      ],
+      [
+       "En",
+       0.866,
+       0.967
+      ],
+      [
+       "anglais,",
+       1.014,
+       1.571
+      ],
+      [
+       "un",
+       1.621,
+       1.721
+      ],
+      [
+       "chien",
+       1.797,
+       2.023
+      ],
+      [
+       "ne",
+       2.073,
+       2.174
+      ],
+      [
+       "fait",
+       2.204,
+       2.325
+      ],
+      [
+       "pas",
+       2.363,
+       2.476
+      ],
+      [
+       "«",
+       2.552,
+       2.627
+      ],
+      [
+       "ouaf",
+       2.653,
+       2.929
+      ],
+      [
+       "»",
+       3.118,
+       3.306
+      ],
+      [
+       "mais",
+       3.352,
+       3.533
+      ],
+      [
+       "«",
+       3.571,
+       3.608
+      ],
+      [
+       "woof",
+       3.658,
+       3.986
+      ],
+      [
+       "».",
+       4.011,
+       4.061
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans « Le chat dort », quel est le sujet ?",
+    "choices": [
+     "Le",
+     "Le chat",
+     "Chat dort",
+     "Dort"
+    ],
+    "correct": 1
+   },
+   "answer": "Le chat",
+   "level": "facile",
+   "fact": "Pour trouver le sujet, pose la question « qui est-ce qui ? » devant le verbe.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/5-q.mp3",
+     "sec": 2.345782,
+     "text": "Dans « Le chat dort », quel est le sujet ?",
+     "words": [
+      [
+       "Dans",
+       0.1,
+       0.221
+      ],
+      [
+       "«",
+       0.296,
+       0.372
+      ],
+      [
+       "Le",
+       0.422,
+       0.523
+      ],
+      [
+       "chat",
+       0.568,
+       0.749
+      ],
+      [
+       "dort",
+       0.84,
+       1.202
+      ],
+      [
+       "»,",
+       1.277,
+       1.428
+      ],
+      [
+       "quel",
+       1.459,
+       1.579
+      ],
+      [
+       "est",
+       1.598,
+       1.655
+      ],
+      [
+       "le",
+       1.705,
+       1.806
+      ],
+      [
+       "sujet",
+       1.881,
+       2.259
+      ],
+      [
+       "?",
+       2.296,
+       2.334
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/5-a.mp3",
+     "sec": 2.039819,
+     "text": "Bravo si tu avais dit Le chat.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.453,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "avais",
+       0.78,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "Le",
+       1.283,
+       1.585
+      ],
+      [
+       "chat.",
+       1.66,
+       2.038
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/5-f.mp3",
+     "sec": 6.884762,
+     "text": "Pour briller en société : Pour trouver le sujet, pose la question « qui est-ce qui ? » devant le verbe.",
+     "words": [
+      [
+       "Pour",
+       0.065,
+       0.075
+      ],
+      [
+       "briller",
+       0.125,
+       0.528
+      ],
+      [
+       "en",
+       0.554,
+       0.604
+      ],
+      [
+       "société",
+       0.67,
+       1.132
+      ],
+      [
+       ":",
+       1.472,
+       1.811
+      ],
+      [
+       "Pour",
+       1.857,
+       2.038
+      ],
+      [
+       "trouver",
+       2.075,
+       2.34
+      ],
+      [
+       "le",
+       2.39,
+       2.491
+      ],
+      [
+       "sujet,",
+       2.554,
+       3.17
+      ],
+      [
+       "pose",
+       3.23,
+       3.472
+      ],
+      [
+       "la",
+       3.497,
+       3.547
+      ],
+      [
+       "question",
+       3.606,
+       4.075
+      ],
+      [
+       "«",
+       4.226,
+       4.377
+      ],
+      [
+       "qui",
+       4.415,
+       4.528
+      ],
+      [
+       "est-ce",
+       4.547,
+       4.83
+      ],
+      [
+       "qui",
+       4.868,
+       4.981
+      ],
+      [
+       "?",
+       5.17,
+       5.358
+      ],
+      [
+       "»",
+       5.415,
+       5.472
+      ],
+      [
+       "devant",
+       5.488,
+       5.585
+      ],
+      [
+       "le",
+       5.61,
+       5.66
+      ],
+      [
+       "verbe.",
+       5.717,
+       6.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « un cheval » ?",
+    "choices": [
+     "Des chevals",
+     "Des chevaut",
+     "Des chevaux",
+     "Des chevaus"
+    ],
+    "correct": 2
+   },
+   "answer": "Des chevaux",
+   "level": "facile",
+   "fact": "La plupart des noms en -al font -aux, mais on dit des bals, des carnavals et des festivals.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/6-q.mp3",
+     "sec": 2.489819,
+     "text": "Quel est le pluriel de « un cheval » ?",
+     "words": [
+      [
+       "Quel",
+       0.047,
+       0.068
+      ],
+      [
+       "est",
+       0.105,
+       0.219
+      ],
+      [
+       "le",
+       0.269,
+       0.37
+      ],
+      [
+       "pluriel",
+       0.42,
+       0.973
+      ],
+      [
+       "de",
+       1.124,
+       1.426
+      ],
+      [
+       "«",
+       1.502,
+       1.577
+      ],
+      [
+       "un",
+       1.627,
+       1.728
+      ],
+      [
+       "cheval",
+       1.804,
+       2.407
+      ],
+      [
+       "»",
+       2.426,
+       2.445
+      ],
+      [
+       "?",
+       2.464,
+       2.483
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/6-a.mp3",
+     "sec": 2.042653,
+     "text": "Des chevaux, évidemment !",
+     "words": [
+      [
+       "Des",
+       0.034,
+       0.147
+      ],
+      [
+       "chevaux,",
+       0.241,
+       0.902
+      ],
+      [
+       "évidemment",
+       0.94,
+       1.506
+      ],
+      [
+       "!",
+       1.581,
+       1.657
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/6-f.mp3",
+     "sec": 7.835442,
+     "text": "Au passage, La plupart des noms en -al font -aux, mais on dit des bals, des carnavals et des festivals.",
+     "words": [
+      [
+       "Au",
+       0.042,
+       0.051
+      ],
+      [
+       "passage,",
+       0.108,
+       0.881
+      ],
+      [
+       "La",
+       0.931,
+       1.032
+      ],
+      [
+       "plupart",
+       1.082,
+       1.409
+      ],
+      [
+       "des",
+       1.466,
+       1.636
+      ],
+      [
+       "noms",
+       1.674,
+       1.938
+      ],
+      [
+       "en",
+       1.988,
+       2.089
+      ],
+      [
+       "-al",
+       2.202,
+       2.617
+      ],
+      [
+       "font",
+       2.738,
+       3.221
+      ],
+      [
+       "-aux,",
+       3.409,
+       3.749
+      ],
+      [
+       "mais",
+       3.87,
+       4.353
+      ],
+      [
+       "on",
+       4.403,
+       4.504
+      ],
+      [
+       "dit",
+       4.56,
+       4.73
+      ],
+      [
+       "des",
+       4.787,
+       4.957
+      ],
+      [
+       "bals,",
+       5.032,
+       5.711
+      ],
+      [
+       "des",
+       5.73,
+       5.787
+      ],
+      [
+       "carnavals",
+       5.843,
+       6.466
+      ],
+      [
+       "et",
+       6.642,
+       6.994
+      ],
+      [
+       "des",
+       7.013,
+       7.07
+      ],
+      [
+       "festivals.",
+       7.138,
+       7.824
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien font 7 × 8 ?",
+    "choices": [
+     "63",
+     "56",
+     "54",
+     "48"
+    ],
+    "correct": 1
+   },
+   "answer": "56",
+   "level": "facile",
+   "fact": "Astuce : 5, 6, 7, 8. Les chiffres se suivent, donc 56 = 7 × 8. Impossible de l'oublier !",
+   "subject": "Maths",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/7-q.mp3",
+     "sec": 2.020907,
+     "text": "Combien font 7 × 8 ?",
+     "words": [
+      [
+       "Combien",
+       0.172,
+       0.434
+      ],
+      [
+       "font",
+       0.555,
+       1.038
+      ],
+      [
+       "7",
+       1.113,
+       1.34
+      ],
+      [
+       "×",
+       1.453,
+       1.566
+      ],
+      [
+       "8",
+       1.755,
+       1.943
+      ],
+      [
+       "?",
+       1.981,
+       2.019
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/7-a.mp3",
+     "sec": 1.980317,
+     "text": "Bravo si tu avais dit 56.",
+     "words": [
+      [
+       "Bravo",
+       0.375,
+       0.453
+      ],
+      [
+       "si",
+       0.528,
+       0.679
+      ],
+      [
+       "tu",
+       0.705,
+       0.755
+      ],
+      [
+       "avais",
+       0.805,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "56.",
+       1.208,
+       1.962
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/7-f.mp3",
+     "sec": 11.466485,
+     "text": "Détail amusant : Astuce : 5, 6, 7, 8. Les chiffres se suivent, donc 56 = 7 × 8. Impossible de l'oublier !",
+     "words": [
+      [
+       "Détail",
+       0.168,
+       0.357
+      ],
+      [
+       "amusant",
+       0.407,
+       0.734
+      ],
+      [
+       ":",
+       0.923,
+       1.111
+      ],
+      [
+       "Astuce",
+       1.187,
+       1.64
+      ],
+      [
+       ":",
+       1.866,
+       2.093
+      ],
+      [
+       "5,",
+       2.168,
+       2.847
+      ],
+      [
+       "6,",
+       2.923,
+       3.527
+      ],
+      [
+       "7,",
+       3.753,
+       4.432
+      ],
+      [
+       "8.",
+       4.508,
+       4.96
+      ],
+      [
+       "Les",
+       5.111,
+       5.564
+      ],
+      [
+       "chiffres",
+       5.614,
+       5.942
+      ],
+      [
+       "se",
+       6.017,
+       6.168
+      ],
+      [
+       "suivent,",
+       6.213,
+       6.847
+      ],
+      [
+       "donc",
+       6.908,
+       7.149
+      ],
+      [
+       "56",
+       7.338,
+       8.206
+      ],
+      [
+       "=",
+       8.508,
+       8.81
+      ],
+      [
+       "7",
+       9.111,
+       9.262
+      ],
+      [
+       "×",
+       9.338,
+       9.413
+      ],
+      [
+       "8.",
+       9.489,
+       10.281
+      ],
+      [
+       "Impossible",
+       10.333,
+       10.847
+      ],
+      [
+       "de",
+       10.873,
+       10.923
+      ],
+      [
+       "l'oublier",
+       10.96,
+       11.376
+      ],
+      [
+       "!",
+       11.413,
+       11.451
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la capitale du Royaume-Uni ?",
+    "choices": [
+     "Londres",
+     "Édimbourg",
+     "Dublin",
+     "New York"
+    ],
+    "correct": 0
+   },
+   "answer": "Londres",
+   "level": "facile",
+   "fact": "Londres est traversée par la Tamise, « the Thames » en anglais.",
+   "subject": "Anglais",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/8-q.mp3",
+     "sec": 1.764943,
+     "text": "Quelle est la capitale du Royaume-Uni ?",
+     "words": [
+      [
+       "Quelle",
+       0.01,
+       0.096
+      ],
+      [
+       "est",
+       0.115,
+       0.171
+      ],
+      [
+       "la",
+       0.197,
+       0.247
+      ],
+      [
+       "capitale",
+       0.322,
+       0.775
+      ],
+      [
+       "du",
+       0.825,
+       0.926
+      ],
+      [
+       "Royaume-Uni",
+       1.002,
+       1.605
+      ],
+      [
+       "?",
+       1.681,
+       1.756
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/8-a.mp3",
+     "sec": 1.661905,
+     "text": "Bravo si tu avais dit Londres.",
+     "words": [
+      [
+       "Bravo",
+       0.436,
+       0.524
+      ],
+      [
+       "si",
+       0.574,
+       0.675
+      ],
+      [
+       "tu",
+       0.725,
+       0.826
+      ],
+      [
+       "avais",
+       0.852,
+       0.977
+      ],
+      [
+       "dit",
+       1.015,
+       1.128
+      ],
+      [
+       "Londres.",
+       1.188,
+       1.656
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/8-f.mp3",
+     "sec": 6.332381,
+     "text": "Pour briller en société : Londres est traversée par la Tamise, « the Thames » en anglais.",
+     "words": [
+      [
+       "Pour",
+       0.131,
+       0.151
+      ],
+      [
+       "briller",
+       0.201,
+       0.528
+      ],
+      [
+       "en",
+       0.554,
+       0.604
+      ],
+      [
+       "société",
+       0.679,
+       1.208
+      ],
+      [
+       ":",
+       1.472,
+       1.736
+      ],
+      [
+       "Londres",
+       1.796,
+       2.189
+      ],
+      [
+       "est",
+       2.264,
+       2.491
+      ],
+      [
+       "traversée",
+       2.538,
+       3.019
+      ],
+      [
+       "par",
+       3.038,
+       3.094
+      ],
+      [
+       "la",
+       3.144,
+       3.245
+      ],
+      [
+       "Tamise,",
+       3.302,
+       3.849
+      ],
+      [
+       "«",
+       4.038,
+       4.226
+      ],
+      [
+       "the",
+       4.264,
+       4.377
+      ],
+      [
+       "Thames",
+       4.463,
+       4.981
+      ],
+      [
+       "»",
+       5.094,
+       5.208
+      ],
+      [
+       "en",
+       5.233,
+       5.283
+      ],
+      [
+       "anglais.",
+       5.33,
+       5.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment s'appelle l'attraction exercée par la Terre sur les objets ?",
+    "choices": [
+     "La pression",
+     "Le frottement",
+     "Le magnétisme",
+     "La gravité"
+    ],
+    "correct": 3
+   },
+   "answer": "La gravité",
+   "level": "moyen",
+   "fact": "Sur la Lune, la gravité est six fois plus faible : tu sauterais bien plus haut.",
+   "subject": "Sciences",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/9-q.mp3",
+     "sec": 3.707415,
+     "text": "Comment s'appelle l'attraction exercée par la Terre sur les objets ?",
+     "words": [
+      [
+       "Comment",
+       0.249,
+       0.302
+      ],
+      [
+       "s'appelle",
+       0.34,
+       0.755
+      ],
+      [
+       "l'attraction",
+       0.792,
+       1.434
+      ],
+      [
+       "exercée",
+       1.535,
+       2.189
+      ],
+      [
+       "par",
+       2.208,
+       2.264
+      ],
+      [
+       "la",
+       2.314,
+       2.415
+      ],
+      [
+       "Terre",
+       2.491,
+       2.868
+      ],
+      [
+       "sur",
+       2.925,
+       3.094
+      ],
+      [
+       "les",
+       3.113,
+       3.17
+      ],
+      [
+       "objets",
+       3.245,
+       3.547
+      ],
+      [
+       "?",
+       3.623,
+       3.698
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/9-a.mp3",
+     "sec": 1.775782,
+     "text": "La gravité, évidemment !",
+     "words": [
+      [
+       "La",
+       0.086,
+       0.106
+      ],
+      [
+       "gravité,",
+       0.166,
+       0.785
+      ],
+      [
+       "évidemment",
+       0.86,
+       1.313
+      ],
+      [
+       "!",
+       1.54,
+       1.766
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/9-f.mp3",
+     "sec": 5.371474,
+     "text": "Petit bonus : Sur la Lune, la gravité est six fois plus faible : tu sauterais bien plus haut.",
+     "words": [
+      [
+       "Petit",
+       0.116,
+       0.147
+      ],
+      [
+       "bonus",
+       0.222,
+       0.6
+      ],
+      [
+       ":",
+       0.75,
+       0.901
+      ],
+      [
+       "Sur",
+       0.939,
+       1.052
+      ],
+      [
+       "la",
+       1.102,
+       1.203
+      ],
+      [
+       "Lune,",
+       1.241,
+       1.656
+      ],
+      [
+       "la",
+       1.706,
+       1.807
+      ],
+      [
+       "gravité",
+       1.852,
+       2.335
+      ],
+      [
+       "est",
+       2.373,
+       2.486
+      ],
+      [
+       "six",
+       2.543,
+       2.713
+      ],
+      [
+       "fois",
+       2.758,
+       2.939
+      ],
+      [
+       "plus",
+       2.969,
+       3.09
+      ],
+      [
+       "faible",
+       3.14,
+       3.392
+      ],
+      [
+       ":",
+       3.581,
+       3.769
+      ],
+      [
+       "tu",
+       3.819,
+       3.92
+      ],
+      [
+       "sauterais",
+       3.97,
+       4.449
+      ],
+      [
+       "bien",
+       4.524,
+       4.826
+      ],
+      [
+       "plus",
+       4.886,
+       5.128
+      ],
+      [
+       "haut.",
+       5.158,
+       5.354
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on une très grande ville qui concentre les pouvoirs ?",
+    "choices": [
+     "Une oasis",
+     "Un littoral",
+     "Un hameau",
+     "Une métropole"
+    ],
+    "correct": 3
+   },
+   "answer": "Une métropole",
+   "level": "moyen",
+   "fact": "Métropole vient du grec mêtêr, la mère, et polis, la ville : c'est la « ville-mère ».",
+   "subject": "Géographie",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/10-q.mp3",
+     "sec": 5.087891,
+     "text": "Nouvelle question. Comment appelle-t-on une très grande ville qui concentre les pouvoirs ?",
+     "words": [
+      [
+       "Nouvelle",
+       0.04,
+       0.305
+      ],
+      [
+       "question.",
+       0.346,
+       0.757
+      ],
+      [
+       "Comment",
+       0.842,
+       1.437
+      ],
+      [
+       "appelle-t-on",
+       1.474,
+       1.965
+      ],
+      [
+       "une",
+       2.059,
+       2.342
+      ],
+      [
+       "très",
+       2.373,
+       2.493
+      ],
+      [
+       "grande",
+       2.537,
+       2.795
+      ],
+      [
+       "ville",
+       2.858,
+       3.173
+      ],
+      [
+       "qui",
+       3.248,
+       3.474
+      ],
+      [
+       "concentre",
+       3.54,
+       4.078
+      ],
+      [
+       "les",
+       4.116,
+       4.229
+      ],
+      [
+       "pouvoirs",
+       4.267,
+       4.833
+      ],
+      [
+       "?",
+       5.927,
+       7.022
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/10-a.mp3",
+     "sec": 1.681406,
+     "text": "Une métropole, évidemment !",
+     "words": [
+      [
+       "Une",
+       0.071,
+       0.094
+      ],
+      [
+       "métropole,",
+       0.151,
+       0.924
+      ],
+      [
+       "évidemment",
+       1.037,
+       1.603
+      ],
+      [
+       "!",
+       1.641,
+       1.679
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/10-f.mp3",
+     "sec": 6.9778,
+     "text": "Au passage, Métropole vient du grec mêtêr, la mère, et polis, la ville : c'est la « ville-mère ».",
+     "words": [
+      [
+       "Au",
+       0.024,
+       0.034
+      ],
+      [
+       "passage,",
+       0.091,
+       0.789
+      ],
+      [
+       "Métropole",
+       0.845,
+       1.317
+      ],
+      [
+       "vient",
+       1.355,
+       1.543
+      ],
+      [
+       "du",
+       1.593,
+       1.693
+      ],
+      [
+       "grec",
+       1.694,
+       1.921
+      ],
+      [
+       "mêtêr,",
+       2.034,
+       2.826
+      ],
+      [
+       "la",
+       2.852,
+       2.902
+      ],
+      [
+       "mère,",
+       2.977,
+       3.468
+      ],
+      [
+       "et",
+       3.506,
+       3.581
+      ],
+      [
+       "polis,",
+       3.669,
+       4.336
+      ],
+      [
+       "la",
+       4.361,
+       4.411
+      ],
+      [
+       "ville",
+       4.475,
+       4.789
+      ],
+      [
+       ":",
+       5.015,
+       5.242
+      ],
+      [
+       "c'est",
+       5.279,
+       5.392
+      ],
+      [
+       "la",
+       5.442,
+       5.543
+      ],
+      [
+       "«",
+       5.694,
+       5.845
+      ],
+      [
+       "ville-mère",
+       5.883,
+       6.525
+      ],
+      [
+       "».",
+       6.55,
+       6.977
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "À quel temps est conjugué « je finirai » ?",
+    "choices": [
+     "Le futur simple",
+     "L'imparfait",
+     "Le passé simple",
+     "Le conditionnel présent"
+    ],
+    "correct": 0
+   },
+   "answer": "Le futur simple",
+   "level": "moyen",
+   "fact": "Au futur, « je finirai » se termine par -ai ; avec -ais, ce serait le conditionnel.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/11-q.mp3",
+     "sec": 2.442063,
+     "text": "À quel temps est conjugué « je finirai » ?",
+     "words": [
+      [
+       "À",
+       0.013,
+       0.02
+      ],
+      [
+       "quel",
+       0.066,
+       0.247
+      ],
+      [
+       "temps",
+       0.297,
+       0.549
+      ],
+      [
+       "est",
+       0.586,
+       0.7
+      ],
+      [
+       "conjugué",
+       0.745,
+       1.228
+      ],
+      [
+       "«",
+       1.454,
+       1.681
+      ],
+      [
+       "je",
+       1.731,
+       1.832
+      ],
+      [
+       "finirai",
+       1.888,
+       2.36
+      ],
+      [
+       "»",
+       2.379,
+       2.398
+      ],
+      [
+       "?",
+       2.417,
+       2.435
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/11-a.mp3",
+     "sec": 2.189864,
+     "text": "C'était Le futur simple.",
+     "words": [
+      [
+       "C'était",
+       0.113,
+       0.604
+      ],
+      [
+       "Le",
+       0.755,
+       1.057
+      ],
+      [
+       "futur",
+       1.151,
+       1.509
+      ],
+      [
+       "simple.",
+       1.585,
+       2.189
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/11-f.mp3",
+     "sec": 8.154286,
+     "text": "Au passage, Au futur, « je finirai » se termine par -ai ; avec -ais, ce serait le conditionnel.",
+     "words": [
+      [
+       "Au",
+       0.067,
+       0.075
+      ],
+      [
+       "passage,",
+       0.132,
+       0.604
+      ],
+      [
+       "Au",
+       0.654,
+       0.755
+      ],
+      [
+       "futur,",
+       0.811,
+       1.283
+      ],
+      [
+       "«",
+       1.472,
+       1.66
+      ],
+      [
+       "je",
+       1.71,
+       1.811
+      ],
+      [
+       "finirai",
+       1.906,
+       2.566
+      ],
+      [
+       "»",
+       2.642,
+       2.717
+      ],
+      [
+       "se",
+       2.767,
+       2.868
+      ],
+      [
+       "termine",
+       2.913,
+       3.245
+      ],
+      [
+       "par",
+       3.302,
+       3.472
+      ],
+      [
+       "-ai",
+       3.66,
+       4.226
+      ],
+      [
+       ";",
+       4.528,
+       4.83
+      ],
+      [
+       "avec",
+       4.906,
+       5.208
+      ],
+      [
+       "-ais,",
+       5.321,
+       6.113
+      ],
+      [
+       "ce",
+       6.239,
+       6.491
+      ],
+      [
+       "serait",
+       6.534,
+       6.792
+      ],
+      [
+       "le",
+       6.842,
+       6.943
+      ],
+      [
+       "conditionnel.",
+       7.019,
+       8.151
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le participe passé du verbe « prendre » ?",
+    "choices": [
+     "Prenu",
+     "Prendu",
+     "Prit",
+     "Pris"
+    ],
+    "correct": 3
+   },
+   "answer": "Pris",
+   "level": "moyen",
+   "fact": "« Il prit » existe, mais c'est du passé simple : au participe passé, on écrit « pris ».",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/12-q.mp3",
+     "sec": 2.715646,
+     "text": "Quel est le participe passé du verbe « prendre » ?",
+     "words": [
+      [
+       "Quel",
+       0.101,
+       0.143
+      ],
+      [
+       "est",
+       0.162,
+       0.218
+      ],
+      [
+       "le",
+       0.268,
+       0.369
+      ],
+      [
+       "participe",
+       0.423,
+       0.898
+      ],
+      [
+       "passé",
+       0.961,
+       1.275
+      ],
+      [
+       "du",
+       1.325,
+       1.426
+      ],
+      [
+       "verbe",
+       1.483,
+       1.728
+      ],
+      [
+       "«",
+       1.879,
+       2.03
+      ],
+      [
+       "prendre",
+       2.105,
+       2.634
+      ],
+      [
+       "»",
+       2.652,
+       2.671
+      ],
+      [
+       "?",
+       2.69,
+       2.709
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/12-a.mp3",
+     "sec": 1.657596,
+     "text": "Pris, évidemment !",
+     "words": [
+      [
+       "Pris,",
+       0.131,
+       0.377
+      ],
+      [
+       "évidemment",
+       0.491,
+       0.981
+      ],
+      [
+       "!",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/12-f.mp3",
+     "sec": 6.574218,
+     "text": "Au passage, « Il prit » existe, mais c'est du passé simple : au participe passé, on écrit « pris ».",
+     "words": [
+      [
+       "Au",
+       0.067,
+       0.075
+      ],
+      [
+       "passage,",
+       0.123,
+       0.528
+      ],
+      [
+       "«",
+       0.679,
+       0.83
+      ],
+      [
+       "Il",
+       0.88,
+       0.981
+      ],
+      [
+       "prit",
+       1.057,
+       1.358
+      ],
+      [
+       "»",
+       1.472,
+       1.585
+      ],
+      [
+       "existe,",
+       1.671,
+       2.642
+      ],
+      [
+       "mais",
+       2.672,
+       2.792
+      ],
+      [
+       "c'est",
+       2.811,
+       2.868
+      ],
+      [
+       "du",
+       2.918,
+       3.019
+      ],
+      [
+       "passé",
+       3.069,
+       3.321
+      ],
+      [
+       "simple",
+       3.375,
+       3.698
+      ],
+      [
+       ":",
+       3.962,
+       4.226
+      ],
+      [
+       "au",
+       4.252,
+       4.302
+      ],
+      [
+       "participe",
+       4.356,
+       4.755
+      ],
+      [
+       "passé,",
+       4.818,
+       5.358
+      ],
+      [
+       "on",
+       5.384,
+       5.434
+      ],
+      [
+       "écrit",
+       5.497,
+       5.811
+      ],
+      [
+       "«",
+       6,
+       6.189
+      ],
+      [
+       "pris",
+       6.234,
+       6.415
+      ],
+      [
+       "».",
+       6.465,
+       6.566
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel jour de la semaine est « Wednesday » ?",
+    "choices": [
+     "Jeudi",
+     "Mardi",
+     "Mercredi",
+     "Vendredi"
+    ],
+    "correct": 2
+   },
+   "answer": "Mercredi",
+   "level": "moyen",
+   "fact": "Wednesday signifie « jour de Woden », un dieu des anciens peuples germaniques.",
+   "subject": "Anglais",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/13-q.mp3",
+     "sec": 2.024807,
+     "text": "Quel jour de la semaine est « Wednesday » ?",
+     "words": [
+      [
+       "Quel",
+       0.079,
+       0.129
+      ],
+      [
+       "jour",
+       0.175,
+       0.356
+      ],
+      [
+       "de",
+       0.406,
+       0.507
+      ],
+      [
+       "la",
+       0.532,
+       0.582
+      ],
+      [
+       "semaine",
+       0.629,
+       0.96
+      ],
+      [
+       "est",
+       1.035,
+       1.261
+      ],
+      [
+       "«",
+       1.337,
+       1.412
+      ],
+      [
+       "Wednesday",
+       1.458,
+       1.865
+      ],
+      [
+       "»",
+       1.903,
+       1.941
+      ],
+      [
+       "?",
+       1.978,
+       2.016
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/13-a.mp3",
+     "sec": 1.466825,
+     "text": "Eh oui : Mercredi !",
+     "words": [
+      [
+       "Eh",
+       0.068,
+       0.098
+      ],
+      [
+       "oui",
+       0.173,
+       0.4
+      ],
+      [
+       ":",
+       0.513,
+       0.626
+      ],
+      [
+       "Mercredi",
+       0.702,
+       1.305
+      ],
+      [
+       "!",
+       1.381,
+       1.456
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/13-f.mp3",
+     "sec": 6.422109,
+     "text": "Petit bonus : Wednesday signifie « jour de Woden », un dieu des anciens peuples germaniques.",
+     "words": [
+      [
+       "Petit",
+       0.264,
+       0.302
+      ],
+      [
+       "bonus",
+       0.377,
+       0.755
+      ],
+      [
+       ":",
+       0.943,
+       1.132
+      ],
+      [
+       "Wednesday",
+       1.177,
+       1.585
+      ],
+      [
+       "signifie",
+       1.645,
+       2.189
+      ],
+      [
+       "«",
+       2.377,
+       2.566
+      ],
+      [
+       "jour",
+       2.626,
+       2.868
+      ],
+      [
+       "de",
+       2.943,
+       3.094
+      ],
+      [
+       "Woden",
+       3.208,
+       3.774
+      ],
+      [
+       "»,",
+       3.925,
+       4.226
+      ],
+      [
+       "un",
+       4.276,
+       4.377
+      ],
+      [
+       "dieu",
+       4.434,
+       4.679
+      ],
+      [
+       "des",
+       4.755,
+       4.981
+      ],
+      [
+       "anciens",
+       5.057,
+       5.358
+      ],
+      [
+       "peuples",
+       5.408,
+       5.66
+      ],
+      [
+       "germaniques.",
+       5.714,
+       6.415
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on des mots qui se prononcent de la même façon ?",
+    "choices": [
+     "Des antonymes",
+     "Des synonymes",
+     "Des homophones",
+     "Des adverbes"
+    ],
+    "correct": 2
+   },
+   "answer": "Des homophones",
+   "level": "moyen",
+   "fact": "Vert, verre, ver, vers et vair : cinq homophones célèbres de la langue française.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/14-q.mp3",
+     "sec": 6.346576,
+     "text": "Réfléchis bien avant de répondre. Comment appelle-t-on des mots qui se prononcent de la même façon ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.261,
+       0.604
+      ],
+      [
+       "bien",
+       0.679,
+       0.981
+      ],
+      [
+       "avant",
+       1.044,
+       1.358
+      ],
+      [
+       "de",
+       1.408,
+       1.509
+      ],
+      [
+       "répondre.",
+       1.563,
+       2.566
+      ],
+      [
+       "Comment",
+       2.632,
+       3.094
+      ],
+      [
+       "appelle-t-on",
+       3.132,
+       3.623
+      ],
+      [
+       "des",
+       3.679,
+       3.849
+      ],
+      [
+       "mots",
+       3.925,
+       4.226
+      ],
+      [
+       "qui",
+       4.264,
+       4.377
+      ],
+      [
+       "se",
+       4.427,
+       4.528
+      ],
+      [
+       "prononcent",
+       4.589,
+       5.132
+      ],
+      [
+       "de",
+       5.158,
+       5.208
+      ],
+      [
+       "la",
+       5.283,
+       5.434
+      ],
+      [
+       "même",
+       5.479,
+       5.66
+      ],
+      [
+       "façon",
+       5.748,
+       6.189
+      ],
+      [
+       "?",
+       6.264,
+       6.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/14-a.mp3",
+     "sec": 3.019932,
+     "text": "La bonne réponse, c'est Des homophones.",
+     "words": [
+      [
+       "La",
+       0.134,
+       0.146
+      ],
+      [
+       "bonne",
+       0.184,
+       0.373
+      ],
+      [
+       "réponse,",
+       0.439,
+       1.203
+      ],
+      [
+       "c'est",
+       1.241,
+       1.505
+      ],
+      [
+       "Des",
+       1.656,
+       2.109
+      ],
+      [
+       "homophones.",
+       2.165,
+       3.014
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/14-f.mp3",
+     "sec": 8.309433,
+     "text": "Détail amusant : Vert, verre, ver, vers et vair : cinq homophones célèbres de la langue française.",
+     "words": [
+      [
+       "Détail",
+       0.183,
+       0.297
+      ],
+      [
+       "amusant",
+       0.347,
+       0.749
+      ],
+      [
+       ":",
+       0.938,
+       1.127
+      ],
+      [
+       "Vert,",
+       1.217,
+       1.882
+      ],
+      [
+       "verre,",
+       1.957,
+       2.712
+      ],
+      [
+       "ver,",
+       2.787,
+       3.165
+      ],
+      [
+       "vers",
+       3.346,
+       4.07
+      ],
+      [
+       "et",
+       4.171,
+       4.372
+      ],
+      [
+       "vair",
+       4.448,
+       4.9
+      ],
+      [
+       ":",
+       5.089,
+       5.278
+      ],
+      [
+       "cinq",
+       5.391,
+       5.731
+      ],
+      [
+       "homophones",
+       5.806,
+       6.485
+      ],
+      [
+       "célèbres",
+       6.523,
+       7.089
+      ],
+      [
+       "de",
+       7.115,
+       7.165
+      ],
+      [
+       "la",
+       7.19,
+       7.24
+      ],
+      [
+       "langue",
+       7.272,
+       7.466
+      ],
+      [
+       "française.",
+       7.542,
+       8.297
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment s'appelle l'écriture des anciens Égyptiens ?",
+    "choices": [
+     "L'alphabet latin",
+     "Le cunéiforme",
+     "Les runes",
+     "Les hiéroglyphes"
+    ],
+    "correct": 3
+   },
+   "answer": "Les hiéroglyphes",
+   "level": "moyen",
+   "fact": "Champollion a déchiffré les hiéroglyphes en 1822 grâce à la pierre de Rosette.",
+   "subject": "Histoire",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/15-q.mp3",
+     "sec": 2.547007,
+     "text": "Comment s'appelle l'écriture des anciens Égyptiens ?",
+     "words": [
+      [
+       "Comment",
+       0.162,
+       0.201
+      ],
+      [
+       "s'appelle",
+       0.277,
+       0.654
+      ],
+      [
+       "l'écriture",
+       0.692,
+       1.334
+      ],
+      [
+       "des",
+       1.371,
+       1.485
+      ],
+      [
+       "anciens",
+       1.56,
+       1.862
+      ],
+      [
+       "Égyptiens",
+       1.937,
+       2.466
+      ],
+      [
+       "?",
+       2.503,
+       2.541
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/15-a.mp3",
+     "sec": 2.66,
+     "text": "Bravo si tu avais dit Les hiéroglyphes.",
+     "words": [
+      [
+       "Bravo",
+       0.503,
+       0.604
+      ],
+      [
+       "si",
+       0.679,
+       0.83
+      ],
+      [
+       "tu",
+       0.88,
+       0.981
+      ],
+      [
+       "avais",
+       1.007,
+       1.208
+      ],
+      [
+       "dit",
+       1.245,
+       1.358
+      ],
+      [
+       "Les",
+       1.472,
+       1.811
+      ],
+      [
+       "hiéroglyphes.",
+       1.861,
+       2.642
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/15-f.mp3",
+     "sec": 5.749342,
+     "text": "Tu savais ? Champollion a déchiffré les hiéroglyphes en 1822 grâce à la pierre de Rosette.",
+     "words": [
+      [
+       "Tu",
+       0.067,
+       0.075
+      ],
+      [
+       "savais",
+       0.132,
+       0.377
+      ],
+      [
+       "?",
+       0.604,
+       0.83
+      ],
+      [
+       "Champollion",
+       0.88,
+       1.434
+      ],
+      [
+       "a",
+       1.509,
+       1.585
+      ],
+      [
+       "déchiffré",
+       1.635,
+       2.113
+      ],
+      [
+       "les",
+       2.132,
+       2.189
+      ],
+      [
+       "hiéroglyphes",
+       2.239,
+       2.792
+      ],
+      [
+       "en",
+       2.842,
+       2.943
+      ],
+      [
+       "1822",
+       3.321,
+       3.849
+      ],
+      [
+       "grâce",
+       3.95,
+       4.453
+      ],
+      [
+       "à",
+       4.491,
+       4.528
+      ],
+      [
+       "la",
+       4.554,
+       4.604
+      ],
+      [
+       "pierre",
+       4.664,
+       4.981
+      ],
+      [
+       "de",
+       5.007,
+       5.057
+      ],
+      [
+       "Rosette.",
+       5.113,
+       5.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel mot complète : « Ils … mangé toute la tarte » ?",
+    "choices": [
+     "ont",
+     "sont",
+     "son",
+     "on"
+    ],
+    "correct": 0
+   },
+   "answer": "ont",
+   "level": "moyen",
+   "fact": "Astuce : si tu peux remplacer par « avaient », c'est le verbe avoir, donc « ont ».",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/16-q.mp3",
+     "sec": 4.598617,
+     "text": "Quel mot complète : « Ils … mangé toute la tarte » ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "mot",
+       0.226,
+       0.453
+      ],
+      [
+       "complète",
+       0.516,
+       1.132
+      ],
+      [
+       ":",
+       1.396,
+       1.66
+      ],
+      [
+       "«",
+       1.755,
+       1.849
+      ],
+      [
+       "Ils",
+       1.896,
+       2.038
+      ],
+      [
+       "…",
+       2.415,
+       2.792
+      ],
+      [
+       "mangé",
+       2.868,
+       3.321
+      ],
+      [
+       "toute",
+       3.384,
+       3.698
+      ],
+      [
+       "la",
+       3.724,
+       3.774
+      ],
+      [
+       "tarte",
+       3.887,
+       4.377
+      ],
+      [
+       "»",
+       4.887,
+       5.396
+      ],
+      [
+       "?",
+       5.906,
+       6.415
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/16-a.mp3",
+     "sec": 1.813855,
+     "text": "Bravo si tu avais dit ont.",
+     "words": [
+      [
+       "Bravo",
+       0.349,
+       0.444
+      ],
+      [
+       "si",
+       0.519,
+       0.67
+      ],
+      [
+       "tu",
+       0.72,
+       0.821
+      ],
+      [
+       "avais",
+       0.847,
+       1.048
+      ],
+      [
+       "dit",
+       1.085,
+       1.198
+      ],
+      [
+       "ont.",
+       1.312,
+       1.802
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/16-f.mp3",
+     "sec": 5.768277,
+     "text": "Au passage, Astuce : si tu peux remplacer par « avaient », c'est le verbe avoir, donc « ont ».",
+     "words": [
+      [
+       "Au",
+       0.002,
+       0.01
+      ],
+      [
+       "passage,",
+       0.058,
+       0.463
+      ],
+      [
+       "Astuce",
+       0.52,
+       0.991
+      ],
+      [
+       ":",
+       1.18,
+       1.369
+      ],
+      [
+       "si",
+       1.394,
+       1.444
+      ],
+      [
+       "tu",
+       1.494,
+       1.595
+      ],
+      [
+       "peux",
+       1.625,
+       1.746
+      ],
+      [
+       "remplacer",
+       1.784,
+       2.35
+      ],
+      [
+       "par",
+       2.388,
+       2.501
+      ],
+      [
+       "«",
+       2.614,
+       2.727
+      ],
+      [
+       "avaient",
+       2.784,
+       3.029
+      ],
+      [
+       "»,",
+       3.18,
+       3.482
+      ],
+      [
+       "c'est",
+       3.501,
+       3.558
+      ],
+      [
+       "le",
+       3.583,
+       3.633
+      ],
+      [
+       "verbe",
+       3.671,
+       3.859
+      ],
+      [
+       "avoir,",
+       3.947,
+       4.69
+      ],
+      [
+       "donc",
+       4.765,
+       5.067
+      ],
+      [
+       "«",
+       5.256,
+       5.444
+      ],
+      [
+       "ont",
+       5.482,
+       5.595
+      ],
+      [
+       "».",
+       5.998,
+       6.803
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans un circuit électrique, quel composant ouvre ou ferme le circuit ?",
+    "choices": [
+     "Le fil",
+     "La lampe",
+     "La pile",
+     "L'interrupteur"
+    ],
+    "correct": 3
+   },
+   "answer": "L'interrupteur",
+   "level": "moyen",
+   "fact": "Circuit fermé, le courant passe et la lampe brille ; circuit ouvert, elle s'éteint.",
+   "subject": "Sciences",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/17-q.mp3",
+     "sec": 4.157846,
+     "text": "Dans un circuit électrique, quel composant ouvre ou ferme le circuit ?",
+     "words": [
+      [
+       "Dans",
+       0.034,
+       0.215
+      ],
+      [
+       "un",
+       0.24,
+       0.29
+      ],
+      [
+       "circuit",
+       0.337,
+       0.668
+      ],
+      [
+       "électrique,",
+       0.718,
+       1.498
+      ],
+      [
+       "quel",
+       1.543,
+       1.724
+      ],
+      [
+       "composant",
+       1.778,
+       2.403
+      ],
+      [
+       "ouvre",
+       2.479,
+       2.932
+      ],
+      [
+       "ou",
+       2.982,
+       3.083
+      ],
+      [
+       "ferme",
+       3.158,
+       3.46
+      ],
+      [
+       "le",
+       3.51,
+       3.611
+      ],
+      [
+       "circuit",
+       3.668,
+       4.064
+      ],
+      [
+       "?",
+       4.102,
+       4.139
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/17-a.mp3",
+     "sec": 1.661111,
+     "text": "Eh oui : L'interrupteur !",
+     "words": [
+      [
+       "Eh",
+       0.024,
+       0.074
+      ],
+      [
+       "oui",
+       0.112,
+       0.225
+      ],
+      [
+       ":",
+       0.489,
+       0.753
+      ],
+      [
+       "L'interrupteur",
+       0.81,
+       1.583
+      ],
+      [
+       "!",
+       1.621,
+       1.659
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/17-f.mp3",
+     "sec": 6.505556,
+     "text": "Petit bonus : Circuit fermé, le courant passe et la lampe brille ; circuit ouvert, elle s'éteint.",
+     "words": [
+      [
+       "Petit",
+       0.126,
+       0.158
+      ],
+      [
+       "bonus",
+       0.233,
+       0.61
+      ],
+      [
+       ":",
+       0.761,
+       0.912
+      ],
+      [
+       "Circuit",
+       0.96,
+       1.29
+      ],
+      [
+       "fermé,",
+       1.35,
+       1.969
+      ],
+      [
+       "le",
+       2.019,
+       2.12
+      ],
+      [
+       "courant",
+       2.165,
+       2.497
+      ],
+      [
+       "passe",
+       2.56,
+       2.875
+      ],
+      [
+       "et",
+       2.976,
+       3.176
+      ],
+      [
+       "la",
+       3.202,
+       3.252
+      ],
+      [
+       "lampe",
+       3.29,
+       3.554
+      ],
+      [
+       "brille",
+       3.604,
+       4.007
+      ],
+      [
+       ";",
+       4.309,
+       4.61
+      ],
+      [
+       "circuit",
+       4.658,
+       4.988
+      ],
+      [
+       "ouvert,",
+       5.063,
+       5.893
+      ],
+      [
+       "elle",
+       5.924,
+       6.044
+      ],
+      [
+       "s'éteint.",
+       6.082,
+       6.497
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelles sont les trois couleurs primaires en peinture ?",
+    "choices": [
+     "Vert, orange, violet",
+     "Noir, blanc, gris",
+     "Rose, vert, marron",
+     "Bleu, jaune, rouge"
+    ],
+    "correct": 3
+   },
+   "answer": "Bleu, jaune, rouge",
+   "level": "moyen",
+   "fact": "En mélangeant deux couleurs primaires, on obtient une secondaire : bleu + jaune = vert.",
+   "subject": "Arts et musique",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/18-q.mp3",
+     "sec": 2.656077,
+     "text": "Quelles sont les trois couleurs primaires en peinture ?",
+     "words": [
+      [
+       "Quelles",
+       0.065,
+       0.226
+      ],
+      [
+       "sont",
+       0.257,
+       0.377
+      ],
+      [
+       "les",
+       0.415,
+       0.528
+      ],
+      [
+       "trois",
+       0.578,
+       0.83
+      ],
+      [
+       "couleurs",
+       0.887,
+       1.208
+      ],
+      [
+       "primaires",
+       1.268,
+       1.887
+      ],
+      [
+       "en",
+       1.937,
+       2.038
+      ],
+      [
+       "peinture",
+       2.088,
+       2.642
+      ],
+      [
+       "?",
+       2.642,
+       2.642
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/18-a.mp3",
+     "sec": 2.162494,
+     "text": "C'était Bleu, jaune, rouge.",
+     "words": [
+      [
+       "C'était",
+       0.041,
+       0.426
+      ],
+      [
+       "Bleu,",
+       0.52,
+       0.954
+      ],
+      [
+       "jaune,",
+       1.055,
+       1.633
+      ],
+      [
+       "rouge.",
+       1.697,
+       2.162
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/18-f.mp3",
+     "sec": 7.098481,
+     "text": "Détail amusant : En mélangeant deux couleurs primaires, on obtient une secondaire : bleu + jaune = vert.",
+     "words": [
+      [
+       "Détail",
+       0.139,
+       0.373
+      ],
+      [
+       "amusant",
+       0.423,
+       0.826
+      ],
+      [
+       ":",
+       1.052,
+       1.279
+      ],
+      [
+       "En",
+       1.329,
+       1.43
+      ],
+      [
+       "mélangeant",
+       1.467,
+       1.958
+      ],
+      [
+       "deux",
+       1.988,
+       2.109
+      ],
+      [
+       "couleurs",
+       2.147,
+       2.411
+      ],
+      [
+       "primaires,",
+       2.471,
+       3.166
+      ],
+      [
+       "on",
+       3.191,
+       3.241
+      ],
+      [
+       "obtient",
+       3.298,
+       3.543
+      ],
+      [
+       "une",
+       3.6,
+       3.769
+      ],
+      [
+       "secondaire",
+       3.813,
+       4.449
+      ],
+      [
+       ":",
+       4.788,
+       5.128
+      ],
+      [
+       "bleu",
+       5.166,
+       5.354
+      ],
+      [
+       "+",
+       5.505,
+       5.656
+      ],
+      [
+       "jaune",
+       5.706,
+       5.958
+      ],
+      [
+       "=",
+       6.335,
+       6.713
+      ],
+      [
+       "vert.",
+       6.773,
+       7.09
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on le nombre d'habitants par km² ?",
+    "choices": [
+     "La natalité",
+     "La superficie",
+     "Le recensement",
+     "La densité de population"
+    ],
+    "correct": 3
+   },
+   "answer": "La densité de population",
+   "level": "moyen",
+   "fact": "Monaco détient un record mondial : plus de 18 000 habitants par km².",
+   "subject": "Géographie",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/19-q.mp3",
+     "sec": 3.878934,
+     "text": "On continue. Comment appelle-t-on le nombre d'habitants par km² ?",
+     "words": [
+      [
+       "On",
+       0.011,
+       0.022
+      ],
+      [
+       "continue.",
+       0.08,
+       0.814
+      ],
+      [
+       "Comment",
+       0.847,
+       1.078
+      ],
+      [
+       "appelle-t-on",
+       1.116,
+       1.531
+      ],
+      [
+       "le",
+       1.581,
+       1.682
+      ],
+      [
+       "nombre",
+       1.736,
+       2.059
+      ],
+      [
+       "d'habitants",
+       2.097,
+       2.588
+      ],
+      [
+       "par",
+       2.644,
+       2.814
+      ],
+      [
+       "km²",
+       3.015,
+       3.795
+      ],
+      [
+       "?",
+       3.833,
+       3.871
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/19-a.mp3",
+     "sec": 3.168367,
+     "text": "Bravo si tu avais dit La densité de population.",
+     "words": [
+      [
+       "Bravo",
+       0.367,
+       0.443
+      ],
+      [
+       "si",
+       0.493,
+       0.594
+      ],
+      [
+       "tu",
+       0.644,
+       0.745
+      ],
+      [
+       "avais",
+       0.795,
+       0.971
+      ],
+      [
+       "dit",
+       1.028,
+       1.197
+      ],
+      [
+       "La",
+       1.348,
+       1.65
+      ],
+      [
+       "densité",
+       1.726,
+       2.254
+      ],
+      [
+       "de",
+       2.304,
+       2.405
+      ],
+      [
+       "population.",
+       2.466,
+       3.16
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/19-f.mp3",
+     "sec": 6.490794,
+     "text": "Détail amusant : Monaco détient un record mondial : plus de 18 000 habitants par km².",
+     "words": [
+      [
+       "Détail",
+       0.18,
+       0.293
+      ],
+      [
+       "amusant",
+       0.343,
+       0.67
+      ],
+      [
+       ":",
+       0.934,
+       1.199
+      ],
+      [
+       "Monaco",
+       1.252,
+       1.576
+      ],
+      [
+       "détient",
+       1.633,
+       1.953
+      ],
+      [
+       "un",
+       1.979,
+       2.029
+      ],
+      [
+       "record",
+       2.094,
+       2.482
+      ],
+      [
+       "mondial",
+       2.527,
+       3.01
+      ],
+      [
+       ":",
+       3.274,
+       3.538
+      ],
+      [
+       "plus",
+       3.584,
+       3.765
+      ],
+      [
+       "de",
+       3.84,
+       3.991
+      ],
+      [
+       "18",
+       4.18,
+       4.368
+      ],
+      [
+       "000",
+       4.444,
+       4.519
+      ],
+      [
+       "habitants",
+       4.569,
+       4.972
+      ],
+      [
+       "par",
+       5.085,
+       5.425
+      ],
+      [
+       "km².",
+       5.651,
+       6.482
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui a écrit la fable « Le Corbeau et le Renard » ?",
+    "choices": [
+     "Molière",
+     "Charles Perrault",
+     "Jean de La Fontaine",
+     "Victor Hugo"
+    ],
+    "correct": 2
+   },
+   "answer": "Jean de La Fontaine",
+   "level": "moyen",
+   "fact": "La Fontaine a publié environ 240 fables, souvent inspirées du fabuliste grec Ésope.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/20-q.mp3",
+     "sec": 2.827392,
+     "text": "Qui a écrit la fable « Le Corbeau et le Renard » ?",
+     "words": [
+      [
+       "Qui",
+       0.076,
+       0.099
+      ],
+      [
+       "a",
+       0.174,
+       0.25
+      ],
+      [
+       "écrit",
+       0.313,
+       0.627
+      ],
+      [
+       "la",
+       0.652,
+       0.702
+      ],
+      [
+       "fable",
+       0.816,
+       1.155
+      ],
+      [
+       "«",
+       1.268,
+       1.382
+      ],
+      [
+       "Le",
+       1.407,
+       1.457
+      ],
+      [
+       "Corbeau",
+       1.533,
+       1.985
+      ],
+      [
+       "et",
+       2.011,
+       2.061
+      ],
+      [
+       "le",
+       2.111,
+       2.212
+      ],
+      [
+       "Renard",
+       2.268,
+       2.74
+      ],
+      [
+       "»",
+       2.759,
+       2.778
+      ],
+      [
+       "?",
+       2.797,
+       2.816
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/20-a.mp3",
+     "sec": 2.653787,
+     "text": "Bravo si tu avais dit Jean de La Fontaine.",
+     "words": [
+      [
+       "Bravo",
+       0.377,
+       0.453
+      ],
+      [
+       "si",
+       0.528,
+       0.679
+      ],
+      [
+       "tu",
+       0.729,
+       0.83
+      ],
+      [
+       "avais",
+       0.856,
+       1.057
+      ],
+      [
+       "dit",
+       1.094,
+       1.208
+      ],
+      [
+       "Jean",
+       1.313,
+       1.736
+      ],
+      [
+       "de",
+       1.786,
+       1.887
+      ],
+      [
+       "La",
+       1.912,
+       1.962
+      ],
+      [
+       "Fontaine.",
+       2.023,
+       2.642
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/20-f.mp3",
+     "sec": 7.829365,
+     "text": "Pour briller en société : La Fontaine a publié environ 240 fables, souvent inspirées du fabuliste grec Ésope.",
+     "words": [
+      [
+       "Pour",
+       0.131,
+       0.151
+      ],
+      [
+       "briller",
+       0.226,
+       0.528
+      ],
+      [
+       "en",
+       0.554,
+       0.604
+      ],
+      [
+       "société",
+       0.689,
+       1.283
+      ],
+      [
+       ":",
+       1.472,
+       1.66
+      ],
+      [
+       "La",
+       1.71,
+       1.811
+      ],
+      [
+       "Fontaine",
+       1.857,
+       2.189
+      ],
+      [
+       "a",
+       2.226,
+       2.264
+      ],
+      [
+       "publié",
+       2.314,
+       2.642
+      ],
+      [
+       "environ",
+       2.708,
+       3.17
+      ],
+      [
+       "240",
+       3.396,
+       4.075
+      ],
+      [
+       "fables,",
+       4.113,
+       4.83
+      ],
+      [
+       "souvent",
+       4.868,
+       5.132
+      ],
+      [
+       "inspirées",
+       5.186,
+       5.66
+      ],
+      [
+       "du",
+       5.686,
+       5.736
+      ],
+      [
+       "fabuliste",
+       5.792,
+       6.34
+      ],
+      [
+       "grec",
+       6.377,
+       6.717
+      ],
+      [
+       "Ésope.",
+       6.868,
+       7.849
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien font 2 + 3 × 4 ?",
+    "choices": [
+     "14",
+     "9",
+     "20",
+     "24"
+    ],
+    "correct": 0
+   },
+   "answer": "14",
+   "level": "difficile",
+   "fact": "La multiplication est prioritaire : on calcule d'abord 3 × 4, puis on ajoute 2.",
+   "subject": "Maths",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/21-q.mp3",
+     "sec": 4.762018,
+     "text": "Celle-ci est pour les experts. Combien font 2 + 3 × 4 ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.068,
+       0.528
+      ],
+      [
+       "est",
+       0.623,
+       0.906
+      ],
+      [
+       "pour",
+       0.936,
+       1.057
+      ],
+      [
+       "les",
+       1.094,
+       1.208
+      ],
+      [
+       "experts.",
+       1.283,
+       1.887
+      ],
+      [
+       "Combien",
+       2.008,
+       2.642
+      ],
+      [
+       "font",
+       2.717,
+       3.019
+      ],
+      [
+       "2",
+       3.17,
+       3.321
+      ],
+      [
+       "+",
+       3.585,
+       3.849
+      ],
+      [
+       "3",
+       3.925,
+       4.075
+      ],
+      [
+       "×",
+       4.189,
+       4.302
+      ],
+      [
+       "4",
+       4.491,
+       4.679
+      ],
+      [
+       "?",
+       4.717,
+       4.755
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/21-a.mp3",
+     "sec": 1.356417,
+     "text": "14, évidemment !",
+     "words": [
+      [
+       "14,",
+       0.437,
+       0.603
+      ],
+      [
+       "évidemment",
+       0.641,
+       1.131
+      ],
+      [
+       "!",
+       1.245,
+       1.358
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/21-f.mp3",
+     "sec": 5.963016,
+     "text": "Tu savais ? La multiplication est prioritaire : on calcule d'abord 3 × 4, puis on ajoute 2.",
+     "words": [
+      [
+       "Tu",
+       0.058,
+       0.067
+      ],
+      [
+       "savais",
+       0.123,
+       0.369
+      ],
+      [
+       "?",
+       0.557,
+       0.746
+      ],
+      [
+       "La",
+       0.796,
+       0.897
+      ],
+      [
+       "multiplication",
+       0.947,
+       1.652
+      ],
+      [
+       "est",
+       1.689,
+       1.803
+      ],
+      [
+       "prioritaire",
+       1.84,
+       2.557
+      ],
+      [
+       ":",
+       2.746,
+       2.935
+      ],
+      [
+       "on",
+       2.985,
+       3.086
+      ],
+      [
+       "calcule",
+       3.131,
+       3.463
+      ],
+      [
+       "d'abord",
+       3.501,
+       3.916
+      ],
+      [
+       "3",
+       4.067,
+       4.218
+      ],
+      [
+       "×",
+       4.293,
+       4.369
+      ],
+      [
+       "4,",
+       4.37,
+       5.048
+      ],
+      [
+       "puis",
+       5.078,
+       5.199
+      ],
+      [
+       "on",
+       5.249,
+       5.35
+      ],
+      [
+       "ajoute",
+       5.4,
+       5.652
+      ],
+      [
+       "2.",
+       5.727,
+       5.954
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "À quel temps est conjugué « nous fûmes » ?",
+    "choices": [
+     "Le passé simple",
+     "Le présent",
+     "L'imparfait",
+     "Le futur simple"
+    ],
+    "correct": 0
+   },
+   "answer": "Le passé simple",
+   "level": "difficile",
+   "fact": "Le passé simple est le temps du récit : on le croise surtout dans les contes et les romans.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/22-q.mp3",
+     "sec": 4.91093,
+     "text": "Réfléchis bien avant de répondre. À quel temps est conjugué « nous fûmes » ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.196,
+       0.528
+      ],
+      [
+       "bien",
+       0.588,
+       0.83
+      ],
+      [
+       "avant",
+       0.868,
+       1.056
+      ],
+      [
+       "de",
+       1.082,
+       1.132
+      ],
+      [
+       "répondre.",
+       1.185,
+       2.037
+      ],
+      [
+       "À",
+       2.226,
+       2.415
+      ],
+      [
+       "quel",
+       2.445,
+       2.566
+      ],
+      [
+       "temps",
+       2.616,
+       2.868
+      ],
+      [
+       "est",
+       2.924,
+       3.094
+      ],
+      [
+       "conjugué",
+       3.154,
+       3.622
+      ],
+      [
+       "«",
+       3.811,
+       4
+      ],
+      [
+       "nous",
+       4.045,
+       4.226
+      ],
+      [
+       "fûmes",
+       4.339,
+       4.754
+      ],
+      [
+       "»",
+       4.792,
+       4.83
+      ],
+      [
+       "?",
+       4.868,
+       4.905
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/22-a.mp3",
+     "sec": 2.469637,
+     "text": "La bonne réponse, c'est Le passé simple.",
+     "words": [
+      [
+       "La",
+       0.036,
+       0.056
+      ],
+      [
+       "bonne",
+       0.094,
+       0.283
+      ],
+      [
+       "réponse,",
+       0.358,
+       1.037
+      ],
+      [
+       "c'est",
+       1.075,
+       1.188
+      ],
+      [
+       "Le",
+       1.238,
+       1.339
+      ],
+      [
+       "passé",
+       1.427,
+       1.868
+      ],
+      [
+       "simple.",
+       1.953,
+       2.471
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/22-f.mp3",
+     "sec": 6.653878,
+     "text": "Petit bonus : Le passé simple est le temps du récit : on le croise surtout dans les contes et les romans.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.29,
+       0.604
+      ],
+      [
+       ":",
+       0.868,
+       1.132
+      ],
+      [
+       "Le",
+       1.182,
+       1.283
+      ],
+      [
+       "passé",
+       1.346,
+       1.66
+      ],
+      [
+       "simple",
+       1.714,
+       2.038
+      ],
+      [
+       "est",
+       2.094,
+       2.264
+      ],
+      [
+       "le",
+       2.29,
+       2.34
+      ],
+      [
+       "temps",
+       2.403,
+       2.717
+      ],
+      [
+       "du",
+       2.792,
+       2.943
+      ],
+      [
+       "récit",
+       3.094,
+       3.698
+      ],
+      [
+       ":",
+       3.925,
+       4.151
+      ],
+      [
+       "on",
+       4.176,
+       4.226
+      ],
+      [
+       "le",
+       4.276,
+       4.377
+      ],
+      [
+       "croise",
+       4.415,
+       4.679
+      ],
+      [
+       "surtout",
+       4.726,
+       5.057
+      ],
+      [
+       "dans",
+       5.087,
+       5.208
+      ],
+      [
+       "les",
+       5.226,
+       5.283
+      ],
+      [
+       "contes",
+       5.374,
+       6.038
+      ],
+      [
+       "et",
+       6.063,
+       6.113
+      ],
+      [
+       "les",
+       6.132,
+       6.189
+      ],
+      [
+       "romans.",
+       6.264,
+       6.642
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « child » ?",
+    "choices": [
+     "Childes",
+     "Childrens",
+     "Children",
+     "Childs"
+    ],
+    "correct": 2
+   },
+   "answer": "Children",
+   "level": "difficile",
+   "fact": "Autres pluriels irréguliers à connaître : man, men ; foot, feet ; mouse, mice.",
+   "subject": "Anglais",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/23-q.mp3",
+     "sec": 1.819841,
+     "text": "Quel est le pluriel de « child » ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.17,
+       0.226
+      ],
+      [
+       "le",
+       0.276,
+       0.377
+      ],
+      [
+       "pluriel",
+       0.427,
+       0.906
+      ],
+      [
+       "de",
+       1.007,
+       1.208
+      ],
+      [
+       "«",
+       1.283,
+       1.358
+      ],
+      [
+       "child",
+       1.422,
+       1.735
+      ],
+      [
+       "»",
+       1.736,
+       1.737
+      ],
+      [
+       "?",
+       1.774,
+       1.811
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/23-a.mp3",
+     "sec": 1.266939,
+     "text": "C'était Children.",
+     "words": [
+      [
+       "C'était",
+       0.068,
+       0.302
+      ],
+      [
+       "Children.",
+       0.377,
+       2.038
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/23-f.mp3",
+     "sec": 9.60356,
+     "text": "Petit bonus : Autres pluriels irréguliers à connaître : man, men ; foot, feet ; mouse, mice.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.29,
+       0.604
+      ],
+      [
+       ":",
+       0.792,
+       0.981
+      ],
+      [
+       "Autres",
+       1.038,
+       1.283
+      ],
+      [
+       "pluriels",
+       1.358,
+       1.736
+      ],
+      [
+       "irréguliers",
+       1.811,
+       2.415
+      ],
+      [
+       "à",
+       2.453,
+       2.491
+      ],
+      [
+       "connaître",
+       2.541,
+       3.019
+      ],
+      [
+       ":",
+       3.396,
+       3.774
+      ],
+      [
+       "man,",
+       3.868,
+       4.566
+      ],
+      [
+       "men",
+       4.67,
+       4.981
+      ],
+      [
+       ";",
+       5.358,
+       5.736
+      ],
+      [
+       "foot,",
+       5.826,
+       6.642
+      ],
+      [
+       "feet",
+       6.732,
+       7.094
+      ],
+      [
+       ";",
+       7.472,
+       7.849
+      ],
+      [
+       "mouse,",
+       7.937,
+       8.83
+      ],
+      [
+       "mice.",
+       8.951,
+       9.585
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle fraction est égale à 3/4 ?",
+    "choices": [
+     "3/8",
+     "6/8",
+     "4/3",
+     "9/16"
+    ],
+    "correct": 1
+   },
+   "answer": "6/8",
+   "level": "difficile",
+   "fact": "Multiplier le numérateur et le dénominateur par un même nombre ne change pas la fraction.",
+   "subject": "Maths",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/24-q.mp3",
+     "sec": 1.771224,
+     "text": "Quelle fraction est égale à 3/4 ?",
+     "words": [
+      [
+       "Quelle",
+       0.01,
+       0.096
+      ],
+      [
+       "fraction",
+       0.146,
+       0.549
+      ],
+      [
+       "est",
+       0.586,
+       0.699
+      ],
+      [
+       "égale",
+       0.775,
+       0.926
+      ],
+      [
+       "à",
+       1.001,
+       1.077
+      ],
+      [
+       "3/4",
+       1.19,
+       1.681
+      ],
+      [
+       "?",
+       1.718,
+       1.756
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/24-a.mp3",
+     "sec": 1.586621,
+     "text": "6/8, évidemment !",
+     "words": [
+      [
+       "6/8,",
+       0.302,
+       0.604
+      ],
+      [
+       "évidemment",
+       0.642,
+       0.981
+      ],
+      [
+       "!",
+       1.283,
+       1.585
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/24-f.mp3",
+     "sec": 7.101791,
+     "text": "Pour briller en société : Multiplier le numérateur et le dénominateur par un même nombre ne change pas la fraction.",
+     "words": [
+      [
+       "Pour",
+       0.131,
+       0.151
+      ],
+      [
+       "briller",
+       0.201,
+       0.528
+      ],
+      [
+       "en",
+       0.554,
+       0.604
+      ],
+      [
+       "société",
+       0.67,
+       1.132
+      ],
+      [
+       ":",
+       1.434,
+       1.736
+      ],
+      [
+       "Multiplier",
+       1.786,
+       2.415
+      ],
+      [
+       "le",
+       2.441,
+       2.491
+      ],
+      [
+       "numérateur",
+       2.528,
+       3.17
+      ],
+      [
+       "et",
+       3.245,
+       3.396
+      ],
+      [
+       "le",
+       3.422,
+       3.472
+      ],
+      [
+       "dénominateur",
+       3.547,
+       4.302
+      ],
+      [
+       "par",
+       4.358,
+       4.528
+      ],
+      [
+       "un",
+       4.578,
+       4.679
+      ],
+      [
+       "même",
+       4.725,
+       4.906
+      ],
+      [
+       "nombre",
+       4.959,
+       5.283
+      ],
+      [
+       "ne",
+       5.484,
+       5.887
+      ],
+      [
+       "change",
+       5.941,
+       6.264
+      ],
+      [
+       "pas",
+       6.283,
+       6.34
+      ],
+      [
+       "la",
+       6.39,
+       6.491
+      ],
+      [
+       "fraction.",
+       6.549,
+       7.094
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on l'écriture en forme de clous de Mésopotamie ?",
+    "choices": [
+     "Le sanskrit",
+     "Le cunéiforme",
+     "Les hiéroglyphes",
+     "L'alphabet grec"
+    ],
+    "correct": 1
+   },
+   "answer": "Le cunéiforme",
+   "level": "difficile",
+   "fact": "Cunéiforme vient du latin cuneus, le coin : on gravait l'argile avec un roseau taillé.",
+   "subject": "Histoire",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/25-q.mp3",
+     "sec": 3.595488,
+     "text": "Comment appelle-t-on l'écriture en forme de clous de Mésopotamie ?",
+     "words": [
+      [
+       "Comment",
+       0.156,
+       0.196
+      ],
+      [
+       "appelle-t-on",
+       0.234,
+       0.724
+      ],
+      [
+       "l'écriture",
+       0.762,
+       1.328
+      ],
+      [
+       "en",
+       1.378,
+       1.479
+      ],
+      [
+       "forme",
+       1.517,
+       1.705
+      ],
+      [
+       "de",
+       1.755,
+       1.856
+      ],
+      [
+       "clous",
+       1.932,
+       2.46
+      ],
+      [
+       "de",
+       2.51,
+       2.611
+      ],
+      [
+       "Mésopotamie",
+       2.686,
+       3.517
+      ],
+      [
+       "?",
+       3.554,
+       3.592
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/25-a.mp3",
+     "sec": 2.681111,
+     "text": "Bravo si tu avais dit Le cunéiforme.",
+     "words": [
+      [
+       "Bravo",
+       0.11,
+       0.487
+      ],
+      [
+       "si",
+       0.537,
+       0.638
+      ],
+      [
+       "tu",
+       0.688,
+       0.789
+      ],
+      [
+       "avais",
+       0.815,
+       1.016
+      ],
+      [
+       "dit",
+       1.054,
+       1.167
+      ],
+      [
+       "Le",
+       1.318,
+       1.62
+      ],
+      [
+       "cunéiforme.",
+       1.733,
+       2.676
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/25-f.mp3",
+     "sec": 6.668435,
+     "text": "Tu savais ? Cunéiforme vient du latin cuneus, le coin : on gravait l'argile avec un roseau taillé.",
+     "words": [
+      [
+       "Tu",
+       0.018,
+       0.026
+      ],
+      [
+       "savais",
+       0.083,
+       0.328
+      ],
+      [
+       "?",
+       0.366,
+       0.403
+      ],
+      [
+       "Cunéiforme",
+       0.668,
+       1.611
+      ],
+      [
+       "vient",
+       1.661,
+       1.913
+      ],
+      [
+       "du",
+       1.963,
+       2.064
+      ],
+      [
+       "latin",
+       2.114,
+       2.366
+      ],
+      [
+       "cuneus,",
+       2.479,
+       3.196
+      ],
+      [
+       "le",
+       3.297,
+       3.498
+      ],
+      [
+       "coin",
+       3.573,
+       3.875
+      ],
+      [
+       ":",
+       4.139,
+       4.403
+      ],
+      [
+       "on",
+       4.453,
+       4.554
+      ],
+      [
+       "gravait",
+       4.6,
+       4.856
+      ],
+      [
+       "l'argile",
+       4.894,
+       5.46
+      ],
+      [
+       "avec",
+       5.505,
+       5.686
+      ],
+      [
+       "un",
+       5.736,
+       5.837
+      ],
+      [
+       "roseau",
+       5.898,
+       6.215
+      ],
+      [
+       "taillé.",
+       6.24,
+       6.668
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on un mot formé avec un préfixe, comme « refaire » ?",
+    "choices": [
+     "Un mot composé",
+     "Un mot emprunté",
+     "Un mot dérivé",
+     "Un mot invariable"
+    ],
+    "correct": 2
+   },
+   "answer": "Un mot dérivé",
+   "level": "impossible",
+   "fact": "Le préfixe re- indique la répétition : refaire, relire, recommencer.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/26-q.mp3",
+     "sec": 4.838866,
+     "text": "Comment appelle-t-on un mot formé avec un préfixe, comme « refaire » ?",
+     "words": [
+      [
+       "Comment",
+       0.249,
+       0.315
+      ],
+      [
+       "appelle-t-on",
+       0.371,
+       0.843
+      ],
+      [
+       "un",
+       0.918,
+       1.069
+      ],
+      [
+       "mot",
+       1.126,
+       1.296
+      ],
+      [
+       "formé",
+       1.386,
+       1.824
+      ],
+      [
+       "avec",
+       1.869,
+       2.05
+      ],
+      [
+       "un",
+       2.076,
+       2.126
+      ],
+      [
+       "préfixe,",
+       2.201,
+       3.032
+      ],
+      [
+       "comme",
+       3.069,
+       3.258
+      ],
+      [
+       "«",
+       3.409,
+       3.56
+      ],
+      [
+       "refaire",
+       3.654,
+       4.164
+      ],
+      [
+       "»",
+       4.428,
+       4.692
+      ],
+      [
+       "?",
+       4.73,
+       4.843
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/26-a.mp3",
+     "sec": 1.61907,
+     "text": "C'était Un mot dérivé.",
+     "words": [
+      [
+       "C'était",
+       0.086,
+       0.473
+      ],
+      [
+       "Un",
+       0.598,
+       0.85
+      ],
+      [
+       "mot",
+       0.907,
+       1.077
+      ],
+      [
+       "dérivé.",
+       1.127,
+       1.605
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/26-f.mp3",
+     "sec": 7.277551,
+     "text": "Petit bonus : Le préfixe re- indique la répétition : refaire, relire, recommencer.",
+     "words": [
+      [
+       "Petit",
+       0.21,
+       0.248
+      ],
+      [
+       "bonus",
+       0.349,
+       0.852
+      ],
+      [
+       ":",
+       1.078,
+       1.305
+      ],
+      [
+       "Le",
+       1.355,
+       1.456
+      ],
+      [
+       "préfixe",
+       1.531,
+       2.059
+      ],
+      [
+       "re-",
+       2.185,
+       2.814
+      ],
+      [
+       "indique",
+       2.871,
+       3.267
+      ],
+      [
+       "la",
+       3.343,
+       3.493
+      ],
+      [
+       "répétition",
+       3.594,
+       4.324
+      ],
+      [
+       ":",
+       4.588,
+       4.852
+      ],
+      [
+       "refaire,",
+       4.946,
+       5.682
+      ],
+      [
+       "relire,",
+       5.758,
+       6.437
+      ],
+      [
+       "recommencer.",
+       6.491,
+       7.267
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En quelle année Jules César remporte-t-il le siège d'Alésia ?",
+    "choices": [
+     "52 avant J.-C.",
+     "476 après J.-C.",
+     "753 avant J.-C.",
+     "27 avant J.-C."
+    ],
+    "correct": 0
+   },
+   "answer": "52 avant J.-C.",
+   "level": "impossible",
+   "fact": "À Alésia, le chef gaulois Vercingétorix se rend à César après un long siège.",
+   "subject": "Histoire",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/27-q.mp3",
+     "sec": 3.374558,
+     "text": "En quelle année Jules César remporte-t-il le siège d'Alésia ?",
+     "words": [
+      [
+       "En",
+       0.103,
+       0.123
+      ],
+      [
+       "quelle",
+       0.155,
+       0.349
+      ],
+      [
+       "année",
+       0.387,
+       0.576
+      ],
+      [
+       "Jules",
+       0.651,
+       0.877
+      ],
+      [
+       "César",
+       0.953,
+       1.406
+      ],
+      [
+       "remporte-t-il",
+       1.481,
+       2.236
+      ],
+      [
+       "le",
+       2.286,
+       2.387
+      ],
+      [
+       "siège",
+       2.462,
+       2.764
+      ],
+      [
+       "d'Alésia",
+       2.802,
+       3.217
+      ],
+      [
+       "?",
+       3.292,
+       3.368
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/27-a.mp3",
+     "sec": 2.032404,
+     "text": "52 avant J.-C., évidemment !",
+     "words": [
+      [
+       "52",
+       0.139,
+       0.667
+      ],
+      [
+       "avant",
+       0.705,
+       0.893
+      ],
+      [
+       "J.-C.,",
+       0.931,
+       1.422
+      ],
+      [
+       "évidemment",
+       1.459,
+       1.874
+      ],
+      [
+       "!",
+       1.95,
+       2.025
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/27-f.mp3",
+     "sec": 5.951293,
+     "text": "Tu savais ? À Alésia, le chef gaulois Vercingétorix se rend à César après un long siège.",
+     "words": [
+      [
+       "Tu",
+       0.049,
+       0.058
+      ],
+      [
+       "savais",
+       0.115,
+       0.36
+      ],
+      [
+       "?",
+       0.586,
+       0.813
+      ],
+      [
+       "À",
+       0.888,
+       0.964
+      ],
+      [
+       "Alésia,",
+       1.014,
+       1.718
+      ],
+      [
+       "le",
+       1.744,
+       1.794
+      ],
+      [
+       "chef",
+       1.854,
+       2.096
+      ],
+      [
+       "gaulois",
+       2.133,
+       2.473
+      ],
+      [
+       "Vercingétorix",
+       2.511,
+       3.454
+      ],
+      [
+       "se",
+       3.53,
+       3.681
+      ],
+      [
+       "rend",
+       3.741,
+       3.982
+      ],
+      [
+       "à",
+       4.02,
+       4.058
+      ],
+      [
+       "César",
+       4.096,
+       4.511
+      ],
+      [
+       "après",
+       4.574,
+       4.888
+      ],
+      [
+       "un",
+       4.938,
+       5.039
+      ],
+      [
+       "long",
+       5.084,
+       5.265
+      ],
+      [
+       "siège.",
+       5.341,
+       5.945
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien d'axes de symétrie possède un carré ?",
+    "choices": [
+     "4",
+     "2",
+     "1",
+     "8"
+    ],
+    "correct": 0
+   },
+   "answer": "4",
+   "level": "impossible",
+   "fact": "Deux axes passent par les milieux des côtés, les deux autres suivent les diagonales.",
+   "subject": "Maths",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/28-q.mp3",
+     "sec": 2.200703,
+     "text": "Combien d'axes de symétrie possède un carré ?",
+     "words": [
+      [
+       "Combien",
+       0.126,
+       0.226
+      ],
+      [
+       "d'axes",
+       0.302,
+       0.679
+      ],
+      [
+       "de",
+       0.705,
+       0.755
+      ],
+      [
+       "symétrie",
+       0.811,
+       1.283
+      ],
+      [
+       "possède",
+       1.343,
+       1.66
+      ],
+      [
+       "un",
+       1.71,
+       1.811
+      ],
+      [
+       "carré",
+       1.842,
+       2.113
+      ],
+      [
+       "?",
+       2.151,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/28-a.mp3",
+     "sec": 1.561429,
+     "text": "Bravo si tu avais dit 4.",
+     "words": [
+      [
+       "Bravo",
+       0.352,
+       0.427
+      ],
+      [
+       "si",
+       0.477,
+       0.578
+      ],
+      [
+       "tu",
+       0.628,
+       0.729
+      ],
+      [
+       "avais",
+       0.779,
+       0.955
+      ],
+      [
+       "dit",
+       0.993,
+       1.106
+      ],
+      [
+       "4.",
+       1.257,
+       1.559
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/28-f.mp3",
+     "sec": 5.805011,
+     "text": "Tu savais ? Deux axes passent par les milieux des côtés, les deux autres suivent les diagonales.",
+     "words": [
+      [
+       "Tu",
+       0.057,
+       0.066
+      ],
+      [
+       "savais",
+       0.123,
+       0.368
+      ],
+      [
+       "?",
+       0.745,
+       1.123
+      ],
+      [
+       "Deux",
+       1.148,
+       1.349
+      ],
+      [
+       "axes",
+       1.424,
+       1.726
+      ],
+      [
+       "passent",
+       1.756,
+       1.953
+      ],
+      [
+       "par",
+       1.99,
+       2.104
+      ],
+      [
+       "les",
+       2.141,
+       2.255
+      ],
+      [
+       "milieux",
+       2.292,
+       2.481
+      ],
+      [
+       "des",
+       2.519,
+       2.632
+      ],
+      [
+       "côtés,",
+       2.689,
+       3.538
+      ],
+      [
+       "les",
+       3.594,
+       3.764
+      ],
+      [
+       "deux",
+       3.809,
+       3.99
+      ],
+      [
+       "autres",
+       4.044,
+       4.368
+      ],
+      [
+       "suivent",
+       4.458,
+       4.896
+      ],
+      [
+       "les",
+       4.915,
+       4.972
+      ],
+      [
+       "diagonales.",
+       5.025,
+       5.802
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans « Ulysse semble fatigué », quelle est la fonction de « fatigué » ?",
+    "choices": [
+     "Attribut du sujet",
+     "Complément circonstanciel",
+     "Épithète",
+     "Complément d'objet direct"
+    ],
+    "correct": 0
+   },
+   "answer": "Attribut du sujet",
+   "level": "impossible",
+   "fact": "Après un verbe d'état comme être, sembler ou paraître, l'adjectif est attribut du sujet.",
+   "subject": "Français",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/29-q.mp3",
+     "sec": 8.002789,
+     "text": "Réfléchis bien avant de répondre. Dans « Ulysse semble fatigué », quelle est la fonction de « fatigué » ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.261,
+       0.604
+      ],
+      [
+       "bien",
+       0.649,
+       0.83
+      ],
+      [
+       "avant",
+       0.893,
+       1.208
+      ],
+      [
+       "de",
+       1.233,
+       1.283
+      ],
+      [
+       "répondre.",
+       1.337,
+       2.34
+      ],
+      [
+       "Dans",
+       2.445,
+       2.868
+      ],
+      [
+       "«",
+       2.943,
+       3.019
+      ],
+      [
+       "Ulysse",
+       3.094,
+       3.472
+      ],
+      [
+       "semble",
+       3.537,
+       3.925
+      ],
+      [
+       "fatigué",
+       4,
+       4.453
+      ],
+      [
+       "»,",
+       4.604,
+       4.906
+      ],
+      [
+       "quelle",
+       4.927,
+       5.057
+      ],
+      [
+       "est",
+       5.075,
+       5.132
+      ],
+      [
+       "la",
+       5.158,
+       5.208
+      ],
+      [
+       "fonction",
+       5.275,
+       5.811
+      ],
+      [
+       "de",
+       5.937,
+       6.189
+      ],
+      [
+       "«",
+       6.264,
+       6.34
+      ],
+      [
+       "fatigué",
+       6.396,
+       6.868
+      ],
+      [
+       "»",
+       7.132,
+       7.396
+      ],
+      [
+       "?",
+       7.66,
+       8
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/29-a.mp3",
+     "sec": 1.702381,
+     "text": "Attribut du sujet, évidemment !",
+     "words": [
+      [
+       "Attribut",
+       0.087,
+       0.414
+      ],
+      [
+       "du",
+       0.44,
+       0.49
+      ],
+      [
+       "sujet,",
+       0.565,
+       1.018
+      ],
+      [
+       "évidemment",
+       1.093,
+       1.546
+      ],
+      [
+       "!",
+       1.622,
+       1.697
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/29-f.mp3",
+     "sec": 7.845533,
+     "text": "Petit bonus : Après un verbe d'état comme être, sembler ou paraître, l'adjectif est attribut du sujet.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.302,
+       0.679
+      ],
+      [
+       ":",
+       0.906,
+       1.132
+      ],
+      [
+       "Après",
+       1.17,
+       1.358
+      ],
+      [
+       "un",
+       1.384,
+       1.434
+      ],
+      [
+       "verbe",
+       1.491,
+       1.736
+      ],
+      [
+       "d'état",
+       1.774,
+       2.113
+      ],
+      [
+       "comme",
+       2.176,
+       2.491
+      ],
+      [
+       "être,",
+       2.596,
+       3.17
+      ],
+      [
+       "sembler",
+       3.245,
+       3.698
+      ],
+      [
+       "ou",
+       3.774,
+       3.925
+      ],
+      [
+       "paraître,",
+       4.015,
+       5.057
+      ],
+      [
+       "l'adjectif",
+       5.094,
+       5.736
+      ],
+      [
+       "est",
+       5.792,
+       5.962
+      ],
+      [
+       "attribut",
+       6.048,
+       6.717
+      ],
+      [
+       "du",
+       6.792,
+       6.943
+      ],
+      [
+       "sujet.",
+       7.007,
+       7.849
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel réseau commercial reliait la Chine des Han à l'Empire romain ?",
+    "choices": [
+     "La route du sel",
+     "La voie Appienne",
+     "La route des épices",
+     "La route de la soie"
+    ],
+    "correct": 3
+   },
+   "answer": "La route de la soie",
+   "level": "impossible",
+   "fact": "Les Romains raffolaient de la soie, mais ignoraient comment les Chinois la fabriquaient.",
+   "subject": "Histoire",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-15-classe-6e/30-q.mp3",
+     "sec": 4.709048,
+     "text": "Quel réseau commercial reliait la Chine des Han à l'Empire romain ?",
+     "words": [
+      [
+       "Quel",
+       0.011,
+       0.173
+      ],
+      [
+       "réseau",
+       0.226,
+       0.55
+      ],
+      [
+       "commercial",
+       0.605,
+       1.154
+      ],
+      [
+       "reliait",
+       1.229,
+       1.607
+      ],
+      [
+       "la",
+       1.632,
+       1.682
+      ],
+      [
+       "Chine",
+       1.758,
+       2.059
+      ],
+      [
+       "des",
+       2.097,
+       2.21
+      ],
+      [
+       "Han",
+       2.324,
+       2.663
+      ],
+      [
+       "à",
+       2.852,
+       3.041
+      ],
+      [
+       "l'Empire",
+       3.078,
+       3.493
+      ],
+      [
+       "romain",
+       3.55,
+       3.871
+      ],
+      [
+       "?",
+       3.946,
+       4.701
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-15-classe-6e/30-a.mp3",
+     "sec": 2.563016,
+     "text": "Eh oui : La route de la soie !",
+     "words": [
+      [
+       "Eh",
+       0.139,
+       0.151
+      ],
+      [
+       "oui",
+       0.189,
+       0.302
+      ],
+      [
+       ":",
+       0.528,
+       0.755
+      ],
+      [
+       "La",
+       0.805,
+       0.906
+      ],
+      [
+       "route",
+       0.981,
+       1.358
+      ],
+      [
+       "de",
+       1.384,
+       1.434
+      ],
+      [
+       "la",
+       1.459,
+       1.509
+      ],
+      [
+       "soie",
+       1.585,
+       1.811
+      ],
+      [
+       "!",
+       2.189,
+       2.566
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-15-classe-6e/30-f.mp3",
+     "sec": 5.463515,
+     "text": "Tu savais ? Les Romains raffolaient de la soie, mais ignoraient comment les Chinois la fabriquaient.",
+     "words": [
+      [
+       "Tu",
+       0.077,
+       0.094
+      ],
+      [
+       "savais",
+       0.132,
+       0.32
+      ],
+      [
+       "?",
+       0.547,
+       0.773
+      ],
+      [
+       "Les",
+       0.792,
+       0.849
+      ],
+      [
+       "Romains",
+       0.924,
+       1.301
+      ],
+      [
+       "raffolaient",
+       1.452,
+       2.056
+      ],
+      [
+       "de",
+       2.082,
+       2.132
+      ],
+      [
+       "la",
+       2.157,
+       2.207
+      ],
+      [
+       "soie,",
+       2.283,
+       2.811
+      ],
+      [
+       "mais",
+       2.841,
+       2.962
+      ],
+      [
+       "ignoraient",
+       3,
+       3.415
+      ],
+      [
+       "comment",
+       3.443,
+       3.641
+      ],
+      [
+       "les",
+       3.679,
+       3.792
+      ],
+      [
+       "Chinois",
+       3.842,
+       4.094
+      ],
+      [
+       "la",
+       4.144,
+       4.245
+      ],
+      [
+       "fabriquaient.",
+       4.283,
+       5.452
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 5,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Le même quiz en version jouable : youqwiz.com"
+ },
+ "meta": {
+  "description": "Parents, élèves, curieux : 31 questions du programme de 6e pour vérifier son niveau, du plus facile au plus dur. Niveaux : 9 facile, 12 moyens, 5 difficiles, 5 impossible. 31 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Le même quiz, en version jouable : https://youqwiz.com/quiz-du-jour/2026-12-15-classe-6e\n🔔 Nouveau quiz tous les jours, active la cloche.\n\n#quiz #classe6e #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n03:21 Niveau moyen\n08:06 Niveau difficile\n10:03 Niveau impossible\n12:26 Ton score\n12:37 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "classe 6e",
+   "quiz niveau 6e",
+   "as-tu le niveau 6e",
+   "quiz collège",
+   "programme de 6e",
+   "révision 6e",
+   "quiz toutes matières",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "As-tu le niveau",
+   "line2": "6e",
+   "emoji": "📚",
+   "sticker": "IMPOSSIBLE ?",
+   "layouts": [
+    1,
+    3
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "99 % échouent à la 8e 😱 As-tu le NIVEAU 6e ? #Shorts",
+  "shortDescription": "Vidéo complète avec les 31 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "ES-TU UN GÉNIE ?",
+   "line": "8 questions pour le savoir 🧠"
+  },
+  "short2": {
+   "title": "Tu n'auras pas celle-là 🤯 As-tu le NIVEAU 6e ? #Shorts",
+   "description": "Vidéo complète avec les 31 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "1 % RÉUSSISSENT",
+   "line": "aux 8 questions les plus dures 🔥"
+  },
+  "short3": {
+   "title": "Personne ne finit celui-là 😱 As-tu le NIVEAU 6e ? #Shorts",
+   "description": "Vidéo complète avec les 31 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU TIENS ?",
+   "line": "le milieu fait mal 😅"
+  },
+  "social": {
+   "caption": "Quiz du jour : As-tu le NIVEAU 6e ? ⏱️ 3 secondes par question, personne ne finit 😱",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "classe6e",
+    "quizniveau6e"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 201.86666666666667,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 486.1666666666667,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 603.4666666666667,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 746.1,
+    "title": "Ton score"
+   },
+   {
+    "at": 757.3333333333334,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/9fe980eb29799124.mp3",
+   "sec": 1.897687,
+   "text": "Niveau facile. On s'échauffe !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "facile.",
+     0.377,
+     1.019
+    ],
+    [
+     "On",
+     1.082,
+     1.208
+    ],
+    [
+     "s'échauffe",
+     1.283,
+     1.811
+    ],
+    [
+     "!",
+     1.849,
+     1.887
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/dd39c2bdca6b08b9.mp3",
+   "sec": 2.786054,
+   "text": "Niveau moyen. Attention, il y a des pièges.",
+   "words": [
+    [
+     "Niveau",
+     0.059,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.293,
+     0.746
+    ],
+    [
+     "Attention,",
+     0.829,
+     1.652
+    ],
+    [
+     "il",
+     1.753,
+     1.954
+    ],
+    [
+     "y",
+     1.992,
+     2.029
+    ],
+    [
+     "a",
+     2.067,
+     2.105
+    ],
+    [
+     "des",
+     2.143,
+     2.256
+    ],
+    [
+     "pièges.",
+     2.312,
+     2.784
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ca1313e1df6c785d.mp3",
+   "sec": 1.969546,
+   "text": "Niveau difficile. Accroche-toi !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.362,
+     1.17
+    ],
+    [
+     "Accroche-toi",
+     1.236,
+     1.811
+    ],
+    [
+     "!",
+     1.887,
+     1.962
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/eb9d320715cf9f27.mp3",
+   "sec": 3.322834,
+   "text": "Niveau impossible. Même moi, je sèche sur certains.",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.453
+    ],
+    [
+     "impossible.",
+     0.535,
+     1.434
+    ],
+    [
+     "Même",
+     1.698,
+     2.113
+    ],
+    [
+     "moi,",
+     2.17,
+     2.34
+    ],
+    [
+     "je",
+     2.39,
+     2.491
+    ],
+    [
+     "sèche",
+     2.566,
+     2.792
+    ],
+    [
+     "sur",
+     2.83,
+     2.943
+    ],
+    [
+     "certains.",
+     2.985,
+     3.321
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/337535e57436b915.mp3",
+   "sec": 5.369025,
+   "text": "Compte tes points et écris ton score en commentaire : le meilleur score est félicité dès demain !",
+   "words": [
+    [
+     "Compte",
+     0.059,
+     0.221
+    ],
+    [
+     "tes",
+     0.24,
+     0.297
+    ],
+    [
+     "points",
+     0.351,
+     0.674
+    ],
+    [
+     "et",
+     0.75,
+     0.901
+    ],
+    [
+     "écris",
+     0.976,
+     1.278
+    ],
+    [
+     "ton",
+     1.297,
+     1.353
+    ],
+    [
+     "score",
+     1.417,
+     1.731
+    ],
+    [
+     "en",
+     1.781,
+     1.882
+    ],
+    [
+     "commentaire",
+     1.932,
+     2.485
+    ],
+    [
+     ":",
+     2.674,
+     2.863
+    ],
+    [
+     "le",
+     2.938,
+     3.089
+    ],
+    [
+     "meilleur",
+     3.115,
+     3.316
+    ],
+    [
+     "score",
+     3.391,
+     3.768
+    ],
+    [
+     "est",
+     3.844,
+     4.07
+    ],
+    [
+     "félicité",
+     4.12,
+     4.674
+    ],
+    [
+     "dès",
+     4.75,
+     4.976
+    ],
+    [
+     "demain",
+     5.014,
+     5.278
+    ],
+    [
+     "!",
+     5.316,
+     5.353
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/7ee645b26936998d.mp3",
+   "sec": 4.160771,
+   "text": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !",
+   "words": [
+    [
+     "Abonne-toi",
+     0.064,
+     0.461
+    ],
+    [
+     "et",
+     0.511,
+     0.612
+    ],
+    [
+     "active",
+     0.666,
+     0.989
+    ],
+    [
+     "la",
+     1.015,
+     1.065
+    ],
+    [
+     "cloche,",
+     1.121,
+     1.518
+    ],
+    [
+     "pour",
+     1.548,
+     1.669
+    ],
+    [
+     "être",
+     1.729,
+     1.97
+    ],
+    [
+     "prévenu",
+     2.008,
+     2.348
+    ],
+    [
+     "gratuitement",
+     2.406,
+     3.102
+    ],
+    [
+     "du",
+     3.152,
+     3.253
+    ],
+    [
+     "prochain",
+     3.31,
+     3.631
+    ],
+    [
+     "quiz",
+     3.721,
+     4.084
+    ],
+    [
+     "!",
+     4.121,
+     4.159
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/6123123d15e880ea.mp3",
+   "sec": 2.310771,
+   "text": "À demain pour un nouveau quiz. Pense à t'abonner !",
+   "words": [
+    [
+     "À",
+     0.035,
+     0.043
+    ],
+    [
+     "demain",
+     0.08,
+     0.269
+    ],
+    [
+     "pour",
+     0.329,
+     0.571
+    ],
+    [
+     "un",
+     0.596,
+     0.646
+    ],
+    [
+     "nouveau",
+     0.675,
+     0.873
+    ],
+    [
+     "quiz.",
+     0.948,
+     1.439
+    ],
+    [
+     "Pense",
+     1.533,
+     1.778
+    ],
+    [
+     "à",
+     1.816,
+     1.854
+    ],
+    [
+     "t'abonner",
+     1.892,
+     2.156
+    ],
+    [
+     "!",
+     2.231,
+     2.307
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/35de8d844a05172e.mp3",
+   "sec": 3.773968,
+   "text": "Content de te revoir sur YouQwiz ! Un quiz, et tu repars plus malin !",
+   "words": [
+    [
+     "Content",
+     0.311,
+     0.377
+    ],
+    [
+     "de",
+     0.403,
+     0.453
+    ],
+    [
+     "te",
+     0.503,
+     0.604
+    ],
+    [
+     "revoir",
+     0.654,
+     0.981
+    ],
+    [
+     "sur",
+     1,
+     1.057
+    ],
+    [
+     "YouQwiz",
+     1.113,
+     1.585
+    ],
+    [
+     "!",
+     1.774,
+     1.962
+    ],
+    [
+     "Un",
+     2.012,
+     2.113
+    ],
+    [
+     "quiz,",
+     2.174,
+     2.642
+    ],
+    [
+     "et",
+     2.692,
+     2.792
+    ],
+    [
+     "tu",
+     2.842,
+     2.943
+    ],
+    [
+     "repars",
+     2.981,
+     3.245
+    ],
+    [
+     "plus",
+     3.275,
+     3.396
+    ],
+    [
+     "malin",
+     3.434,
+     3.623
+    ],
+    [
+     "!",
+     3.698,
+     3.774
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-15-classe-6e/intro.mp3",
+   "sec": 3.503741,
+   "text": "As-tu le Niveau sixième  ! Allez, montre-moi ce que tu vaux !",
+   "words": [
+    [
+     "As-tu",
+     0.018,
+     0.255
+    ],
+    [
+     "le",
+     0.305,
+     0.405
+    ],
+    [
+     "Niveau",
+     0.443,
+     0.632
+    ],
+    [
+     "sixième",
+     0.688,
+     1.085
+    ],
+    [
+     "!",
+     1.368,
+     1.462
+    ],
+    [
+     "Allez,",
+     1.488,
+     1.915
+    ],
+    [
+     "montre-moi",
+     1.96,
+     2.443
+    ],
+    [
+     "ce",
+     2.493,
+     2.594
+    ],
+    [
+     "que",
+     2.613,
+     2.67
+    ],
+    [
+     "tu",
+     2.72,
+     2.821
+    ],
+    [
+     "vaux",
+     2.871,
+     3.198
+    ],
+    [
+     "!",
+     3.311,
+     3.5
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/75e81ef3c4db3369.mp3",
+   "sec": 4.464807,
+   "text": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive.",
+   "words": [
+    [
+     "Défie",
+     0.139,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "proches",
+     0.509,
+     0.83
+    ],
+    [
+     "sur",
+     0.849,
+     0.906
+    ],
+    [
+     "youqwiz",
+     0.981,
+     1.358
+    ],
+    [
+     "point",
+     1.384,
+     1.509
+    ],
+    [
+     "com",
+     1.604,
+     1.887
+    ],
+    [
+     ":",
+     2.038,
+     2.189
+    ],
+    [
+     "le",
+     2.264,
+     2.415
+    ],
+    [
+     "quiz",
+     2.46,
+     2.642
+    ],
+    [
+     "du",
+     2.692,
+     2.792
+    ],
+    [
+     "jour,",
+     2.853,
+     3.245
+    ],
+    [
+     "en",
+     3.295,
+     3.396
+    ],
+    [
+     "version",
+     3.443,
+     3.774
+    ],
+    [
+     "interactive.",
+     3.824,
+     4.453
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/c6ec491e8cfd81d8.mp3",
+   "sec": 3.109637,
+   "text": "Choisis ton prochain défi en cliquant sur une des deux vidéos !",
+   "words": [
+    [
+     "Choisis",
+     0.128,
+     0.302
+    ],
+    [
+     "ton",
+     0.358,
+     0.528
+    ],
+    [
+     "prochain",
+     0.566,
+     0.83
+    ],
+    [
+     "défi",
+     0.906,
+     1.208
+    ],
+    [
+     "en",
+     1.333,
+     1.585
+    ],
+    [
+     "cliquant",
+     1.623,
+     1.962
+    ],
+    [
+     "sur",
+     2.038,
+     2.264
+    ],
+    [
+     "une",
+     2.302,
+     2.415
+    ],
+    [
+     "des",
+     2.453,
+     2.566
+    ],
+    [
+     "deux",
+     2.596,
+     2.717
+    ],
+    [
+     "vidéos",
+     2.76,
+     3.019
+    ],
+    [
+     "!",
+     3.057,
+     3.094
+    ]
+   ]
+  }
+ }
+}
