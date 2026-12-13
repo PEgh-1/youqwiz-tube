@@ -66,11 +66,18 @@ if (date) {
   const used = rj(usedFile, {});
   for (const k of Object.keys(used)) if (used[k] === date) delete used[k]; // re-rendu du même jour : mêmes sujets
   const pool = (b) => (rj(`data/interludes/${b}.json`, { items: [] }).items ?? []).filter((it) => it.type === "qcm3" && it.q.length <= 80 && it.fact.length <= 110 && !used[it.q]).map((it) => ({ ...it, bank: b }));
-  let items = pool(slug);
-  if (items.length < 2) items = items.concat(pool("culture-generale"));
   let seed = [...date].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
   const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
-  items = items.map((it) => [rnd(), it]).sort((x, y) => x[0] - y[0]).map((x) => x[1]).slice(0, 2);
+  const draw = (list) => list.map((it) => [rnd(), it]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
+  // 03/12/2026 (diagnostic Studio : les Minutes « universelles » du 27/11 ont fait 400 à 900 vues, celles de Noël 0 à 25) :
+  // la Minute du matin est TOUJOURS une question de culture générale universelle ; celle du soir suit le thème du quiz du
+  // soir, sauf thème saisonnier (SEASONAL) : ces jours-là le Short extrait de 12 h porte déjà le thème (1 Short de saison
+  // par jour au maximum). Repli sur l'autre réserve quand l'une est vide.
+  const SEASONAL = ["noel"];
+  const general = draw(pool("culture-generale"));
+  const themed = SEASONAL.includes(slug) || slug === "culture-generale" ? [] : draw(pool(slug));
+  let items = [general[0], themed[0] ?? general[1]].filter(Boolean);
+  if (items.length < 2) items = items.concat(themed.slice(1), draw(pool(slug)).filter((it) => !items.includes(it))).slice(0, 2);
   const ANS = ["{a}, parfaitement !", "{a}, naturellement !", "{a}, bien sûr !", "Eh oui : {a} !"];
   const bare = (t) => t.replace(/^(Le |La |Les |L')/, (m) => m);
   conf.jobs = items.map((it, i) => ({ name: `${date}-${i + 1}`, voice: "A", sayBaseline: true, cta: "youtube", hook: it.q, choices: it.choices, correct: it.correct, answer: ANS[Math.floor(rnd() * ANS.length)].replace("{a}", bare(it.choices[it.correct])), fact: it.fact, bank: it.bank }));

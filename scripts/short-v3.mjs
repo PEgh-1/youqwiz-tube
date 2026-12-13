@@ -47,7 +47,8 @@ const spread = (list, c) => Array.from({ length: c }, (_, j) => list[Math.min(li
 // 20/11/2026 : on ouvre sur une question de niveau moyen (une question trop facile fait une accroche et un titre faibles).
 const P = { facile: spread(by.moyen.length ? by.moyen : by.facile, 3), difficile: spread(by.difficile.length ? by.difficile : by.moyen, 3), impossible: spread(by.impossible.length ? by.impossible : by.difficile, 3) };
 // 12/11/2026 : « T'as connu ça ? » (générations) passe à 2 questions par Short (54 s à 3 questions, trop près de la limite de 59 s).
-const sets = [0, 1, 2].map((k) => [[P.facile[k], by.moyen.length ? "moyen" : "facile"], [P.difficile[k], "difficile"], [P.impossible[k], "impossible"]].filter(([i]) => i !== undefined).slice(0, skin === "album" ? 2 : 3));
+// 03/12/2026 : 2 questions pour TOUS les habillages (les extraits à 3 questions duraient 45 à 57 s ; cible 35 s au plus, playbook vidIQ).
+const sets = [0, 1, 2].map((k) => [[P.facile[k], by.moyen.length ? "moyen" : "facile"], [P.difficile[k], "difficile"], [P.impossible[k], "impossible"]].filter(([i]) => i !== undefined).slice(0, 2));
 
 let seed = [...ep.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
