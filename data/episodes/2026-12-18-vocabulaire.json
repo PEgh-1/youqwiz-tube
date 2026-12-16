@@ -1,0 +1,5784 @@
+{
+ "id": "2026-12-18-vocabulaire",
+ "pillar": "culture",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 1,
+ "style": {
+  "pattern": "stripes",
+  "timer": "ring",
+  "reveal": "pop",
+  "card": "round",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Installe-toi, le quiz du jour commence !",
+   "voice": "Content de te revoir sur YouQwiz ! Installe-toi, le quiz du jour commence !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "👇 Ton score en commentaire, le meilleur passe lundi",
+  "subscribe": {
+   "title": "Abonne-toi et active la cloche",
+   "sub": "pour être prévenu gratuitement du prochain quiz 🎁",
+   "voice": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !"
+  },
+  "levels": {
+   "facile": {
+    "card": "On s'échauffe 🔥",
+    "voice": "Niveau facile. On s'échauffe !"
+   },
+   "moyen": {
+    "card": "Attention aux pièges ⚠️",
+    "voice": "Niveau moyen. Attention, il y a des pièges."
+   },
+   "difficile": {
+    "card": "Ici, beaucoup abandonnent 😅",
+    "voice": "Niveau difficile. Ici, beaucoup abandonnent. Pas toi, j'espère."
+   },
+   "impossible": {
+    "card": "Seuls les génies 🧠",
+    "voice": "Niveau impossible. Seuls les génies…"
+   }
+  },
+  "scoreVoice": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+  "outro": {
+   "title": "Partage à quelqu'un qui doit faire mieux 😏",
+   "voice": "Partage cette vidéo à quelqu'un qui pense faire mieux que toi. On verra."
+  },
+  "packshot": {
+   "headline": "Teste tes amis : qui te connaît VRAIMENT ?",
+   "sub": "ton quiz perso en 2 minutes, gratuit 🎁",
+   "cta": "👉 youqwiz.com",
+   "voice": "Teste tes amis : qui te connaît vraiment ? Crée ton quiz perso en deux minutes, gratuit, sur youqwiz point com."
+  },
+  "rule": "4 réponses, une seule bonne 🧠 Réponds avant la fin du chrono ⭐",
+  "ruleVoice": "Quatre réponses, une seule bonne. Réponds avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !"
+ },
+ "title": "38 questions de VOCABULAIRE 📖✍️🧠 Presque personne n'a tout bon",
+ "question": "",
+ "intro": {
+  "hook": "38 MOTS de FRANÇAIS que 90 % ratent",
+  "sub": "Compte tes points, niveau par niveau ⭐"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "« Être aux anges », c'est…",
+    "choices": [
+     "être ravi",
+     "être fatigué",
+     "avoir peur",
+     "être perdu"
+    ],
+    "correct": 0
+   },
+   "answer": "être ravi",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/0-q.mp3",
+     "sec": 1.890454,
+     "text": "« Être aux anges », c'est…",
+     "words": [
+      [
+       "«",
+       0.057,
+       0.063
+      ],
+      [
+       "Être",
+       0.075,
+       0.226
+      ],
+      [
+       "aux",
+       0.283,
+       0.453
+      ],
+      [
+       "anges",
+       0.528,
+       0.83
+      ],
+      [
+       "»,",
+       0.981,
+       1.283
+      ],
+      [
+       "c'est…",
+       1.377,
+       1.887
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/0-a.mp3",
+     "sec": 2.335964,
+     "text": "La bonne réponse, c'est être ravi.",
+     "words": [
+      [
+       "La",
+       0.043,
+       0.063
+      ],
+      [
+       "bonne",
+       0.089,
+       0.214
+      ],
+      [
+       "réponse,",
+       0.271,
+       0.969
+      ],
+      [
+       "c'est",
+       1.006,
+       1.195
+      ],
+      [
+       "être",
+       1.271,
+       1.572
+      ],
+      [
+       "ravi.",
+       1.723,
+       2.327
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "La philatélie, c'est la collection de…",
+    "choices": [
+     "pièces",
+     "papillons",
+     "timbres",
+     "cartes postales"
+    ],
+    "correct": 2
+   },
+   "answer": "timbres",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/1-q.mp3",
+     "sec": 2.486644,
+     "text": "La philatélie, c'est la collection de…",
+     "words": [
+      [
+       "La",
+       0.12,
+       0.132
+      ],
+      [
+       "philatélie,",
+       0.208,
+       1.038
+      ],
+      [
+       "c'est",
+       1.076,
+       1.189
+      ],
+      [
+       "la",
+       1.214,
+       1.264
+      ],
+      [
+       "collection",
+       1.333,
+       2.019
+      ],
+      [
+       "de…",
+       2.12,
+       2.472
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/1-a.mp3",
+     "sec": 2.040159,
+     "text": "La bonne réponse, c'est timbres.",
+     "words": [
+      [
+       "La",
+       0.131,
+       0.151
+      ],
+      [
+       "bonne",
+       0.176,
+       0.302
+      ],
+      [
+       "réponse,",
+       0.377,
+       1.057
+      ],
+      [
+       "c'est",
+       1.094,
+       1.283
+      ],
+      [
+       "timbres.",
+       1.396,
+       2.038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « bijou » ?",
+    "choices": [
+     "des bijous",
+     "des bijoues",
+     "des bijoutx",
+     "des bijoux"
+    ],
+    "correct": 3
+   },
+   "answer": "des bijoux",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/2-q.mp3",
+     "sec": 2.078549,
+     "text": "Quel est le pluriel de « bijou » ?",
+     "words": [
+      [
+       "Quel",
+       0.023,
+       0.109
+      ],
+      [
+       "est",
+       0.147,
+       0.26
+      ],
+      [
+       "le",
+       0.31,
+       0.411
+      ],
+      [
+       "pluriel",
+       0.461,
+       1.015
+      ],
+      [
+       "de",
+       1.14,
+       1.392
+      ],
+      [
+       "«",
+       1.43,
+       1.467
+      ],
+      [
+       "bijou",
+       1.543,
+       1.92
+      ],
+      [
+       "»",
+       1.996,
+       2.071
+      ],
+      [
+       "?",
+       2.071,
+       2.071
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/2-a.mp3",
+     "sec": 1.534218,
+     "text": "des bijoux, évidemment !",
+     "words": [
+      [
+       "des",
+       0.108,
+       0.123
+      ],
+      [
+       "bijoux,",
+       0.217,
+       0.877
+      ],
+      [
+       "évidemment",
+       0.953,
+       1.33
+      ],
+      [
+       "!",
+       1.481,
+       1.632
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète le proverbe : « L'appétit vient en ___. »",
+    "choices": [
+     "dormant",
+     "rêvant",
+     "mangeant",
+     "parlant"
+    ],
+    "correct": 2
+   },
+   "answer": "mangeant",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/3-q.mp3",
+     "sec": 2.745079,
+     "text": "Complète le proverbe : « L'appétit vient en ___. »",
+     "words": [
+      [
+       "Complète",
+       0.076,
+       0.325
+      ],
+      [
+       "le",
+       0.375,
+       0.476
+      ],
+      [
+       "proverbe",
+       0.514,
+       0.929
+      ],
+      [
+       ":",
+       1.193,
+       1.457
+      ],
+      [
+       "«",
+       1.495,
+       1.533
+      ],
+      [
+       "L'appétit",
+       1.534,
+       1.986
+      ],
+      [
+       "vient",
+       2.036,
+       2.288
+      ],
+      [
+       "en",
+       2.389,
+       2.59
+      ],
+      [
+       "___.",
+       2.616,
+       2.703
+      ],
+      [
+       "»",
+       2.716,
+       2.741
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/3-a.mp3",
+     "sec": 1.481565,
+     "text": "Réponse : mangeant !",
+     "words": [
+      [
+       "Réponse",
+       0.11,
+       0.575
+      ],
+      [
+       ":",
+       0.764,
+       0.952
+      ],
+      [
+       "mangeant",
+       1.002,
+       1.405
+      ],
+      [
+       "!",
+       1.443,
+       1.481
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète : « Elle ___ partie hier soir. »",
+    "choices": [
+     "et",
+     "est",
+     "ai",
+     "es"
+    ],
+    "correct": 1
+   },
+   "answer": "est",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/4-q.mp3",
+     "sec": 3.204218,
+     "text": "Complète : « Elle ___ partie hier soir. »",
+     "words": [
+      [
+       "Complète",
+       0.143,
+       0.548
+      ],
+      [
+       ":",
+       0.85,
+       1.152
+      ],
+      [
+       "«",
+       1.209,
+       1.265
+      ],
+      [
+       "Elle",
+       1.288,
+       1.378
+      ],
+      [
+       "___",
+       1.511,
+       1.907
+      ],
+      [
+       "partie",
+       1.961,
+       2.284
+      ],
+      [
+       "hier",
+       2.36,
+       2.661
+      ],
+      [
+       "soir.",
+       2.752,
+       3.152
+      ],
+      [
+       "»",
+       3.164,
+       3.19
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/4-a.mp3",
+     "sec": 1.825261,
+     "text": "Bravo si tu avais dit est.",
+     "words": [
+      [
+       "Bravo",
+       0.375,
+       0.453
+      ],
+      [
+       "si",
+       0.554,
+       0.755
+      ],
+      [
+       "tu",
+       0.78,
+       0.83
+      ],
+      [
+       "avais",
+       0.88,
+       1.057
+      ],
+      [
+       "dit",
+       1.094,
+       1.208
+      ],
+      [
+       "est.",
+       1.321,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « hibou » ?",
+    "choices": [
+     "des hibous",
+     "des hibouxs",
+     "des hiboux",
+     "des hiboues"
+    ],
+    "correct": 2
+   },
+   "answer": "des hiboux",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/5-q.mp3",
+     "sec": 1.876893,
+     "text": "Quel est le pluriel de « hibou » ?",
+     "words": [
+      [
+       "Quel",
+       0.036,
+       0.057
+      ],
+      [
+       "est",
+       0.095,
+       0.208
+      ],
+      [
+       "le",
+       0.258,
+       0.359
+      ],
+      [
+       "pluriel",
+       0.385,
+       0.812
+      ],
+      [
+       "de",
+       0.963,
+       1.265
+      ],
+      [
+       "«",
+       1.34,
+       1.416
+      ],
+      [
+       "hibou",
+       1.453,
+       1.793
+      ],
+      [
+       "»",
+       1.831,
+       1.869
+      ],
+      [
+       "?",
+       1.869,
+       1.869
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/5-a.mp3",
+     "sec": 1.80907,
+     "text": "Réponse : des hiboux !",
+     "words": [
+      [
+       "Réponse",
+       0.122,
+       0.511
+      ],
+      [
+       ":",
+       0.776,
+       1.04
+      ],
+      [
+       "des",
+       1.078,
+       1.191
+      ],
+      [
+       "hiboux",
+       1.304,
+       1.719
+      ],
+      [
+       "!",
+       1.757,
+       1.795
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « bleu » ?",
+    "choices": [
+     "des bleus",
+     "des bleux",
+     "des bleues",
+     "des bleuxs"
+    ],
+    "correct": 0
+   },
+   "answer": "des bleus",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/6-q.mp3",
+     "sec": 4.343991,
+     "text": "Celle-ci est pour les experts. Quel est le pluriel de « bleu » ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.126,
+       0.465
+      ],
+      [
+       "est",
+       0.56,
+       0.843
+      ],
+      [
+       "pour",
+       0.873,
+       0.994
+      ],
+      [
+       "les",
+       1.031,
+       1.145
+      ],
+      [
+       "experts.",
+       1.229,
+       2.163
+      ],
+      [
+       "Quel",
+       2.277,
+       2.578
+      ],
+      [
+       "est",
+       2.597,
+       2.654
+      ],
+      [
+       "le",
+       2.704,
+       2.805
+      ],
+      [
+       "pluriel",
+       2.83,
+       3.333
+      ],
+      [
+       "de",
+       3.459,
+       3.711
+      ],
+      [
+       "«",
+       3.786,
+       3.861
+      ],
+      [
+       "bleu",
+       3.918,
+       4.34
+      ],
+      [
+       "»",
+       4.465,
+       4.591
+      ],
+      [
+       "?",
+       4.717,
+       4.843
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/6-a.mp3",
+     "sec": 2.176122,
+     "text": "des bleus, évidemment !",
+     "words": [
+      [
+       "des",
+       0.113,
+       0.127
+      ],
+      [
+       "bleus,",
+       0.183,
+       0.655
+      ],
+      [
+       "évidemment",
+       0.768,
+       1.259
+      ],
+      [
+       "!",
+       1.334,
+       1.41
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète le proverbe : « L'habit ne fait pas le ___. »",
+    "choices": [
+     "prince",
+     "sage",
+     "moine",
+     "roi"
+    ],
+    "correct": 2
+   },
+   "answer": "moine",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/7-q.mp3",
+     "sec": 2.659229,
+     "text": "Complète le proverbe : « L'habit ne fait pas le ___. »",
+     "words": [
+      [
+       "Complète",
+       0.123,
+       0.383
+      ],
+      [
+       "le",
+       0.433,
+       0.534
+      ],
+      [
+       "proverbe",
+       0.591,
+       1.062
+      ],
+      [
+       ":",
+       1.213,
+       1.364
+      ],
+      [
+       "«",
+       1.402,
+       1.44
+      ],
+      [
+       "L'habit",
+       1.441,
+       1.743
+      ],
+      [
+       "ne",
+       1.793,
+       1.894
+      ],
+      [
+       "fait",
+       1.939,
+       2.12
+      ],
+      [
+       "pas",
+       2.139,
+       2.195
+      ],
+      [
+       "le",
+       2.245,
+       2.346
+      ],
+      [
+       "___.",
+       2.396,
+       2.648
+      ],
+      [
+       "»",
+       2.648,
+       2.648
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/7-a.mp3",
+     "sec": 1.701497,
+     "text": "Eh oui : moine !",
+     "words": [
+      [
+       "Eh",
+       0.092,
+       0.112
+      ],
+      [
+       "oui",
+       0.168,
+       0.338
+      ],
+      [
+       ":",
+       0.564,
+       0.791
+      ],
+      [
+       "moine",
+       0.841,
+       1.244
+      ],
+      [
+       "!",
+       1.47,
+       1.696
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "« Coûter les yeux de la tête », c'est…",
+    "choices": [
+     "faire très mal",
+     "être très rare",
+     "coûter très cher",
+     "être gratuit"
+    ],
+    "correct": 2
+   },
+   "answer": "coûter très cher",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/8-q.mp3",
+     "sec": 1.983152,
+     "text": "« Coûter les yeux de la tête », c'est…",
+     "words": [
+      [
+       "«",
+       0,
+       0.001
+      ],
+      [
+       "Coûter",
+       0.004,
+       0.315
+      ],
+      [
+       "les",
+       0.353,
+       0.466
+      ],
+      [
+       "yeux",
+       0.516,
+       0.692
+      ],
+      [
+       "de",
+       0.718,
+       0.768
+      ],
+      [
+       "la",
+       0.793,
+       0.843
+      ],
+      [
+       "tête",
+       0.934,
+       1.296
+      ],
+      [
+       "»,",
+       1.397,
+       1.598
+      ],
+      [
+       "c'est…",
+       1.636,
+       1.975
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/8-a.mp3",
+     "sec": 1.983107,
+     "text": "Eh oui : coûter très cher !",
+     "words": [
+      [
+       "Eh",
+       0.074,
+       0.086
+      ],
+      [
+       "oui",
+       0.143,
+       0.312
+      ],
+      [
+       ":",
+       0.501,
+       0.69
+      ],
+      [
+       "coûter",
+       0.715,
+       1.143
+      ],
+      [
+       "très",
+       1.188,
+       1.369
+      ],
+      [
+       "cher",
+       1.475,
+       1.897
+      ],
+      [
+       "!",
+       1.935,
+       1.973
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la bonne orthographe ?",
+    "choices": [
+     "pharmacie",
+     "farmacie",
+     "phamacie",
+     "pharmassie"
+    ],
+    "correct": 0
+   },
+   "answer": "pharmacie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/9-q.mp3",
+     "sec": 3.318707,
+     "text": "Réfléchis bien avant de répondre. Quelle est la bonne orthographe ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.184,
+       0.516
+      ],
+      [
+       "bien",
+       0.546,
+       0.667
+      ],
+      [
+       "avant",
+       0.705,
+       0.894
+      ],
+      [
+       "de",
+       0.944,
+       1.044
+      ],
+      [
+       "répondre.",
+       1.098,
+       1.761
+      ],
+      [
+       "Quelle",
+       1.825,
+       2.101
+      ],
+      [
+       "est",
+       2.139,
+       2.252
+      ],
+      [
+       "la",
+       2.302,
+       2.403
+      ],
+      [
+       "bonne",
+       2.441,
+       2.629
+      ],
+      [
+       "orthographe",
+       2.66,
+       3.233
+      ],
+      [
+       "?",
+       3.271,
+       3.309
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/9-a.mp3",
+     "sec": 1.696259,
+     "text": "Eh oui : pharmacie !",
+     "words": [
+      [
+       "Eh",
+       0.112,
+       0.132
+      ],
+      [
+       "oui",
+       0.169,
+       0.283
+      ],
+      [
+       ":",
+       0.509,
+       0.735
+      ],
+      [
+       "pharmacie",
+       0.792,
+       1.264
+      ],
+      [
+       "!",
+       1.452,
+       1.641
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la bonne orthographe ?",
+    "choices": [
+     "dictionaire",
+     "dicsionnaire",
+     "dictionnaire",
+     "dictionère"
+    ],
+    "correct": 2
+   },
+   "answer": "dictionnaire",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/10-q.mp3",
+     "sec": 1.579478,
+     "text": "Quelle est la bonne orthographe ?",
+     "words": [
+      [
+       "Quelle",
+       0.085,
+       0.211
+      ],
+      [
+       "est",
+       0.229,
+       0.286
+      ],
+      [
+       "la",
+       0.336,
+       0.437
+      ],
+      [
+       "bonne",
+       0.475,
+       0.663
+      ],
+      [
+       "orthographe",
+       0.709,
+       1.418
+      ],
+      [
+       "?",
+       1.494,
+       1.569
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/10-a.mp3",
+     "sec": 2.239637,
+     "text": "La bonne réponse, c'est dictionnaire.",
+     "words": [
+      [
+       "La",
+       0.108,
+       0.12
+      ],
+      [
+       "bonne",
+       0.158,
+       0.347
+      ],
+      [
+       "réponse,",
+       0.413,
+       1.026
+      ],
+      [
+       "c'est",
+       1.063,
+       1.252
+      ],
+      [
+       "dictionnaire.",
+       1.328,
+       2.233
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « œuf » ?",
+    "choices": [
+     "des œufs",
+     "des œufes",
+     "des œuffs",
+     "des euf"
+    ],
+    "correct": 0
+   },
+   "answer": "des œufs",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/11-q.mp3",
+     "sec": 2.150045,
+     "text": "Quel est le pluriel de « œuf » ?",
+     "words": [
+      [
+       "Quel",
+       0.01,
+       0.096
+      ],
+      [
+       "est",
+       0.133,
+       0.247
+      ],
+      [
+       "le",
+       0.297,
+       0.398
+      ],
+      [
+       "pluriel",
+       0.448,
+       1.077
+      ],
+      [
+       "de",
+       1.228,
+       1.53
+      ],
+      [
+       "«",
+       1.567,
+       1.605
+      ],
+      [
+       "œuf",
+       1.681,
+       2.058
+      ],
+      [
+       "»",
+       2.096,
+       2.133
+      ],
+      [
+       "?",
+       2.133,
+       2.133
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/11-a.mp3",
+     "sec": 1.536599,
+     "text": "Eh oui : des œufs !",
+     "words": [
+      [
+       "Eh",
+       0.131,
+       0.151
+      ],
+      [
+       "oui",
+       0.208,
+       0.377
+      ],
+      [
+       ":",
+       0.566,
+       0.755
+      ],
+      [
+       "des",
+       0.811,
+       0.981
+      ],
+      [
+       "œufs",
+       1.094,
+       1.283
+      ],
+      [
+       "!",
+       1.585,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Une personne rustre est…",
+    "choices": [
+     "grossière",
+     "élégante",
+     "timide",
+     "rusée"
+    ],
+    "correct": 0
+   },
+   "answer": "grossière",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/12-q.mp3",
+     "sec": 1.811156,
+     "text": "Une personne rustre est…",
+     "words": [
+      [
+       "Une",
+       0.045,
+       0.059
+      ],
+      [
+       "personne",
+       0.109,
+       0.512
+      ],
+      [
+       "rustre",
+       0.602,
+       1.04
+      ],
+      [
+       "est…",
+       1.191,
+       1.795
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/12-a.mp3",
+     "sec": 1.892766,
+     "text": "Réponse : grossière !",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.528
+      ],
+      [
+       ":",
+       0.755,
+       0.981
+      ],
+      [
+       "grossière",
+       1.044,
+       1.736
+      ],
+      [
+       "!",
+       1.811,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète : « Il en veut ___ ! »",
+    "choices": [
+     "davantage",
+     "d'avantage",
+     "davantages",
+     "d'avantages"
+    ],
+    "correct": 0
+   },
+   "answer": "davantage",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/13-q.mp3",
+     "sec": 1.774671,
+     "text": "Complète : « Il en veut ___ ! »",
+     "words": [
+      [
+       "Complète",
+       0.088,
+       0.413
+      ],
+      [
+       ":",
+       0.639,
+       0.866
+      ],
+      [
+       "«",
+       0.904,
+       0.941
+      ],
+      [
+       "Il",
+       0.967,
+       1.017
+      ],
+      [
+       "en",
+       1.067,
+       1.168
+      ],
+      [
+       "veut",
+       1.243,
+       1.545
+      ],
+      [
+       "___",
+       1.602,
+       1.771
+      ],
+      [
+       "!",
+       1.772,
+       1.772
+      ],
+      [
+       "»",
+       1.772,
+       1.772
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/13-a.mp3",
+     "sec": 1.962834,
+     "text": "Eh oui : davantage !",
+     "words": [
+      [
+       "Eh",
+       0.053,
+       0.065
+      ],
+      [
+       "oui",
+       0.122,
+       0.292
+      ],
+      [
+       ":",
+       0.481,
+       0.669
+      ],
+      [
+       "davantage",
+       0.726,
+       1.348
+      ],
+      [
+       "!",
+       1.424,
+       1.499
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète : « Il ___ est habitué depuis longtemps. »",
+    "choices": [
+     "si",
+     "s'y",
+     "ci",
+     "scie"
+    ],
+    "correct": 1
+   },
+   "answer": "s'y",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/14-q.mp3",
+     "sec": 6.969819,
+     "text": "On continue. Complète : « Il ___ est habitué depuis longtemps. »",
+     "words": [
+      [
+       "On",
+       0.065,
+       0.075
+      ],
+      [
+       "continue.",
+       0.134,
+       0.679
+      ],
+      [
+       "Complète",
+       0.792,
+       1.509
+      ],
+      [
+       ":",
+       1.811,
+       2.112
+      ],
+      [
+       "«",
+       2.113,
+       2.114
+      ],
+      [
+       "Il",
+       2.214,
+       2.415
+      ],
+      [
+       "___",
+       2.547,
+       2.943
+      ],
+      [
+       "est",
+       3,
+       3.17
+      ],
+      [
+       "habitué",
+       3.22,
+       3.774
+      ],
+      [
+       "depuis",
+       3.817,
+       4.075
+      ],
+      [
+       "longtemps.",
+       4.136,
+       4.604
+      ],
+      [
+       "»",
+       5.408,
+       7.019
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/14-a.mp3",
+     "sec": 1.557846,
+     "text": "Bravo si tu avais dit s'y.",
+     "words": [
+      [
+       "Bravo",
+       0.214,
+       0.264
+      ],
+      [
+       "si",
+       0.365,
+       0.566
+      ],
+      [
+       "tu",
+       0.616,
+       0.716
+      ],
+      [
+       "avais",
+       0.742,
+       0.943
+      ],
+      [
+       "dit",
+       0.981,
+       1.094
+      ],
+      [
+       "s'y.",
+       1.207,
+       1.547
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « festival » ?",
+    "choices": [
+     "des festivaux",
+     "des festivals",
+     "des festivales",
+     "des festivauxs"
+    ],
+    "correct": 1
+   },
+   "answer": "des festivals",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/15-q.mp3",
+     "sec": 4.306213,
+     "text": "Beaucoup se trompent ici. Quel est le pluriel de « festival » ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.127,
+       0.29
+      ],
+      [
+       "se",
+       0.366,
+       0.516
+      ],
+      [
+       "trompent",
+       0.547,
+       0.818
+      ],
+      [
+       "ici.",
+       0.894,
+       1.196
+      ],
+      [
+       "Quel",
+       1.321,
+       1.649
+      ],
+      [
+       "est",
+       1.667,
+       1.724
+      ],
+      [
+       "le",
+       1.774,
+       1.875
+      ],
+      [
+       "pluriel",
+       1.925,
+       2.479
+      ],
+      [
+       "de",
+       2.58,
+       2.781
+      ],
+      [
+       "«",
+       2.818,
+       2.856
+      ],
+      [
+       "festival",
+       2.932,
+       3.535
+      ],
+      [
+       "»",
+       3.875,
+       4.215
+      ],
+      [
+       "?",
+       4.252,
+       4.29
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/15-a.mp3",
+     "sec": 2.26932,
+     "text": "La bonne réponse, c'est des festivals.",
+     "words": [
+      [
+       "La",
+       0.129,
+       0.149
+      ],
+      [
+       "bonne",
+       0.187,
+       0.375
+      ],
+      [
+       "réponse,",
+       0.441,
+       1.13
+      ],
+      [
+       "c'est",
+       1.149,
+       1.205
+      ],
+      [
+       "des",
+       1.262,
+       1.432
+      ],
+      [
+       "festivals.",
+       1.5,
+       2.262
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète : « Elle s'est ___ les mains. »",
+    "choices": [
+     "lavée",
+     "lavés",
+     "lavées",
+     "lavé"
+    ],
+    "correct": 3
+   },
+   "answer": "lavé",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/16-q.mp3",
+     "sec": 2.33483,
+     "text": "Complète : « Elle s'est ___ les mains. »",
+     "words": [
+      [
+       "Complète",
+       0.12,
+       0.52
+      ],
+      [
+       ":",
+       0.746,
+       0.973
+      ],
+      [
+       "«",
+       1.01,
+       1.048
+      ],
+      [
+       "Elle",
+       1.063,
+       1.124
+      ],
+      [
+       "s'est",
+       1.237,
+       1.501
+      ],
+      [
+       "___",
+       1.576,
+       1.803
+      ],
+      [
+       "les",
+       1.822,
+       1.878
+      ],
+      [
+       "mains.",
+       1.942,
+       2.293
+      ],
+      [
+       "»",
+       2.306,
+       2.331
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/16-a.mp3",
+     "sec": 2.561565,
+     "text": "La bonne réponse, c'est lavé.",
+     "words": [
+      [
+       "La",
+       0.065,
+       0.216
+      ],
+      [
+       "bonne",
+       0.253,
+       0.442
+      ],
+      [
+       "réponse,",
+       0.517,
+       1.423
+      ],
+      [
+       "c'est",
+       1.461,
+       1.725
+      ],
+      [
+       "lavé.",
+       1.895,
+       2.555
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la bonne orthographe ?",
+    "choices": [
+     "reconnaissance",
+     "reconaissance",
+     "reconnaisance",
+     "reconnaissence"
+    ],
+    "correct": 0
+   },
+   "answer": "reconnaissance",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/17-q.mp3",
+     "sec": 1.258912,
+     "text": "Quelle est la bonne orthographe ?",
+     "words": [
+      [
+       "Quelle",
+       0.026,
+       0.111
+      ],
+      [
+       "est",
+       0.13,
+       0.187
+      ],
+      [
+       "la",
+       0.237,
+       0.338
+      ],
+      [
+       "bonne",
+       0.363,
+       0.489
+      ],
+      [
+       "orthographe",
+       0.534,
+       1.168
+      ],
+      [
+       "?",
+       1.206,
+       1.244
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/17-a.mp3",
+     "sec": 2.271179,
+     "text": "Bravo si tu avais dit reconnaissance.",
+     "words": [
+      [
+       "Bravo",
+       0.364,
+       0.442
+      ],
+      [
+       "si",
+       0.492,
+       0.593
+      ],
+      [
+       "tu",
+       0.643,
+       0.744
+      ],
+      [
+       "avais",
+       0.77,
+       0.971
+      ],
+      [
+       "dit",
+       1.008,
+       1.122
+      ],
+      [
+       "reconnaissance.",
+       1.192,
+       2.254
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « monsieur » ?",
+    "choices": [
+     "monsieurs",
+     "messieur",
+     "messieures",
+     "messieurs"
+    ],
+    "correct": 3
+   },
+   "answer": "messieurs",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/18-q.mp3",
+     "sec": 2.307619,
+     "text": "Quel est le pluriel de « monsieur » ?",
+     "words": [
+      [
+       "Quel",
+       0.03,
+       0.193
+      ],
+      [
+       "est",
+       0.231,
+       0.344
+      ],
+      [
+       "le",
+       0.394,
+       0.495
+      ],
+      [
+       "pluriel",
+       0.57,
+       1.4
+      ],
+      [
+       "de",
+       1.45,
+       1.551
+      ],
+      [
+       "«",
+       1.589,
+       1.627
+      ],
+      [
+       "monsieur",
+       1.702,
+       2.231
+      ],
+      [
+       "»",
+       2.249,
+       2.268
+      ],
+      [
+       "?",
+       2.287,
+       2.306
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/18-a.mp3",
+     "sec": 2.005283,
+     "text": "La bonne réponse, c'est messieurs.",
+     "words": [
+      [
+       "La",
+       0.079,
+       0.104
+      ],
+      [
+       "bonne",
+       0.13,
+       0.255
+      ],
+      [
+       "réponse,",
+       0.331,
+       1.161
+      ],
+      [
+       "c'est",
+       1.199,
+       1.312
+      ],
+      [
+       "messieurs.",
+       1.387,
+       1.991
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète : « Il ___ lavé tout seul. »",
+    "choices": [
+     "c'est",
+     "sait",
+     "ses",
+     "s'est"
+    ],
+    "correct": 3
+   },
+   "answer": "s'est",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/19-q.mp3",
+     "sec": 4.946961,
+     "text": "Question suivante. Complète : « Il ___ lavé tout seul. »",
+     "words": [
+      [
+       "Question",
+       0.207,
+       0.26
+      ],
+      [
+       "suivante.",
+       0.29,
+       0.789
+      ],
+      [
+       "Complète",
+       0.94,
+       1.77
+      ],
+      [
+       ":",
+       2.147,
+       2.524
+      ],
+      [
+       "«",
+       2.619,
+       2.713
+      ],
+      [
+       "Il",
+       2.776,
+       2.902
+      ],
+      [
+       "___",
+       3.053,
+       3.506
+      ],
+      [
+       "lavé",
+       3.581,
+       3.958
+      ],
+      [
+       "tout",
+       4.049,
+       4.411
+      ],
+      [
+       "seul.",
+       4.502,
+       4.902
+      ],
+      [
+       "»",
+       4.914,
+       4.94
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/19-a.mp3",
+     "sec": 1.576825,
+     "text": "Réponse : s'est !",
+     "words": [
+      [
+       "Réponse",
+       0.183,
+       0.741
+      ],
+      [
+       ":",
+       1.005,
+       1.269
+      ],
+      [
+       "s'est",
+       1.307,
+       1.42
+      ],
+      [
+       "!",
+       1.496,
+       1.571
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « landau » ?",
+    "choices": [
+     "des landaux",
+     "des landaus",
+     "des landeaus",
+     "des landots"
+    ],
+    "correct": 1
+   },
+   "answer": "des landaus",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/20-q.mp3",
+     "sec": 2.959501,
+     "text": "Nouvelle question. Quel est le pluriel de « landau » ?",
+     "words": [
+      [
+       "Nouvelle",
+       0.024,
+       0.231
+      ],
+      [
+       "question.",
+       0.273,
+       0.684
+      ],
+      [
+       "Quel",
+       0.809,
+       1.137
+      ],
+      [
+       "est",
+       1.156,
+       1.212
+      ],
+      [
+       "le",
+       1.262,
+       1.363
+      ],
+      [
+       "pluriel",
+       1.413,
+       1.891
+      ],
+      [
+       "de",
+       1.941,
+       2.042
+      ],
+      [
+       "«",
+       2.118,
+       2.193
+      ],
+      [
+       "landau",
+       2.269,
+       2.722
+      ],
+      [
+       "»",
+       2.741,
+       2.759
+      ],
+      [
+       "?",
+       2.778,
+       2.797
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/20-a.mp3",
+     "sec": 1.432063,
+     "text": "des landaus, évidemment !",
+     "words": [
+      [
+       "des",
+       0.118,
+       0.141
+      ],
+      [
+       "landaus,",
+       0.201,
+       0.82
+      ],
+      [
+       "évidemment",
+       0.896,
+       1.273
+      ],
+      [
+       "!",
+       1.349,
+       1.424
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Des cheveux hirsutes sont des cheveux…",
+    "choices": [
+     "soyeux",
+     "gras",
+     "très courts",
+     "ébouriffés"
+    ],
+    "correct": 3
+   },
+   "answer": "ébouriffés",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/21-q.mp3",
+     "sec": 1.886848,
+     "text": "Des cheveux hirsutes sont des cheveux…",
+     "words": [
+      [
+       "Des",
+       0.124,
+       0.146
+      ],
+      [
+       "cheveux",
+       0.203,
+       0.486
+      ],
+      [
+       "hirsutes",
+       0.505,
+       0.977
+      ],
+      [
+       "sont",
+       1.037,
+       1.278
+      ],
+      [
+       "des",
+       1.297,
+       1.354
+      ],
+      [
+       "cheveux…",
+       1.411,
+       1.882
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/21-a.mp3",
+     "sec": 2.129478,
+     "text": "Bravo si tu avais dit ébouriffés.",
+     "words": [
+      [
+       "Bravo",
+       0.366,
+       0.461
+      ],
+      [
+       "si",
+       0.536,
+       0.687
+      ],
+      [
+       "tu",
+       0.712,
+       0.762
+      ],
+      [
+       "avais",
+       0.812,
+       0.989
+      ],
+      [
+       "dit",
+       1.046,
+       1.215
+      ],
+      [
+       "ébouriffés.",
+       1.366,
+       2.121
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Complète : « Il ___ vu hier au marché. »",
+    "choices": [
+     "la",
+     "l'as",
+     "l'a",
+     "las"
+    ],
+    "correct": 2
+   },
+   "answer": "l'a",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/22-q.mp3",
+     "sec": 3.006168,
+     "text": "Complète : « Il ___ vu hier au marché. »",
+     "words": [
+      [
+       "Complète",
+       0.091,
+       0.415
+      ],
+      [
+       ":",
+       0.679,
+       0.944
+      ],
+      [
+       "«",
+       1.019,
+       1.095
+      ],
+      [
+       "Il",
+       1.145,
+       1.245
+      ],
+      [
+       "___",
+       1.34,
+       1.623
+      ],
+      [
+       "vu",
+       1.673,
+       1.774
+      ],
+      [
+       "hier",
+       1.895,
+       2.378
+      ],
+      [
+       "au",
+       2.403,
+       2.453
+      ],
+      [
+       "marché.",
+       2.507,
+       2.906
+      ],
+      [
+       "»",
+       3.635,
+       5.095
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/22-a.mp3",
+     "sec": 1.506939,
+     "text": "Bravo si tu avais dit l'a.",
+     "words": [
+      [
+       "Bravo",
+       0.371,
+       0.449
+      ],
+      [
+       "si",
+       0.525,
+       0.676
+      ],
+      [
+       "tu",
+       0.701,
+       0.751
+      ],
+      [
+       "avais",
+       0.801,
+       0.978
+      ],
+      [
+       "dit",
+       1.015,
+       1.129
+      ],
+      [
+       "l'a.",
+       1.166,
+       1.506
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « bonhomme » ?",
+    "choices": [
+     "bonhommes",
+     "bonshommes",
+     "bonshomme",
+     "bonhomes"
+    ],
+    "correct": 1
+   },
+   "answer": "bonshommes",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/23-q.mp3",
+     "sec": 4.522358,
+     "text": "Celle-ci est pour les experts. Quel est le pluriel de « bonhomme » ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.168,
+       0.44
+      ],
+      [
+       "est",
+       0.534,
+       0.818
+      ],
+      [
+       "pour",
+       0.848,
+       0.968
+      ],
+      [
+       "les",
+       1.006,
+       1.119
+      ],
+      [
+       "experts.",
+       1.204,
+       1.874
+      ],
+      [
+       "Quel",
+       2.101,
+       2.629
+      ],
+      [
+       "est",
+       2.667,
+       2.78
+      ],
+      [
+       "le",
+       2.805,
+       2.855
+      ],
+      [
+       "pluriel",
+       2.905,
+       3.384
+      ],
+      [
+       "de",
+       3.534,
+       3.836
+      ],
+      [
+       "«",
+       3.874,
+       3.912
+      ],
+      [
+       "bonhomme",
+       3.968,
+       4.44
+      ],
+      [
+       "»",
+       4.459,
+       4.478
+      ],
+      [
+       "?",
+       4.497,
+       4.516
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/23-a.mp3",
+     "sec": 2.276236,
+     "text": "La bonne réponse, c'est bonshommes.",
+     "words": [
+      [
+       "La",
+       0.065,
+       0.075
+      ],
+      [
+       "bonne",
+       0.113,
+       0.302
+      ],
+      [
+       "réponse,",
+       0.368,
+       0.906
+      ],
+      [
+       "c'est",
+       0.943,
+       1.132
+      ],
+      [
+       "bonshommes.",
+       1.283,
+       2.264
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la bonne orthographe ?",
+    "choices": [
+     "dévelopement",
+     "développment",
+     "développement",
+     "développemment"
+    ],
+    "correct": 2
+   },
+   "answer": "développement",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/24-q.mp3",
+     "sec": 2.003628,
+     "text": "Quelle est la bonne orthographe ?",
+     "words": [
+      [
+       "Quelle",
+       0.02,
+       0.182
+      ],
+      [
+       "est",
+       0.2,
+       0.257
+      ],
+      [
+       "la",
+       0.307,
+       0.408
+      ],
+      [
+       "bonne",
+       0.458,
+       0.71
+      ],
+      [
+       "orthographe",
+       0.755,
+       1.389
+      ],
+      [
+       "?",
+       1.691,
+       1.993
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/24-a.mp3",
+     "sec": 2.034649,
+     "text": "Bravo si tu avais dit développement.",
+     "words": [
+      [
+       "Bravo",
+       0.312,
+       0.375
+      ],
+      [
+       "si",
+       0.425,
+       0.526
+      ],
+      [
+       "tu",
+       0.576,
+       0.677
+      ],
+      [
+       "avais",
+       0.727,
+       0.903
+      ],
+      [
+       "dit",
+       0.96,
+       1.13
+      ],
+      [
+       "développement.",
+       1.189,
+       2.035
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Une dichotomie est…",
+    "choices": [
+     "un mélange de trois",
+     "une division en deux parties",
+     "une fusion",
+     "une addition"
+    ],
+    "correct": 1
+   },
+   "answer": "une division en deux parties",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/25-q.mp3",
+     "sec": 1.520091,
+     "text": "Une dichotomie est…",
+     "words": [
+      [
+       "Une",
+       0.124,
+       0.152
+      ],
+      [
+       "dichotomie",
+       0.213,
+       0.907
+      ],
+      [
+       "est…",
+       1.02,
+       1.511
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/25-a.mp3",
+     "sec": 2.469002,
+     "text": "une division en deux parties, évidemment !",
+     "words": [
+      [
+       "une",
+       0.166,
+       0.195
+      ],
+      [
+       "division",
+       0.262,
+       0.798
+      ],
+      [
+       "en",
+       0.848,
+       0.949
+      ],
+      [
+       "deux",
+       0.995,
+       1.176
+      ],
+      [
+       "parties,",
+       1.242,
+       1.779
+      ],
+      [
+       "évidemment",
+       1.893,
+       2.308
+      ],
+      [
+       "!",
+       2.383,
+       2.459
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un ton « péremptoire » est un ton…",
+    "choices": [
+     "hésitant",
+     "qui n'admet pas de réplique",
+     "moqueur",
+     "très doux"
+    ],
+    "correct": 1
+   },
+   "answer": "qui n'admet pas de réplique",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/26-q.mp3",
+     "sec": 4.452721,
+     "text": "Attention, question piège. Un ton « péremptoire » est un ton…",
+     "words": [
+      [
+       "Attention,",
+       0.309,
+       0.453
+      ],
+      [
+       "question",
+       0.494,
+       0.83
+      ],
+      [
+       "piège.",
+       0.906,
+       1.698
+      ],
+      [
+       "Un",
+       1.811,
+       2.038
+      ],
+      [
+       "ton",
+       2.132,
+       2.415
+      ],
+      [
+       "«",
+       2.491,
+       2.566
+      ],
+      [
+       "péremptoire",
+       2.616,
+       3.472
+      ],
+      [
+       "»",
+       3.547,
+       3.623
+      ],
+      [
+       "est",
+       3.679,
+       3.849
+      ],
+      [
+       "un",
+       3.875,
+       3.925
+      ],
+      [
+       "ton…",
+       4.019,
+       4.453
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/26-a.mp3",
+     "sec": 3.202132,
+     "text": "La bonne réponse, c'est qui n'admet pas de réplique.",
+     "words": [
+      [
+       "La",
+       0.165,
+       0.191
+      ],
+      [
+       "bonne",
+       0.216,
+       0.342
+      ],
+      [
+       "réponse,",
+       0.427,
+       1.323
+      ],
+      [
+       "c'est",
+       1.361,
+       1.474
+      ],
+      [
+       "qui",
+       1.531,
+       1.7
+      ],
+      [
+       "n'admet",
+       1.776,
+       2.229
+      ],
+      [
+       "pas",
+       2.266,
+       2.38
+      ],
+      [
+       "de",
+       2.405,
+       2.455
+      ],
+      [
+       "réplique.",
+       2.531,
+       3.21
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Une situation « ubuesque » est…",
+    "choices": [
+     "absurde et grotesque",
+     "très polie",
+     "très silencieuse",
+     "très propre"
+    ],
+    "correct": 0
+   },
+   "answer": "absurde et grotesque",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/27-q.mp3",
+     "sec": 2.175397,
+     "text": "Une situation « ubuesque » est…",
+     "words": [
+      [
+       "Une",
+       0.051,
+       0.062
+      ],
+      [
+       "situation",
+       0.122,
+       0.666
+      ],
+      [
+       "«",
+       0.779,
+       0.892
+      ],
+      [
+       "ubuesque",
+       0.968,
+       1.647
+      ],
+      [
+       "»",
+       1.722,
+       1.798
+      ],
+      [
+       "est…",
+       1.855,
+       2.175
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/27-a.mp3",
+     "sec": 2.492018,
+     "text": "absurde et grotesque, évidemment !",
+     "words": [
+      [
+       "absurde",
+       0.259,
+       0.679
+      ],
+      [
+       "et",
+       0.755,
+       0.906
+      ],
+      [
+       "grotesque,",
+       0.992,
+       1.736
+      ],
+      [
+       "évidemment",
+       1.849,
+       2.34
+      ],
+      [
+       "!",
+       2.415,
+       2.491
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un geste « ostensible » est un geste…",
+    "choices": [
+     "qu'on montre sans se cacher",
+     "secret",
+     "douteux",
+     "pointu"
+    ],
+    "correct": 0
+   },
+   "answer": "qu'on montre sans se cacher",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/28-q.mp3",
+     "sec": 3.911202,
+     "text": "Nouvelle question. Un geste « ostensible » est un geste…",
+     "words": [
+      [
+       "Nouvelle",
+       0.088,
+       0.187
+      ],
+      [
+       "question.",
+       0.237,
+       0.715
+      ],
+      [
+       "Un",
+       0.891,
+       1.243
+      ],
+      [
+       "geste",
+       1.319,
+       1.734
+      ],
+      [
+       "«",
+       1.79,
+       1.847
+      ],
+      [
+       "ostensible",
+       1.904,
+       2.677
+      ],
+      [
+       "»",
+       2.828,
+       2.979
+      ],
+      [
+       "est",
+       3.017,
+       3.13
+      ],
+      [
+       "un",
+       3.18,
+       3.281
+      ],
+      [
+       "geste…",
+       3.356,
+       3.809
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/28-a.mp3",
+     "sec": 2.879184,
+     "text": "Réponse : qu'on montre sans se cacher !",
+     "words": [
+      [
+       "Réponse",
+       0.139,
+       0.604
+      ],
+      [
+       ":",
+       0.868,
+       1.132
+      ],
+      [
+       "qu'on",
+       1.158,
+       1.283
+      ],
+      [
+       "montre",
+       1.343,
+       1.736
+      ],
+      [
+       "sans",
+       1.826,
+       2.189
+      ],
+      [
+       "se",
+       2.239,
+       2.34
+      ],
+      [
+       "cacher",
+       2.377,
+       2.717
+      ],
+      [
+       "!",
+       2.792,
+       2.868
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un dilettante est quelqu'un qui…",
+    "choices": [
+     "pratique un art pour son plaisir",
+     "juge sévèrement",
+     "collectionne les objets",
+     "travaille la nuit"
+    ],
+    "correct": 0
+   },
+   "answer": "pratique un art pour son plaisir",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/29-q.mp3",
+     "sec": 2.200249,
+     "text": "Un dilettante est quelqu'un qui…",
+     "words": [
+      [
+       "Un",
+       0.139,
+       0.151
+      ],
+      [
+       "dilettante",
+       0.211,
+       1.057
+      ],
+      [
+       "est",
+       1.094,
+       1.208
+      ],
+      [
+       "quelqu'un",
+       1.253,
+       1.509
+      ],
+      [
+       "qui…",
+       1.604,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/29-a.mp3",
+     "sec": 2.581315,
+     "text": "Eh oui : pratique un art pour son plaisir !",
+     "words": [
+      [
+       "Eh",
+       0.067,
+       0.079
+      ],
+      [
+       "oui",
+       0.136,
+       0.306
+      ],
+      [
+       ":",
+       0.419,
+       0.532
+      ],
+      [
+       "pratique",
+       0.574,
+       0.91
+      ],
+      [
+       "un",
+       0.96,
+       1.061
+      ],
+      [
+       "art",
+       1.136,
+       1.363
+      ],
+      [
+       "pour",
+       1.438,
+       1.74
+      ],
+      [
+       "son",
+       1.778,
+       1.891
+      ],
+      [
+       "plaisir",
+       1.966,
+       2.495
+      ],
+      [
+       "!",
+       2.532,
+       2.57
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un cuistre est une personne…",
+    "choices": [
+     "gourmande",
+     "pressée",
+     "pédante",
+     "généreuse"
+    ],
+    "correct": 2
+   },
+   "answer": "pédante",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/30-q.mp3",
+     "sec": 2.783764,
+     "text": "Nouvelle question. Un cuistre est une personne…",
+     "words": [
+      [
+       "Nouvelle",
+       0.115,
+       0.213
+      ],
+      [
+       "question.",
+       0.263,
+       0.741
+      ],
+      [
+       "Un",
+       0.892,
+       1.194
+      ],
+      [
+       "cuistre",
+       1.269,
+       1.722
+      ],
+      [
+       "est",
+       1.798,
+       2.024
+      ],
+      [
+       "une",
+       2.062,
+       2.175
+      ],
+      [
+       "personne…",
+       2.225,
+       2.779
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/30-a.mp3",
+     "sec": 1.958685,
+     "text": "Réponse : pédante !",
+     "words": [
+      [
+       "Réponse",
+       0.125,
+       0.603
+      ],
+      [
+       ":",
+       0.641,
+       0.679
+      ],
+      [
+       "pédante",
+       0.98,
+       1.811
+      ],
+      [
+       "!",
+       1.886,
+       1.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Une personne impécunieuse est…",
+    "choices": [
+     "sans argent",
+     "impolie",
+     "impatiente",
+     "impure"
+    ],
+    "correct": 0
+   },
+   "answer": "sans argent",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/31-q.mp3",
+     "sec": 2.147324,
+     "text": "Une personne impécunieuse est…",
+     "words": [
+      [
+       "Une",
+       0.148,
+       0.176
+      ],
+      [
+       "personne",
+       0.235,
+       0.705
+      ],
+      [
+       "impécunieuse",
+       0.761,
+       1.761
+      ],
+      [
+       "est…",
+       1.837,
+       2.139
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/31-a.mp3",
+     "sec": 1.719615,
+     "text": "Réponse : sans argent !",
+     "words": [
+      [
+       "Réponse",
+       0.109,
+       0.499
+      ],
+      [
+       ":",
+       0.801,
+       1.103
+      ],
+      [
+       "sans",
+       1.133,
+       1.254
+      ],
+      [
+       "argent",
+       1.307,
+       1.631
+      ],
+      [
+       "!",
+       1.669,
+       1.707
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un discours « abscons » est…",
+    "choices": [
+     "très court",
+     "difficile à comprendre",
+     "très drôle",
+     "très bruyant"
+    ],
+    "correct": 1
+   },
+   "answer": "difficile à comprendre",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/32-q.mp3",
+     "sec": 2.306825,
+     "text": "Un discours « abscons » est…",
+     "words": [
+      [
+       "Un",
+       0.028,
+       0.04
+      ],
+      [
+       "discours",
+       0.131,
+       0.719
+      ],
+      [
+       "«",
+       0.795,
+       0.87
+      ],
+      [
+       "abscons",
+       0.984,
+       1.625
+      ],
+      [
+       "»",
+       1.738,
+       1.851
+      ],
+      [
+       "est…",
+       1.965,
+       2.304
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/32-a.mp3",
+     "sec": 2.328345,
+     "text": "Bravo si tu avais dit difficile à comprendre.",
+     "words": [
+      [
+       "Bravo",
+       0.301,
+       0.364
+      ],
+      [
+       "si",
+       0.414,
+       0.515
+      ],
+      [
+       "tu",
+       0.565,
+       0.666
+      ],
+      [
+       "avais",
+       0.716,
+       0.892
+      ],
+      [
+       "dit",
+       0.93,
+       1.043
+      ],
+      [
+       "difficile",
+       1.096,
+       1.571
+      ],
+      [
+       "à",
+       1.609,
+       1.647
+      ],
+      [
+       "comprendre.",
+       1.697,
+       2.326
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Un discours « lénifiant » est…",
+    "choices": [
+     "irritant",
+     "glacial",
+     "brûlant",
+     "apaisant"
+    ],
+    "correct": 3
+   },
+   "answer": "apaisant",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/33-q.mp3",
+     "sec": 2.15322,
+     "text": "Un discours « lénifiant » est…",
+     "words": [
+      [
+       "Un",
+       0.028,
+       0.039
+      ],
+      [
+       "discours",
+       0.114,
+       0.718
+      ],
+      [
+       "«",
+       0.793,
+       0.869
+      ],
+      [
+       "lénifiant",
+       0.907,
+       1.624
+      ],
+      [
+       "»",
+       1.699,
+       1.775
+      ],
+      [
+       "est…",
+       1.831,
+       2.152
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/33-a.mp3",
+     "sec": 2.31458,
+     "text": "La bonne réponse, c'est apaisant.",
+     "words": [
+      [
+       "La",
+       0.098,
+       0.199
+      ],
+      [
+       "bonne",
+       0.237,
+       0.426
+      ],
+      [
+       "réponse,",
+       0.482,
+       1.256
+      ],
+      [
+       "c'est",
+       1.294,
+       1.482
+      ],
+      [
+       "apaisant.",
+       1.608,
+       2.312
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "L'ailurophobie est la peur des…",
+    "choices": [
+     "chiens",
+     "oiseaux",
+     "chats",
+     "souris"
+    ],
+    "correct": 2
+   },
+   "answer": "chats",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/34-q.mp3",
+     "sec": 4.468005,
+     "text": "Réfléchis bien avant de répondre. L'ailurophobie est la peur des…",
+     "words": [
+      [
+       "Réfléchis",
+       0.131,
+       0.453
+      ],
+      [
+       "bien",
+       0.483,
+       0.604
+      ],
+      [
+       "avant",
+       0.642,
+       0.83
+      ],
+      [
+       "de",
+       0.856,
+       0.906
+      ],
+      [
+       "répondre.",
+       0.959,
+       1.509
+      ],
+      [
+       "L'ailurophobie",
+       1.849,
+       3.094
+      ],
+      [
+       "est",
+       3.17,
+       3.396
+      ],
+      [
+       "la",
+       3.446,
+       3.547
+      ],
+      [
+       "peur",
+       3.597,
+       3.849
+      ],
+      [
+       "des…",
+       3.981,
+       4.453
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/34-a.mp3",
+     "sec": 1.913628,
+     "text": "La bonne réponse, c'est chats.",
+     "words": [
+      [
+       "La",
+       0.134,
+       0.164
+      ],
+      [
+       "bonne",
+       0.19,
+       0.315
+      ],
+      [
+       "réponse,",
+       0.391,
+       1.146
+      ],
+      [
+       "c'est",
+       1.221,
+       1.447
+      ],
+      [
+       "chats.",
+       1.523,
+       1.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que fait une cloche qui « tintinnabule » ?",
+    "choices": [
+     "elle se brise",
+     "elle se tait",
+     "elle tinte",
+     "elle tombe"
+    ],
+    "correct": 2
+   },
+   "answer": "elle tinte",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/35-q.mp3",
+     "sec": 2.457506,
+     "text": "Que fait une cloche qui « tintinnabule » ?",
+     "words": [
+      [
+       "Que",
+       0.017,
+       0.028
+      ],
+      [
+       "fait",
+       0.088,
+       0.33
+      ],
+      [
+       "une",
+       0.368,
+       0.481
+      ],
+      [
+       "cloche",
+       0.556,
+       1.084
+      ],
+      [
+       "qui",
+       1.122,
+       1.235
+      ],
+      [
+       "«",
+       1.311,
+       1.386
+      ],
+      [
+       "tintinnabule",
+       1.447,
+       2.292
+      ],
+      [
+       "»",
+       2.368,
+       2.443
+      ],
+      [
+       "?",
+       2.443,
+       2.443
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/35-a.mp3",
+     "sec": 2.423583,
+     "text": "Bravo si tu avais dit elle tinte.",
+     "words": [
+      [
+       "Bravo",
+       0.375,
+       0.453
+      ],
+      [
+       "si",
+       0.503,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "avais",
+       0.805,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "elle",
+       1.253,
+       1.736
+      ],
+      [
+       "tinte.",
+       1.849,
+       2.415
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Que désigne l'« ubac » en montagne ?",
+    "choices": [
+     "le versant ensoleillé",
+     "le glacier",
+     "le col",
+     "le versant à l'ombre"
+    ],
+    "correct": 3
+   },
+   "answer": "le versant à l'ombre",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/36-q.mp3",
+     "sec": 3.376735,
+     "text": "Question suivante. Que désigne l'« ubac » en montagne ?",
+     "words": [
+      [
+       "Question",
+       0.217,
+       0.271
+      ],
+      [
+       "suivante.",
+       0.316,
+       0.988
+      ],
+      [
+       "Que",
+       1.035,
+       1.176
+      ],
+      [
+       "désigne",
+       1.233,
+       1.629
+      ],
+      [
+       "l'«",
+       1.78,
+       2.044
+      ],
+      [
+       "ubac",
+       2.082,
+       2.459
+      ],
+      [
+       "»",
+       2.535,
+       2.61
+      ],
+      [
+       "en",
+       2.636,
+       2.686
+      ],
+      [
+       "montagne",
+       2.746,
+       3.29
+      ],
+      [
+       "?",
+       3.327,
+       3.365
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/36-a.mp3",
+     "sec": 1.677574,
+     "text": "C'était le versant à l'ombre.",
+     "words": [
+      [
+       "C'était",
+       0.132,
+       0.302
+      ],
+      [
+       "le",
+       0.327,
+       0.377
+      ],
+      [
+       "versant",
+       0.453,
+       0.906
+      ],
+      [
+       "à",
+       0.943,
+       0.981
+      ],
+      [
+       "l'ombre.",
+       1.019,
+       1.66
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Une logomachie est…",
+    "choices": [
+     "la peur des mots",
+     "une dispute sur les mots",
+     "un jeu de lettres",
+     "un dictionnaire"
+    ],
+    "correct": 1
+   },
+   "answer": "une dispute sur les mots",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/37-q.mp3",
+     "sec": 2.866168,
+     "text": "Beaucoup se trompent ici. Une logomachie est…",
+     "words": [
+      [
+       "Beaucoup",
+       0.06,
+       0.297
+      ],
+      [
+       "se",
+       0.347,
+       0.448
+      ],
+      [
+       "trompent",
+       0.493,
+       0.825
+      ],
+      [
+       "ici.",
+       0.9,
+       1.202
+      ],
+      [
+       "Une",
+       1.315,
+       1.655
+      ],
+      [
+       "logomachie",
+       1.731,
+       2.41
+      ],
+      [
+       "est…",
+       2.504,
+       2.863
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/37-a.mp3",
+     "sec": 2.189683,
+     "text": "une dispute sur les mots, évidemment !",
+     "words": [
+      [
+       "une",
+       0.136,
+       0.17
+      ],
+      [
+       "dispute",
+       0.236,
+       0.699
+      ],
+      [
+       "sur",
+       0.736,
+       0.85
+      ],
+      [
+       "les",
+       0.887,
+       1.001
+      ],
+      [
+       "mots,",
+       1.061,
+       1.453
+      ],
+      [
+       "évidemment",
+       1.529,
+       1.982
+      ],
+      [
+       "!",
+       2.095,
+       2.208
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "« Opiniâtre » veut dire timide.",
+   "answer": false,
+   "fact": "Une personne opiniâtre est têtue et s'accroche à son idée jusqu'au bout.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/i0-q.mp3",
+     "sec": 4.057143,
+     "text": "Intermède ! Vrai ou faux : « Opiniâtre » veut dire timide.",
+     "words": [
+      [
+       "Intermède",
+       0.09,
+       0.501
+      ],
+      [
+       "!",
+       0.765,
+       1.029
+      ],
+      [
+       "Vrai",
+       1.067,
+       1.256
+      ],
+      [
+       "ou",
+       1.306,
+       1.407
+      ],
+      [
+       "faux",
+       1.467,
+       1.709
+      ],
+      [
+       ":",
+       1.86,
+       2.01
+      ],
+      [
+       "«",
+       2.011,
+       2.011
+      ],
+      [
+       "Opiniâtre",
+       2.087,
+       2.691
+      ],
+      [
+       "»",
+       2.766,
+       2.842
+      ],
+      [
+       "veut",
+       2.887,
+       3.068
+      ],
+      [
+       "dire",
+       3.128,
+       3.37
+      ],
+      [
+       "timide.",
+       3.464,
+       4.049
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/i0-a.mp3",
+     "sec": 0.959569,
+     "text": "C'est faux !",
+     "words": [
+      [
+       "C'est",
+       0.021,
+       0.209
+      ],
+      [
+       "faux",
+       0.27,
+       0.511
+      ],
+      [
+       "!",
+       0.549,
+       0.587
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-vocabulaire/i0-f.mp3",
+     "sec": 5.441746,
+     "text": "Au passage, Une personne opiniâtre est têtue et s'accroche à son idée jusqu'au bout.",
+     "words": [
+      [
+       "Au",
+       0.065,
+       0.075
+      ],
+      [
+       "passage,",
+       0.132,
+       0.604
+      ],
+      [
+       "Une",
+       0.717,
+       1.057
+      ],
+      [
+       "personne",
+       1.107,
+       1.509
+      ],
+      [
+       "opiniâtre",
+       1.585,
+       2.264
+      ],
+      [
+       "est",
+       2.321,
+       2.491
+      ],
+      [
+       "têtue",
+       2.566,
+       3.019
+      ],
+      [
+       "et",
+       3.17,
+       3.472
+      ],
+      [
+       "s'accroche",
+       3.547,
+       4.075
+      ],
+      [
+       "à",
+       4.132,
+       4.189
+      ],
+      [
+       "son",
+       4.217,
+       4.302
+      ],
+      [
+       "idée",
+       4.352,
+       4.604
+      ],
+      [
+       "jusqu'au",
+       4.679,
+       5.245
+      ],
+      [
+       "bout.",
+       5.268,
+       5.434
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Comment s'appelle le petit du chien ?",
+   "choices": [
+    "Louveteau",
+    "Chaton",
+    "Chiot"
+   ],
+   "correct": 2,
+   "fact": "Le petit du loup est un louveteau et celui du renard est un renardeau.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/i1-q.mp3",
+     "sec": 5.928798,
+     "text": "Intermède ! Comment s'appelle le petit du chien : Louveteau, Chaton, ou Chiot ?",
+     "words": [
+      [
+       "Intermède",
+       0.098,
+       0.574
+      ],
+      [
+       "!",
+       0.913,
+       1.253
+      ],
+      [
+       "Comment",
+       1.281,
+       1.479
+      ],
+      [
+       "s'appelle",
+       1.517,
+       1.932
+      ],
+      [
+       "le",
+       1.958,
+       2.008
+      ],
+      [
+       "petit",
+       2.083,
+       2.46
+      ],
+      [
+       "du",
+       2.51,
+       2.611
+      ],
+      [
+       "chien",
+       2.661,
+       2.913
+      ],
+      [
+       ":",
+       3.177,
+       3.442
+      ],
+      [
+       "Louveteau,",
+       3.498,
+       4.347
+      ],
+      [
+       "Chaton,",
+       4.423,
+       4.875
+      ],
+      [
+       "ou",
+       5.026,
+       5.328
+      ],
+      [
+       "Chiot",
+       5.429,
+       5.781
+      ],
+      [
+       "?",
+       5.857,
+       5.932
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/i1-a.mp3",
+     "sec": 1.711202,
+     "text": "Réponse : Chiot.",
+     "words": [
+      [
+       "Réponse",
+       0.185,
+       0.513
+      ],
+      [
+       ":",
+       0.852,
+       1.192
+      ],
+      [
+       "Chiot.",
+       1.242,
+       1.72
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-vocabulaire/i1-f.mp3",
+     "sec": 6.808934,
+     "text": "Pour briller en société : Le petit du loup est un louveteau et celui du renard est un renardeau.",
+     "words": [
+      [
+       "Pour",
+       0.121,
+       0.157
+      ],
+      [
+       "briller",
+       0.232,
+       0.61
+      ],
+      [
+       "en",
+       0.66,
+       0.761
+      ],
+      [
+       "société",
+       0.836,
+       1.364
+      ],
+      [
+       ":",
+       1.591,
+       1.817
+      ],
+      [
+       "Le",
+       1.867,
+       1.968
+      ],
+      [
+       "petit",
+       2.044,
+       2.421
+      ],
+      [
+       "du",
+       2.471,
+       2.572
+      ],
+      [
+       "loup",
+       2.61,
+       2.798
+      ],
+      [
+       "est",
+       2.893,
+       3.176
+      ],
+      [
+       "un",
+       3.226,
+       3.327
+      ],
+      [
+       "louveteau",
+       3.383,
+       3.93
+      ],
+      [
+       "et",
+       4.107,
+       4.459
+      ],
+      [
+       "celui",
+       4.522,
+       4.836
+      ],
+      [
+       "du",
+       4.886,
+       4.987
+      ],
+      [
+       "renard",
+       5.044,
+       5.515
+      ],
+      [
+       "est",
+       5.61,
+       5.893
+      ],
+      [
+       "un",
+       5.943,
+       6.044
+      ],
+      [
+       "renardeau.",
+       6.119,
+       6.798
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "« Éphémère » veut dire qui dure très longtemps.",
+   "answer": false,
+   "fact": "Éphémère vient du grec et veut dire pour un jour, comme la vie du papillon du même nom.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/i2-q.mp3",
+     "sec": 6.161701,
+     "text": "On souffle une seconde. Vrai ou faux : « Éphémère » veut dire qui dure très longtemps.",
+     "words": [
+      [
+       "On",
+       0.026,
+       0.036
+      ],
+      [
+       "souffle",
+       0.074,
+       0.338
+      ],
+      [
+       "une",
+       0.357,
+       0.414
+      ],
+      [
+       "seconde.",
+       0.489,
+       1.017
+      ],
+      [
+       "Vrai",
+       1.357,
+       1.923
+      ],
+      [
+       "ou",
+       1.949,
+       1.999
+      ],
+      [
+       "faux",
+       2.059,
+       2.3
+      ],
+      [
+       ":",
+       2.565,
+       2.829
+      ],
+      [
+       "«",
+       2.866,
+       2.904
+      ],
+      [
+       "Éphémère",
+       2.942,
+       3.433
+      ],
+      [
+       "»",
+       3.583,
+       3.734
+      ],
+      [
+       "veut",
+       3.78,
+       3.961
+      ],
+      [
+       "dire",
+       4.021,
+       4.263
+      ],
+      [
+       "qui",
+       4.376,
+       4.716
+      ],
+      [
+       "dure",
+       4.753,
+       5.168
+      ],
+      [
+       "très",
+       5.244,
+       5.546
+      ],
+      [
+       "longtemps.",
+       5.606,
+       6.149
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/i2-a.mp3",
+     "sec": 1.283129,
+     "text": "C'est faux !",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "faux",
+       0.302,
+       0.604
+      ],
+      [
+       "!",
+       1.208,
+       1.283
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-vocabulaire/i2-f.mp3",
+     "sec": 6.119161,
+     "text": "Au passage, Éphémère vient du grec et veut dire pour un jour, comme la vie du papillon du même nom.",
+     "words": [
+      [
+       "Au",
+       0.065,
+       0.075
+      ],
+      [
+       "passage,",
+       0.132,
+       0.906
+      ],
+      [
+       "Éphémère",
+       0.981,
+       1.434
+      ],
+      [
+       "vient",
+       1.484,
+       1.736
+      ],
+      [
+       "du",
+       1.761,
+       1.811
+      ],
+      [
+       "grec",
+       1.887,
+       2.34
+      ],
+      [
+       "et",
+       2.415,
+       2.566
+      ],
+      [
+       "veut",
+       2.611,
+       2.792
+      ],
+      [
+       "dire",
+       2.853,
+       3.094
+      ],
+      [
+       "pour",
+       3.2,
+       3.623
+      ],
+      [
+       "un",
+       3.673,
+       3.774
+      ],
+      [
+       "jour,",
+       3.834,
+       4.151
+      ],
+      [
+       "comme",
+       4.226,
+       4.604
+      ],
+      [
+       "la",
+       4.629,
+       4.679
+      ],
+      [
+       "vie",
+       4.736,
+       4.906
+      ],
+      [
+       "du",
+       4.956,
+       5.057
+      ],
+      [
+       "papillon",
+       5.113,
+       5.509
+      ],
+      [
+       "du",
+       5.559,
+       5.66
+      ],
+      [
+       "même",
+       5.691,
+       5.811
+      ],
+      [
+       "nom.",
+       5.868,
+       6.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Que veut dire « coûter les yeux de la tête » ?",
+   "choices": [
+    "Coûter très peu",
+    "Coûter très cher",
+    "Être gratuit"
+   ],
+   "correct": 1,
+   "fact": "Cette expression exagère volontairement le prix, c'est une hyperbole.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-vocabulaire/i3-q.mp3",
+     "sec": 9.50288,
+     "text": "On souffle une seconde. Que veut dire « coûter les yeux de la tête » : Coûter très peu, Coûter très cher, ou Être gratuit ?",
+     "words": [
+      [
+       "On",
+       0.056,
+       0.066
+      ],
+      [
+       "souffle",
+       0.142,
+       0.519
+      ],
+      [
+       "une",
+       0.538,
+       0.594
+      ],
+      [
+       "seconde.",
+       0.644,
+       1.198
+      ],
+      [
+       "Que",
+       1.368,
+       1.877
+      ],
+      [
+       "veut",
+       1.908,
+       2.028
+      ],
+      [
+       "dire",
+       2.104,
+       2.406
+      ],
+      [
+       "«",
+       2.594,
+       2.783
+      ],
+      [
+       "coûter",
+       2.809,
+       3.236
+      ],
+      [
+       "les",
+       3.293,
+       3.462
+      ],
+      [
+       "yeux",
+       3.512,
+       3.689
+      ],
+      [
+       "de",
+       3.714,
+       3.764
+      ],
+      [
+       "la",
+       3.814,
+       3.915
+      ],
+      [
+       "tête",
+       4.006,
+       4.367
+      ],
+      [
+       "»",
+       4.368,
+       4.369
+      ],
+      [
+       ":",
+       4.632,
+       4.896
+      ],
+      [
+       "Coûter",
+       4.922,
+       5.349
+      ],
+      [
+       "très",
+       5.394,
+       5.576
+      ],
+      [
+       "peu,",
+       5.632,
+       6.028
+      ],
+      [
+       "Coûter",
+       6.205,
+       6.859
+      ],
+      [
+       "très",
+       6.919,
+       7.16
+      ],
+      [
+       "cher,",
+       7.251,
+       7.689
+      ],
+      [
+       "ou",
+       7.814,
+       8.066
+      ],
+      [
+       "Être",
+       8.67,
+       8.821
+      ],
+      [
+       "gratuit",
+       8.887,
+       9.349
+      ],
+      [
+       "?",
+       9.425,
+       9.5
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-vocabulaire/i3-a.mp3",
+     "sec": 2.470771,
+     "text": "Réponse : Coûter très cher.",
+     "words": [
+      [
+       "Réponse",
+       0.093,
+       0.483
+      ],
+      [
+       ":",
+       0.709,
+       0.936
+      ],
+      [
+       "Coûter",
+       0.961,
+       1.313
+      ],
+      [
+       "très",
+       1.388,
+       1.69
+      ],
+      [
+       "cher.",
+       1.826,
+       2.52
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-vocabulaire/i3-f.mp3",
+     "sec": 4.984422,
+     "text": "Au passage, Cette expression exagère volontairement le prix, c'est une hyperbole.",
+     "words": [
+      [
+       "Au",
+       0.065,
+       0.075
+      ],
+      [
+       "passage,",
+       0.132,
+       0.906
+      ],
+      [
+       "Cette",
+       0.931,
+       1.057
+      ],
+      [
+       "expression",
+       1.111,
+       1.66
+      ],
+      [
+       "exagère",
+       1.761,
+       2.264
+      ],
+      [
+       "volontairement",
+       2.329,
+       3.019
+      ],
+      [
+       "le",
+       3.069,
+       3.17
+      ],
+      [
+       "prix,",
+       3.215,
+       3.698
+      ],
+      [
+       "c'est",
+       3.736,
+       3.925
+      ],
+      [
+       "une",
+       3.962,
+       4.075
+      ],
+      [
+       "hyperbole.",
+       4.163,
+       4.981
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 3,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Le même quiz en version jouable : youqwiz.com"
+ },
+ "meta": {
+  "description": "38 questions pour tester ta culture : la plupart des gens ratent le dernier niveau. Niveaux : 11 facile, 14 moyens, 9 difficiles, 4 impossible. Compte tes points et dis ton score en commentaire 👇 Le meilleur score est félicité dès le lendemain 🏆\n\n🎮 Crée ton propre quiz gratuit en 2 minutes : https://youqwiz.com/quiz-du-jour/2026-12-18-vocabulaire\n🔔 Un nouveau quiz chaque jour, abonne-toi !\n\n#quiz #vocabulaire #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n02:54 Niveau moyen\n06:47 Niveau difficile\n09:44 Niveau impossible\n11:02 Ton score\n11:16 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "vocabulaire",
+   "orthographe",
+   "langue française",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Ton niveau ?",
+   "line2": "38 MOTS",
+   "emoji": "📖",
+   "sticker": "PERSONNE N'Y ARRIVE",
+   "layouts": [
+    2,
+    3
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Tu tiens combien de questions ? 😱 38 MOTS de FRANÇAIS que 90 % ratent #Shorts",
+  "shortDescription": "Tu veux la réponse ? Elle est dans la vidéo complète (38 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "3 SECONDES",
+   "line": "par question, pas une de plus ⏱️"
+  },
+  "short2": {
+   "title": "Les plus dures de vocabulaire ⚠️ 3 secondes chrono #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (38 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "MODE EXPERT",
+   "line": "les 8 questions que personne n'a 👑"
+  },
+  "short3": {
+   "title": "Personne ne finit celui-là 😱 38 MOTS de FRANÇAIS que 90 % ratent #Shorts",
+   "description": "Vidéo complète avec les 38 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "ÇA SE CORSE",
+   "line": "8 questions, 3 secondes chacune ⏱️"
+  },
+  "social": {
+   "caption": "Seuls les vrais experts passent la 8e 😏 38 MOTS de FRANÇAIS que 90 % ratent",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "vocabulaire",
+    "orthographe"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 174.4,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 407.9,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 584.0333333333333,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 662.3333333333334,
+    "title": "Ton score"
+   },
+   {
+    "at": 676.3333333333334,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/9fe980eb29799124.mp3",
+   "sec": 1.897687,
+   "text": "Niveau facile. On s'échauffe !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "facile.",
+     0.377,
+     1.019
+    ],
+    [
+     "On",
+     1.082,
+     1.208
+    ],
+    [
+     "s'échauffe",
+     1.283,
+     1.811
+    ],
+    [
+     "!",
+     1.849,
+     1.887
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/dd39c2bdca6b08b9.mp3",
+   "sec": 2.786054,
+   "text": "Niveau moyen. Attention, il y a des pièges.",
+   "words": [
+    [
+     "Niveau",
+     0.059,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.293,
+     0.746
+    ],
+    [
+     "Attention,",
+     0.829,
+     1.652
+    ],
+    [
+     "il",
+     1.753,
+     1.954
+    ],
+    [
+     "y",
+     1.992,
+     2.029
+    ],
+    [
+     "a",
+     2.067,
+     2.105
+    ],
+    [
+     "des",
+     2.143,
+     2.256
+    ],
+    [
+     "pièges.",
+     2.312,
+     2.784
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/d3bd957d532e8868.mp3",
+   "sec": 4.910317,
+   "text": "Niveau difficile. Ici, beaucoup abandonnent. Pas toi, j'espère.",
+   "words": [
+    [
+     "Niveau",
+     0.136,
+     0.377
+    ],
+    [
+     "difficile.",
+     0.445,
+     1.132
+    ],
+    [
+     "Ici,",
+     1.396,
+     1.887
+    ],
+    [
+     "beaucoup",
+     1.954,
+     2.491
+    ],
+    [
+     "abandonnent.",
+     2.547,
+     3.358
+    ],
+    [
+     "Pas",
+     3.425,
+     3.623
+    ],
+    [
+     "toi,",
+     3.679,
+     3.887
+    ],
+    [
+     "j'espère.",
+     3.906,
+     4.453
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/978dc0ef4036d7a4.mp3",
+   "sec": 3.086417,
+   "text": "Niveau impossible. Seuls les génies…",
+   "words": [
+    [
+     "Niveau",
+     0.051,
+     0.436
+    ],
+    [
+     "impossible.",
+     0.539,
+     1.832
+    ],
+    [
+     "Seuls",
+     1.92,
+     2.247
+    ],
+    [
+     "les",
+     2.304,
+     2.474
+    ],
+    [
+     "génies…",
+     2.568,
+     3.077
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/67848db59130f312.mp3",
+   "sec": 8.157664,
+   "text": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+   "words": [
+    [
+     "C'est",
+     0.181,
+     0.226
+    ],
+    [
+     "l'heure",
+     0.264,
+     0.528
+    ],
+    [
+     "des",
+     0.547,
+     0.604
+    ],
+    [
+     "comptes",
+     0.679,
+     1.132
+    ],
+    [
+     "!",
+     1.358,
+     1.585
+    ],
+    [
+     "Ton",
+     1.623,
+     1.736
+    ],
+    [
+     "score",
+     1.786,
+     2.038
+    ],
+    [
+     "en",
+     2.088,
+     2.189
+    ],
+    [
+     "commentaire",
+     2.233,
+     2.717
+    ],
+    [
+     ":",
+     2.906,
+     3.094
+    ],
+    [
+     "le",
+     3.12,
+     3.17
+    ],
+    [
+     "meilleur",
+     3.228,
+     3.698
+    ],
+    [
+     "de",
+     3.724,
+     3.774
+    ],
+    [
+     "la",
+     3.799,
+     3.849
+    ],
+    [
+     "journée",
+     3.906,
+     4.302
+    ],
+    [
+     "est",
+     4.396,
+     4.679
+    ],
+    [
+     "félicité",
+     4.729,
+     5.208
+    ],
+    [
+     "demain,",
+     5.264,
+     5.962
+    ],
+    [
+     "et",
+     6.012,
+     6.113
+    ],
+    [
+     "le",
+     6.139,
+     6.189
+    ],
+    [
+     "champion",
+     6.239,
+     6.642
+    ],
+    [
+     "de",
+     6.667,
+     6.717
+    ],
+    [
+     "la",
+     6.742,
+     6.792
+    ],
+    [
+     "semaine",
+     6.877,
+     7.472
+    ],
+    [
+     "passe",
+     7.509,
+     7.698
+    ],
+    [
+     "lundi",
+     7.736,
+     8
+    ],
+    [
+     "!",
+     8.075,
+     8.151
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/7ee645b26936998d.mp3",
+   "sec": 4.160771,
+   "text": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !",
+   "words": [
+    [
+     "Abonne-toi",
+     0.064,
+     0.461
+    ],
+    [
+     "et",
+     0.511,
+     0.612
+    ],
+    [
+     "active",
+     0.666,
+     0.989
+    ],
+    [
+     "la",
+     1.015,
+     1.065
+    ],
+    [
+     "cloche,",
+     1.121,
+     1.518
+    ],
+    [
+     "pour",
+     1.548,
+     1.669
+    ],
+    [
+     "être",
+     1.729,
+     1.97
+    ],
+    [
+     "prévenu",
+     2.008,
+     2.348
+    ],
+    [
+     "gratuitement",
+     2.406,
+     3.102
+    ],
+    [
+     "du",
+     3.152,
+     3.253
+    ],
+    [
+     "prochain",
+     3.31,
+     3.631
+    ],
+    [
+     "quiz",
+     3.721,
+     4.084
+    ],
+    [
+     "!",
+     4.121,
+     4.159
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/a35f2bbf15425966.mp3",
+   "sec": 3.53127,
+   "text": "Partage cette vidéo à quelqu'un qui pense faire mieux que toi. On verra.",
+   "words": [
+    [
+     "Partage",
+     0.171,
+     0.358
+    ],
+    [
+     "cette",
+     0.384,
+     0.509
+    ],
+    [
+     "vidéo",
+     0.559,
+     0.811
+    ],
+    [
+     "à",
+     0.887,
+     0.962
+    ],
+    [
+     "quelqu'un",
+     0.992,
+     1.339
+    ],
+    [
+     "qui",
+     1.396,
+     1.566
+    ],
+    [
+     "pense",
+     1.604,
+     1.792
+    ],
+    [
+     "faire",
+     1.83,
+     2.019
+    ],
+    [
+     "mieux",
+     2.044,
+     2.17
+    ],
+    [
+     "que",
+     2.207,
+     2.321
+    ],
+    [
+     "toi.",
+     2.396,
+     3.075
+    ],
+    [
+     "On",
+     3.101,
+     3.151
+    ],
+    [
+     "verra.",
+     3.188,
+     3.528
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/1a935a7e5ed5935e.mp3",
+   "sec": 4.429569,
+   "text": "Content de te revoir sur YouQwiz ! Installe-toi, le quiz du jour commence !",
+   "words": [
+    [
+     "Content",
+     0.215,
+     0.268
+    ],
+    [
+     "de",
+     0.293,
+     0.343
+    ],
+    [
+     "te",
+     0.393,
+     0.494
+    ],
+    [
+     "revoir",
+     0.544,
+     0.872
+    ],
+    [
+     "sur",
+     0.909,
+     1.023
+    ],
+    [
+     "YouQwiz",
+     1.079,
+     1.551
+    ],
+    [
+     "!",
+     1.702,
+     1.853
+    ],
+    [
+     "Installe-toi,",
+     1.898,
+     2.758
+    ],
+    [
+     "le",
+     2.808,
+     2.909
+    ],
+    [
+     "quiz",
+     2.97,
+     3.211
+    ],
+    [
+     "du",
+     3.261,
+     3.362
+    ],
+    [
+     "jour",
+     3.438,
+     3.74
+    ],
+    [
+     "commence",
+     3.807,
+     4.343
+    ],
+    [
+     "!",
+     4.381,
+     4.419
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-18-vocabulaire/intro.mp3",
+   "sec": 4.219932,
+   "text": "38 Mots de Français que 90 % ratent ! À toi de jouer !",
+   "words": [
+    [
+     "38",
+     0.377,
+     0.453
+    ],
+    [
+     "Mots",
+     0.491,
+     0.604
+    ],
+    [
+     "de",
+     0.629,
+     0.679
+    ],
+    [
+     "Français",
+     0.729,
+     1.132
+    ],
+    [
+     "que",
+     1.208,
+     1.434
+    ],
+    [
+     "90",
+     1.774,
+     2.113
+    ],
+    [
+     "%",
+     2.302,
+     2.491
+    ],
+    [
+     "ratent",
+     2.566,
+     2.868
+    ],
+    [
+     "!",
+     3.057,
+     3.245
+    ],
+    [
+     "À",
+     3.283,
+     3.321
+    ],
+    [
+     "toi",
+     3.358,
+     3.472
+    ],
+    [
+     "de",
+     3.497,
+     3.547
+    ],
+    [
+     "jouer",
+     3.573,
+     3.698
+    ],
+    [
+     "!",
+     3.774,
+     3.849
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/14d1c20211c61508.mp3",
+   "sec": 7.25424,
+   "text": "Teste tes amis : qui te connaît vraiment ? Crée ton quiz perso en deux minutes, gratuit, sur youqwiz point com.",
+   "words": [
+    [
+     "Teste",
+     0.191,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "amis",
+     0.513,
+     0.755
+    ],
+    [
+     ":",
+     0.943,
+     1.132
+    ],
+    [
+     "qui",
+     1.189,
+     1.358
+    ],
+    [
+     "te",
+     1.459,
+     1.66
+    ],
+    [
+     "connaît",
+     1.698,
+     2.038
+    ],
+    [
+     "vraiment",
+     2.079,
+     2.415
+    ],
+    [
+     "?",
+     2.755,
+     3.094
+    ],
+    [
+     "Crée",
+     3.12,
+     3.321
+    ],
+    [
+     "ton",
+     3.377,
+     3.547
+    ],
+    [
+     "quiz",
+     3.608,
+     3.849
+    ],
+    [
+     "perso",
+     3.937,
+     4.377
+    ],
+    [
+     "en",
+     4.453,
+     4.604
+    ],
+    [
+     "deux",
+     4.634,
+     4.755
+    ],
+    [
+     "minutes,",
+     4.792,
+     5.283
+    ],
+    [
+     "gratuit,",
+     5.34,
+     5.962
+    ],
+    [
+     "sur",
+     6.019,
+     6.189
+    ],
+    [
+     "youqwiz",
+     6.264,
+     6.717
+    ],
+    [
+     "point",
+     6.729,
+     6.792
+    ],
+    [
+     "com.",
+     6.887,
+     7.245
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/7b54f11b901372ae.mp3",
+   "sec": 4.389637,
+   "text": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !",
+   "words": [
+    [
+     "Ne",
+     0.131,
+     0.151
+    ],
+    [
+     "t'arrête",
+     0.189,
+     0.453
+    ],
+    [
+     "pas",
+     0.491,
+     0.604
+    ],
+    [
+     "là",
+     0.654,
+     0.755
+    ],
+    [
+     ":",
+     0.906,
+     1.057
+    ],
+    [
+     "ton",
+     1.094,
+     1.208
+    ],
+    [
+     "prochain",
+     1.264,
+     1.585
+    ],
+    [
+     "quiz",
+     1.675,
+     2.038
+    ],
+    [
+     "est",
+     2.094,
+     2.264
+    ],
+    [
+     "juste",
+     2.314,
+     2.566
+    ],
+    [
+     "ici,",
+     2.642,
+     3.245
+    ],
+    [
+     "clique",
+     3.289,
+     3.547
+    ],
+    [
+     "sur",
+     3.585,
+     3.698
+    ],
+    [
+     "une",
+     3.736,
+     3.849
+    ],
+    [
+     "des",
+     3.868,
+     3.925
+    ],
+    [
+     "vidéos",
+     3.978,
+     4.302
+    ],
+    [
+     "!",
+     4.34,
+     4.377
+    ]
+   ]
+  }
+ }
+}
