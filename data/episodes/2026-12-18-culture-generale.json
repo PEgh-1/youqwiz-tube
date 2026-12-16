@@ -1,0 +1,6246 @@
+{
+ "id": "2026-12-18-culture-generale",
+ "pillar": "culture",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 2,
+ "style": {
+  "pattern": "stripes",
+  "timer": "ring",
+  "reveal": "pop",
+  "card": "round",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Installe-toi, le quiz du jour commence !",
+   "voice": "Content de te revoir sur YouQwiz ! Installe-toi, le quiz du jour commence !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🧠 Sans tricher, sans pause, on y va",
+  "subscribe": {
+   "title": "Abonne-toi et active la cloche",
+   "sub": "pour être prévenu gratuitement du prochain quiz 🎁",
+   "voice": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !"
+  },
+  "levels": {
+   "facile": {
+    "card": "Premier niveau, zéro pression 🙂",
+    "voice": "Premier niveau, zéro pression. On démarre."
+   },
+   "moyen": {
+    "card": "Attention aux pièges ⚠️",
+    "voice": "Niveau moyen. Attention, il y a des pièges."
+   },
+   "difficile": {
+    "card": "Accroche-toi 😰",
+    "voice": "Niveau difficile. Accroche-toi !"
+   },
+   "impossible": {
+    "card": "Seuls les génies 🧠",
+    "voice": "Niveau impossible. Seuls les génies…"
+   }
+  },
+  "scoreVoice": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+  "outro": {
+   "title": "Partage à quelqu'un qui doit faire mieux 😏",
+   "voice": "Partage cette vidéo à quelqu'un qui pense faire mieux que toi. On verra."
+  },
+  "packshot": {
+   "headline": "Défie tes proches sur youqwiz.com",
+   "sub": "le quiz du jour, en version interactive 🎮",
+   "cta": "👉 youqwiz.com",
+   "voice": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive."
+  },
+  "rule": "4 réponses, une seule bonne 🧠 Réponds avant la fin du chrono ⭐",
+  "ruleVoice": "Quatre réponses, une seule bonne. Réponds avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Choisis ton prochain défi en cliquant sur une des deux vidéos !"
+ },
+ "title": "Ton cerveau est en forme si tu réussis ce quiz 🧠📚✅ 35 questions",
+ "question": "",
+ "intro": {
+  "hook": "35 QUESTIONS de CULTURE GÉNÉRALE",
+  "sub": "Une seule bonne réponse sur quatre 🎯"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel animal respire avec des branchies ?",
+    "choices": [
+     "Le poisson",
+     "La baleine",
+     "Le dauphin",
+     "Le phoque"
+    ],
+    "correct": 0
+   },
+   "answer": "Le poisson",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/0-q.mp3",
+     "sec": 2.386417,
+     "text": "Quel animal respire avec des branchies ?",
+     "words": [
+      [
+       "Quel",
+       0.026,
+       0.112
+      ],
+      [
+       "animal",
+       0.187,
+       0.64
+      ],
+      [
+       "respire",
+       0.746,
+       1.395
+      ],
+      [
+       "avec",
+       1.44,
+       1.621
+      ],
+      [
+       "des",
+       1.659,
+       1.772
+      ],
+      [
+       "branchies",
+       1.826,
+       2.376
+      ],
+      [
+       "?",
+       2.376,
+       2.376
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/0-a.mp3",
+     "sec": 1.89449,
+     "text": "Réponse : Le poisson !",
+     "words": [
+      [
+       "Réponse",
+       0.194,
+       0.526
+      ],
+      [
+       ":",
+       0.791,
+       1.055
+      ],
+      [
+       "Le",
+       1.08,
+       1.13
+      ],
+      [
+       "poisson",
+       1.231,
+       1.809
+      ],
+      [
+       "!",
+       1.847,
+       1.885
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Avec quelle matière fabrique-t-on les pneus de voiture ?",
+    "choices": [
+     "Le verre",
+     "Le caoutchouc",
+     "Le bois",
+     "Le coton"
+    ],
+    "correct": 1
+   },
+   "answer": "Le caoutchouc",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/1-q.mp3",
+     "sec": 2.928367,
+     "text": "Avec quelle matière fabrique-t-on les pneus de voiture ?",
+     "words": [
+      [
+       "Avec",
+       0.165,
+       0.201
+      ],
+      [
+       "quelle",
+       0.244,
+       0.503
+      ],
+      [
+       "matière",
+       0.56,
+       1.031
+      ],
+      [
+       "fabrique-t-on",
+       1.088,
+       1.635
+      ],
+      [
+       "les",
+       1.692,
+       1.861
+      ],
+      [
+       "pneus",
+       1.918,
+       2.163
+      ],
+      [
+       "de",
+       2.189,
+       2.239
+      ],
+      [
+       "voiture",
+       2.314,
+       2.843
+      ],
+      [
+       "?",
+       2.88,
+       2.918
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/1-a.mp3",
+     "sec": 1.547166,
+     "text": "Eh oui : Le caoutchouc !",
+     "words": [
+      [
+       "Eh",
+       0.088,
+       0.1
+      ],
+      [
+       "oui",
+       0.157,
+       0.326
+      ],
+      [
+       ":",
+       0.515,
+       0.704
+      ],
+      [
+       "Le",
+       0.754,
+       0.855
+      ],
+      [
+       "caoutchouc",
+       0.956,
+       1.534
+      ],
+      [
+       "!",
+       1.534,
+       1.534
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de jours compte une semaine ?",
+    "choices": [
+     "7",
+     "5",
+     "6",
+     "8"
+    ],
+    "correct": 0
+   },
+   "answer": "7",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/2-q.mp3",
+     "sec": 4.523288,
+     "text": "Attention, question piège. Combien de jours compte une semaine ?",
+     "words": [
+      [
+       "Attention,",
+       0.404,
+       0.598
+      ],
+      [
+       "question",
+       0.648,
+       1.051
+      ],
+      [
+       "piège.",
+       1.145,
+       1.655
+      ],
+      [
+       "Combien",
+       1.806,
+       2.561
+      ],
+      [
+       "de",
+       2.611,
+       2.712
+      ],
+      [
+       "jours",
+       2.787,
+       3.164
+      ],
+      [
+       "compte",
+       3.229,
+       3.617
+      ],
+      [
+       "une",
+       3.636,
+       3.693
+      ],
+      [
+       "semaine",
+       3.778,
+       4.372
+      ],
+      [
+       "?",
+       4.447,
+       4.523
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/2-a.mp3",
+     "sec": 1.858481,
+     "text": "Réponse : 7 !",
+     "words": [
+      [
+       "Réponse",
+       0.164,
+       0.642
+      ],
+      [
+       ":",
+       0.982,
+       1.321
+      ],
+      [
+       "7",
+       1.51,
+       1.699
+      ],
+      [
+       "!",
+       1.774,
+       1.85
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de couleurs compte l'arc-en-ciel ?",
+    "choices": [
+     "7",
+     "5",
+     "6",
+     "9"
+    ],
+    "correct": 0
+   },
+   "answer": "7",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/3-q.mp3",
+     "sec": 2.608435,
+     "text": "Combien de couleurs compte l'arc-en-ciel ?",
+     "words": [
+      [
+       "Combien",
+       0.087,
+       0.262
+      ],
+      [
+       "de",
+       0.312,
+       0.413
+      ],
+      [
+       "couleurs",
+       0.47,
+       1.017
+      ],
+      [
+       "compte",
+       1.082,
+       1.47
+      ],
+      [
+       "l'arc-en-ciel",
+       1.583,
+       2.451
+      ],
+      [
+       "?",
+       2.526,
+       2.602
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/3-a.mp3",
+     "sec": 1.748481,
+     "text": "Bravo si tu avais dit 7.",
+     "words": [
+      [
+       "Bravo",
+       0.363,
+       0.457
+      ],
+      [
+       "si",
+       0.532,
+       0.683
+      ],
+      [
+       "tu",
+       0.733,
+       0.834
+      ],
+      [
+       "avais",
+       0.86,
+       1.061
+      ],
+      [
+       "dit",
+       1.08,
+       1.136
+      ],
+      [
+       "7.",
+       1.287,
+       1.74
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien font 100 ÷ 4 ?",
+    "choices": [
+     "20",
+     "25",
+     "40",
+     "50"
+    ],
+    "correct": 1
+   },
+   "answer": "25",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/4-q.mp3",
+     "sec": 4.460136,
+     "text": "Réfléchis bien avant de répondre. Combien font 100 ÷ 4 ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.196,
+       0.604
+      ],
+      [
+       "bien",
+       0.634,
+       0.755
+      ],
+      [
+       "avant",
+       0.805,
+       1.057
+      ],
+      [
+       "de",
+       1.082,
+       1.132
+      ],
+      [
+       "répondre.",
+       1.186,
+       1.66
+      ],
+      [
+       "Combien",
+       1.781,
+       2.415
+      ],
+      [
+       "font",
+       2.506,
+       2.868
+      ],
+      [
+       "100",
+       3.019,
+       3.245
+      ],
+      [
+       "÷",
+       3.698,
+       3.925
+      ],
+      [
+       "4",
+       4.151,
+       4.302
+      ],
+      [
+       "?",
+       4.377,
+       4.453
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/4-a.mp3",
+     "sec": 2.066259,
+     "text": "La bonne réponse, c'est 25.",
+     "words": [
+      [
+       "La",
+       0.086,
+       0.106
+      ],
+      [
+       "bonne",
+       0.144,
+       0.333
+      ],
+      [
+       "réponse,",
+       0.408,
+       1.163
+      ],
+      [
+       "c'est",
+       1.2,
+       1.314
+      ],
+      [
+       "25.",
+       1.389,
+       2.068
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de secondes y a-t-il dans une minute ?",
+    "choices": [
+     "100",
+     "60",
+     "30",
+     "120"
+    ],
+    "correct": 1
+   },
+   "answer": "60",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/5-q.mp3",
+     "sec": 4.384104,
+     "text": "Celle-ci est pour les experts. Combien de secondes y a-t-il dans une minute ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.068,
+       0.453
+      ],
+      [
+       "est",
+       0.528,
+       0.755
+      ],
+      [
+       "pour",
+       0.77,
+       0.83
+      ],
+      [
+       "les",
+       0.868,
+       0.981
+      ],
+      [
+       "experts.",
+       1.047,
+       1.585
+      ],
+      [
+       "Combien",
+       1.691,
+       2.264
+      ],
+      [
+       "de",
+       2.29,
+       2.34
+      ],
+      [
+       "secondes",
+       2.405,
+       2.868
+      ],
+      [
+       "y",
+       2.981,
+       3.094
+      ],
+      [
+       "a-t-il",
+       3.132,
+       3.396
+      ],
+      [
+       "dans",
+       3.457,
+       3.698
+      ],
+      [
+       "une",
+       3.736,
+       3.849
+      ],
+      [
+       "minute",
+       3.903,
+       4.226
+      ],
+      [
+       "?",
+       4.302,
+       4.377
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/5-a.mp3",
+     "sec": 1.518549,
+     "text": "C'était 60.",
+     "words": [
+      [
+       "C'était",
+       0.068,
+       0.453
+      ],
+      [
+       "60.",
+       0.604,
+       1.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on un nombre divisible par 2 ?",
+    "choices": [
+     "Un nombre impair",
+     "Un nombre premier",
+     "Un nombre pair",
+     "Un nombre carré"
+    ],
+    "correct": 2
+   },
+   "answer": "Un nombre pair",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/6-q.mp3",
+     "sec": 5.519048,
+     "text": "Celle-ci est pour les experts. Comment appelle-t-on un nombre divisible par 2 ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.142,
+       0.528
+      ],
+      [
+       "est",
+       0.623,
+       0.906
+      ],
+      [
+       "pour",
+       0.921,
+       0.981
+      ],
+      [
+       "les",
+       1.038,
+       1.208
+      ],
+      [
+       "experts.",
+       1.283,
+       1.887
+      ],
+      [
+       "Comment",
+       2.019,
+       2.943
+      ],
+      [
+       "appelle-t-on",
+       3,
+       3.472
+      ],
+      [
+       "un",
+       3.597,
+       3.849
+      ],
+      [
+       "nombre",
+       3.903,
+       4.226
+      ],
+      [
+       "divisible",
+       4.279,
+       4.755
+      ],
+      [
+       "par",
+       4.83,
+       5.057
+      ],
+      [
+       "2",
+       5.208,
+       5.434
+      ],
+      [
+       "?",
+       5.472,
+       5.509
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/6-a.mp3",
+     "sec": 2.074082,
+     "text": "Réponse : Un nombre pair !",
+     "words": [
+      [
+       "Réponse",
+       0.155,
+       0.483
+      ],
+      [
+       ":",
+       0.709,
+       0.936
+      ],
+      [
+       "Un",
+       0.986,
+       1.087
+      ],
+      [
+       "nombre",
+       1.14,
+       1.464
+      ],
+      [
+       "pair",
+       1.554,
+       1.917
+      ],
+      [
+       "!",
+       1.992,
+       2.068
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle étoile éclaire la Terre le jour ?",
+    "choices": [
+     "La Lune",
+     "Sirius",
+     "Le Soleil",
+     "Vénus"
+    ],
+    "correct": 2
+   },
+   "answer": "Le Soleil",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/7-q.mp3",
+     "sec": 1.917528,
+     "text": "Quelle étoile éclaire la Terre le jour ?",
+     "words": [
+      [
+       "Quelle",
+       0.01,
+       0.096
+      ],
+      [
+       "étoile",
+       0.171,
+       0.549
+      ],
+      [
+       "éclaire",
+       0.662,
+       0.926
+      ],
+      [
+       "la",
+       0.952,
+       1.002
+      ],
+      [
+       "Terre",
+       1.058,
+       1.303
+      ],
+      [
+       "le",
+       1.329,
+       1.379
+      ],
+      [
+       "jour",
+       1.454,
+       1.756
+      ],
+      [
+       "?",
+       1.832,
+       1.907
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/7-a.mp3",
+     "sec": 2.047619,
+     "text": "La bonne réponse, c'est Le Soleil.",
+     "words": [
+      [
+       "La",
+       0.101,
+       0.151
+      ],
+      [
+       "bonne",
+       0.189,
+       0.377
+      ],
+      [
+       "réponse,",
+       0.443,
+       1.132
+      ],
+      [
+       "c'est",
+       1.17,
+       1.283
+      ],
+      [
+       "Le",
+       1.308,
+       1.358
+      ],
+      [
+       "Soleil.",
+       1.434,
+       2.038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel animal fait « miaou » ?",
+    "choices": [
+     "Le chien",
+     "Le chat",
+     "La vache",
+     "Le mouton"
+    ],
+    "correct": 1
+   },
+   "answer": "Le chat",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/8-q.mp3",
+     "sec": 2.960091,
+     "text": "Question suivante. Quel animal fait « miaou » ?",
+     "words": [
+      [
+       "Question",
+       0.186,
+       0.24
+      ],
+      [
+       "suivante.",
+       0.285,
+       0.768
+      ],
+      [
+       "Quel",
+       0.869,
+       1.221
+      ],
+      [
+       "animal",
+       1.286,
+       1.674
+      ],
+      [
+       "fait",
+       1.749,
+       2.051
+      ],
+      [
+       "«",
+       2.24,
+       2.429
+      ],
+      [
+       "miaou",
+       2.485,
+       2.882
+      ],
+      [
+       "»",
+       2.919,
+       2.957
+      ],
+      [
+       "?",
+       2.957,
+       2.957
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/8-a.mp3",
+     "sec": 1.523855,
+     "text": "Eh oui : Le chat !",
+     "words": [
+      [
+       "Eh",
+       0.136,
+       0.162
+      ],
+      [
+       "oui",
+       0.199,
+       0.312
+      ],
+      [
+       ":",
+       0.501,
+       0.69
+      ],
+      [
+       "Le",
+       0.74,
+       0.841
+      ],
+      [
+       "chat",
+       0.901,
+       1.143
+      ],
+      [
+       "!",
+       1.18,
+       1.218
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel liquide rouge circule dans nos veines ?",
+    "choices": [
+     "La sève",
+     "L'eau",
+     "Le sang",
+     "Le lait"
+    ],
+    "correct": 2
+   },
+   "answer": "Le sang",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/9-q.mp3",
+     "sec": 2.364082,
+     "text": "Quel liquide rouge circule dans nos veines ?",
+     "words": [
+      [
+       "Quel",
+       0.008,
+       0.169
+      ],
+      [
+       "liquide",
+       0.23,
+       0.547
+      ],
+      [
+       "rouge",
+       0.622,
+       0.999
+      ],
+      [
+       "circule",
+       1.09,
+       1.603
+      ],
+      [
+       "dans",
+       1.633,
+       1.754
+      ],
+      [
+       "nos",
+       1.792,
+       1.905
+      ],
+      [
+       "veines",
+       1.955,
+       2.282
+      ],
+      [
+       "?",
+       2.32,
+       2.358
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/9-a.mp3",
+     "sec": 2.184739,
+     "text": "La bonne réponse, c'est Le sang.",
+     "words": [
+      [
+       "La",
+       0.02,
+       0.07
+      ],
+      [
+       "bonne",
+       0.108,
+       0.296
+      ],
+      [
+       "réponse,",
+       0.362,
+       1.126
+      ],
+      [
+       "c'est",
+       1.164,
+       1.353
+      ],
+      [
+       "Le",
+       1.478,
+       1.73
+      ],
+      [
+       "sang.",
+       1.806,
+       2.183
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel animal produit la soie ?",
+    "choices": [
+     "L'abeille",
+     "La fourmi",
+     "Le ver à soie",
+     "Le scarabée"
+    ],
+    "correct": 2
+   },
+   "answer": "Le ver à soie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/10-q.mp3",
+     "sec": 1.662494,
+     "text": "Quel animal produit la soie ?",
+     "words": [
+      [
+       "Quel",
+       0.012,
+       0.098
+      ],
+      [
+       "animal",
+       0.163,
+       0.551
+      ],
+      [
+       "produit",
+       0.598,
+       0.928
+      ],
+      [
+       "la",
+       0.953,
+       1.003
+      ],
+      [
+       "soie",
+       1.079,
+       1.305
+      ],
+      [
+       "?",
+       1.381,
+       1.456
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/10-a.mp3",
+     "sec": 1.729501,
+     "text": "Le ver à soie, évidemment !",
+     "words": [
+      [
+       "Le",
+       0.126,
+       0.138
+      ],
+      [
+       "ver",
+       0.213,
+       0.44
+      ],
+      [
+       "à",
+       0.477,
+       0.515
+      ],
+      [
+       "soie,",
+       0.591,
+       0.968
+      ],
+      [
+       "évidemment",
+       1.081,
+       1.572
+      ],
+      [
+       "!",
+       1.647,
+       1.723
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans quelle région du monde le couscous est-il un plat traditionnel ?",
+    "choices": [
+     "La Scandinavie",
+     "Le Maghreb",
+     "L'Amérique du Sud",
+     "L'Océanie"
+    ],
+    "correct": 1
+   },
+   "answer": "Le Maghreb",
+   "level": "facile",
+   "fact": "Le couscous est inscrit au patrimoine culturel immatériel de l'UNESCO depuis 2020.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/11-q.mp3",
+     "sec": 3.458549,
+     "text": "Dans quelle région du monde le couscous est-il un plat traditionnel ?",
+     "words": [
+      [
+       "Dans",
+       0.109,
+       0.133
+      ],
+      [
+       "quelle",
+       0.165,
+       0.36
+      ],
+      [
+       "région",
+       0.403,
+       0.662
+      ],
+      [
+       "du",
+       0.712,
+       0.812
+      ],
+      [
+       "monde",
+       0.85,
+       1.039
+      ],
+      [
+       "le",
+       1.14,
+       1.341
+      ],
+      [
+       "couscous",
+       1.401,
+       2.02
+      ],
+      [
+       "est-il",
+       2.058,
+       2.322
+      ],
+      [
+       "un",
+       2.347,
+       2.397
+      ],
+      [
+       "plat",
+       2.443,
+       2.624
+      ],
+      [
+       "traditionnel",
+       2.669,
+       3.379
+      ],
+      [
+       "?",
+       3.416,
+       3.454
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/11-a.mp3",
+     "sec": 2.100136,
+     "text": "Bravo si tu avais dit Le Maghreb.",
+     "words": [
+      [
+       "Bravo",
+       0.36,
+       0.438
+      ],
+      [
+       "si",
+       0.514,
+       0.665
+      ],
+      [
+       "tu",
+       0.715,
+       0.816
+      ],
+      [
+       "avais",
+       0.841,
+       0.966
+      ],
+      [
+       "dit",
+       1.004,
+       1.117
+      ],
+      [
+       "Le",
+       1.218,
+       1.419
+      ],
+      [
+       "Maghreb.",
+       1.476,
+       2.099
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/11-f.mp3",
+     "sec": 5.889932,
+     "text": "Tu savais ? Le couscous est inscrit au patrimoine culturel immatériel de l'UNESCO depuis 2020.",
+     "words": [
+      [
+       "Tu",
+       0.061,
+       0.069
+      ],
+      [
+       "savais",
+       0.126,
+       0.371
+      ],
+      [
+       "?",
+       0.56,
+       0.749
+      ],
+      [
+       "Le",
+       0.774,
+       0.824
+      ],
+      [
+       "couscous",
+       0.884,
+       1.503
+      ],
+      [
+       "est",
+       1.56,
+       1.73
+      ],
+      [
+       "inscrit",
+       1.767,
+       2.107
+      ],
+      [
+       "au",
+       2.133,
+       2.183
+      ],
+      [
+       "patrimoine",
+       2.239,
+       2.786
+      ],
+      [
+       "culturel",
+       2.843,
+       3.315
+      ],
+      [
+       "immatériel",
+       3.352,
+       3.994
+      ],
+      [
+       "de",
+       4.019,
+       4.069
+      ],
+      [
+       "l'UNESCO",
+       4.107,
+       4.673
+      ],
+      [
+       "depuis",
+       4.759,
+       5.277
+      ],
+      [
+       "2020.",
+       5.352,
+       5.881
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel pays a la forme d'une botte sur la carte ?",
+    "choices": [
+     "Le Portugal",
+     "L'Italie",
+     "L'Espagne",
+     "La Grèce"
+    ],
+    "correct": 1
+   },
+   "answer": "L'Italie",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/12-q.mp3",
+     "sec": 5.809751,
+     "text": "Facile, celle-là. Enfin, je crois. Quel pays a la forme d'une botte sur la carte ?",
+     "words": [
+      [
+       "Facile,",
+       0.244,
+       0.516
+      ],
+      [
+       "celle-là.",
+       0.541,
+       0.969
+      ],
+      [
+       "Enfin,",
+       1.145,
+       1.723
+      ],
+      [
+       "je",
+       1.799,
+       1.95
+      ],
+      [
+       "crois.",
+       2.006,
+       2.327
+      ],
+      [
+       "Quel",
+       2.478,
+       2.931
+      ],
+      [
+       "pays",
+       3.006,
+       3.308
+      ],
+      [
+       "a",
+       3.422,
+       3.535
+      ],
+      [
+       "la",
+       3.61,
+       3.761
+      ],
+      [
+       "forme",
+       3.824,
+       4.138
+      ],
+      [
+       "d'une",
+       4.176,
+       4.365
+      ],
+      [
+       "botte",
+       4.422,
+       4.818
+      ],
+      [
+       "sur",
+       4.912,
+       5.195
+      ],
+      [
+       "la",
+       5.221,
+       5.271
+      ],
+      [
+       "carte",
+       5.346,
+       5.723
+      ],
+      [
+       "?",
+       5.761,
+       5.799
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/12-a.mp3",
+     "sec": 1.962676,
+     "text": "L'Italie, évidemment !",
+     "words": [
+      [
+       "L'Italie,",
+       0.052,
+       0.663
+      ],
+      [
+       "évidemment",
+       0.738,
+       1.267
+      ],
+      [
+       "!",
+       1.606,
+       1.946
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est l'aire d'un carré de 5 cm de côté ?",
+    "choices": [
+     "20 cm²",
+     "25 cm²",
+     "10 cm²",
+     "15 cm²"
+    ],
+    "correct": 1
+   },
+   "answer": "25 cm²",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/13-q.mp3",
+     "sec": 2.602154,
+     "text": "Quelle est l'aire d'un carré de 5 cm de côté ?",
+     "words": [
+      [
+       "Quelle",
+       0.024,
+       0.11
+      ],
+      [
+       "est",
+       0.129,
+       0.186
+      ],
+      [
+       "l'aire",
+       0.223,
+       0.488
+      ],
+      [
+       "d'un",
+       0.563,
+       0.714
+      ],
+      [
+       "carré",
+       0.759,
+       1.091
+      ],
+      [
+       "de",
+       1.167,
+       1.318
+      ],
+      [
+       "5",
+       1.393,
+       1.469
+      ],
+      [
+       "cm",
+       1.645,
+       1.997
+      ],
+      [
+       "de",
+       2.047,
+       2.148
+      ],
+      [
+       "côté",
+       2.223,
+       2.525
+      ],
+      [
+       "?",
+       2.563,
+       2.601
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/13-a.mp3",
+     "sec": 2.63381,
+     "text": "Réponse : 25 cm² !",
+     "words": [
+      [
+       "Réponse",
+       0.122,
+       0.587
+      ],
+      [
+       ":",
+       0.851,
+       1.115
+      ],
+      [
+       "25",
+       1.191,
+       1.719
+      ],
+      [
+       "cm²",
+       1.845,
+       2.549
+      ],
+      [
+       "!",
+       2.587,
+       2.625
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "De quel pays vient le goulasch ?",
+    "choices": [
+     "La Hongrie",
+     "Le Portugal",
+     "La Belgique",
+     "L'Irlande"
+    ],
+    "correct": 0
+   },
+   "answer": "La Hongrie",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/14-q.mp3",
+     "sec": 1.738503,
+     "text": "De quel pays vient le goulasch ?",
+     "words": [
+      [
+       "De",
+       0.051,
+       0.061
+      ],
+      [
+       "quel",
+       0.122,
+       0.363
+      ],
+      [
+       "pays",
+       0.424,
+       0.665
+      ],
+      [
+       "vient",
+       0.703,
+       0.892
+      ],
+      [
+       "le",
+       0.942,
+       1.042
+      ],
+      [
+       "goulasch",
+       1.08,
+       1.571
+      ],
+      [
+       "?",
+       1.646,
+       1.722
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/14-a.mp3",
+     "sec": 1.794875,
+     "text": "Réponse : La Hongrie !",
+     "words": [
+      [
+       "Réponse",
+       0.114,
+       0.58
+      ],
+      [
+       ":",
+       0.806,
+       1.032
+      ],
+      [
+       "La",
+       1.082,
+       1.183
+      ],
+      [
+       "Hongrie",
+       1.229,
+       1.636
+      ],
+      [
+       "!",
+       1.712,
+       1.787
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la somme des angles d'un triangle ?",
+    "choices": [
+     "180°",
+     "90°",
+     "270°",
+     "360°"
+    ],
+    "correct": 0
+   },
+   "answer": "180°",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/15-q.mp3",
+     "sec": 1.98415,
+     "text": "Quelle est la somme des angles d'un triangle ?",
+     "words": [
+      [
+       "Quelle",
+       0.01,
+       0.096
+      ],
+      [
+       "est",
+       0.115,
+       0.172
+      ],
+      [
+       "la",
+       0.222,
+       0.323
+      ],
+      [
+       "somme",
+       0.379,
+       0.7
+      ],
+      [
+       "des",
+       0.757,
+       0.926
+      ],
+      [
+       "angles",
+       0.97,
+       1.228
+      ],
+      [
+       "d'un",
+       1.266,
+       1.379
+      ],
+      [
+       "triangle",
+       1.446,
+       1.983
+      ],
+      [
+       "?",
+       1.983,
+       1.983
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/15-a.mp3",
+     "sec": 2.709184,
+     "text": "Bravo si tu avais dit 180°.",
+     "words": [
+      [
+       "Bravo",
+       0.3,
+       0.364
+      ],
+      [
+       "si",
+       0.439,
+       0.59
+      ],
+      [
+       "tu",
+       0.64,
+       0.741
+      ],
+      [
+       "avais",
+       0.791,
+       0.967
+      ],
+      [
+       "dit",
+       1.024,
+       1.194
+      ],
+      [
+       "180°.",
+       1.647,
+       2.703
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la capitale de l'Argentine ?",
+    "choices": [
+     "Santiago",
+     "Lima",
+     "Buenos Aires",
+     "Montevideo"
+    ],
+    "correct": 2
+   },
+   "answer": "Buenos Aires",
+   "level": "moyen",
+   "fact": "Buenos Aires veut dire à peu près « bons airs » ou « bon vent ».",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/16-q.mp3",
+     "sec": 3.474195,
+     "text": "Beaucoup se trompent ici. Quelle est la capitale de l'Argentine ?",
+     "words": [
+      [
+       "Beaucoup",
+       0.125,
+       0.377
+      ],
+      [
+       "se",
+       0.427,
+       0.528
+      ],
+      [
+       "trompent",
+       0.574,
+       0.83
+      ],
+      [
+       "ici.",
+       0.906,
+       1.584
+      ],
+      [
+       "Quelle",
+       1.585,
+       1.737
+      ],
+      [
+       "est",
+       1.756,
+       1.812
+      ],
+      [
+       "la",
+       1.838,
+       1.888
+      ],
+      [
+       "capitale",
+       1.951,
+       2.416
+      ],
+      [
+       "de",
+       2.466,
+       2.567
+      ],
+      [
+       "l'Argentine",
+       2.605,
+       3.397
+      ],
+      [
+       "?",
+       3.435,
+       3.473
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/16-a.mp3",
+     "sec": 2.4022,
+     "text": "Réponse : Buenos Aires !",
+     "words": [
+      [
+       "Réponse",
+       0.183,
+       0.736
+      ],
+      [
+       ":",
+       1.038,
+       1.34
+      ],
+      [
+       "Buenos",
+       1.394,
+       1.717
+      ],
+      [
+       "Aires",
+       1.805,
+       2.246
+      ],
+      [
+       "!",
+       2.321,
+       2.397
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/16-f.mp3",
+     "sec": 5.668141,
+     "text": "Petit bonus : Buenos Aires veut dire à peu près « bons airs » ou « bon vent ».",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.314,
+       0.755
+      ],
+      [
+       ":",
+       1.094,
+       1.434
+      ],
+      [
+       "Buenos",
+       1.488,
+       1.811
+      ],
+      [
+       "Aires",
+       1.899,
+       2.34
+      ],
+      [
+       "veut",
+       2.4,
+       2.642
+      ],
+      [
+       "dire",
+       2.672,
+       2.792
+      ],
+      [
+       "à",
+       2.83,
+       2.868
+      ],
+      [
+       "peu",
+       2.906,
+       3.019
+      ],
+      [
+       "près",
+       3.064,
+       3.245
+      ],
+      [
+       "«",
+       3.434,
+       3.623
+      ],
+      [
+       "bons",
+       3.683,
+       3.925
+      ],
+      [
+       "airs",
+       4,
+       4.302
+      ],
+      [
+       "»",
+       4.377,
+       4.453
+      ],
+      [
+       "ou",
+       4.528,
+       4.679
+      ],
+      [
+       "«",
+       4.868,
+       5.057
+      ],
+      [
+       "bon",
+       5.094,
+       5.208
+      ],
+      [
+       "vent",
+       5.268,
+       5.509
+      ],
+      [
+       "».",
+       5.559,
+       5.66
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de trous compte un parcours de golf standard ?",
+    "choices": [
+     "18",
+     "9",
+     "12",
+     "24"
+    ],
+    "correct": 0
+   },
+   "answer": "18",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/17-q.mp3",
+     "sec": 3.105465,
+     "text": "Combien de trous compte un parcours de golf standard ?",
+     "words": [
+      [
+       "Combien",
+       0.126,
+       0.302
+      ],
+      [
+       "de",
+       0.352,
+       0.453
+      ],
+      [
+       "trous",
+       0.503,
+       0.755
+      ],
+      [
+       "compte",
+       0.808,
+       1.132
+      ],
+      [
+       "un",
+       1.233,
+       1.434
+      ],
+      [
+       "parcours",
+       1.479,
+       1.887
+      ],
+      [
+       "de",
+       1.912,
+       1.962
+      ],
+      [
+       "golf",
+       2.038,
+       2.34
+      ],
+      [
+       "standard",
+       2.415,
+       3.019
+      ],
+      [
+       "?",
+       3.057,
+       3.094
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/17-a.mp3",
+     "sec": 1.862245,
+     "text": "Eh oui : 18 !",
+     "words": [
+      [
+       "Eh",
+       0.09,
+       0.11
+      ],
+      [
+       "oui",
+       0.166,
+       0.336
+      ],
+      [
+       ":",
+       0.487,
+       0.638
+      ],
+      [
+       "18",
+       0.713,
+       1.393
+      ],
+      [
+       "!",
+       1.544,
+       1.846
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on un animal qui ne mange que des plantes ?",
+    "choices": [
+     "Un carnivore",
+     "Un omnivore",
+     "Un herbivore",
+     "Un insectivore"
+    ],
+    "correct": 2
+   },
+   "answer": "Un herbivore",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/18-q.mp3",
+     "sec": 3.305102,
+     "text": "Comment appelle-t-on un animal qui ne mange que des plantes ?",
+     "words": [
+      [
+       "Comment",
+       0.146,
+       0.199
+      ],
+      [
+       "appelle-t-on",
+       0.237,
+       0.803
+      ],
+      [
+       "un",
+       0.904,
+       1.105
+      ],
+      [
+       "animal",
+       1.18,
+       1.633
+      ],
+      [
+       "qui",
+       1.69,
+       1.859
+      ],
+      [
+       "ne",
+       1.885,
+       1.935
+      ],
+      [
+       "mange",
+       2.023,
+       2.463
+      ],
+      [
+       "que",
+       2.501,
+       2.614
+      ],
+      [
+       "des",
+       2.633,
+       2.69
+      ],
+      [
+       "plantes",
+       2.765,
+       3.218
+      ],
+      [
+       "?",
+       3.256,
+       3.293
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/18-a.mp3",
+     "sec": 2.179456,
+     "text": "Eh oui : Un herbivore !",
+     "words": [
+      [
+       "Eh",
+       0.115,
+       0.127
+      ],
+      [
+       "oui",
+       0.203,
+       0.429
+      ],
+      [
+       ":",
+       0.656,
+       0.882
+      ],
+      [
+       "Un",
+       0.932,
+       1.033
+      ],
+      [
+       "herbivore",
+       1.123,
+       2.089
+      ],
+      [
+       "!",
+       2.127,
+       2.165
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de jeux faut-il gagner pour remporter un set au tennis, sauf cas particulier ?",
+    "choices": [
+     "4",
+     "6",
+     "5",
+     "8"
+    ],
+    "correct": 1
+   },
+   "answer": "6",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/19-q.mp3",
+     "sec": 4.667256,
+     "text": "Combien de jeux faut-il gagner pour remporter un set au tennis, sauf cas particulier ?",
+     "words": [
+      [
+       "Combien",
+       0.163,
+       0.275
+      ],
+      [
+       "de",
+       0.325,
+       0.426
+      ],
+      [
+       "jeux",
+       0.471,
+       0.652
+      ],
+      [
+       "faut-il",
+       0.697,
+       1.029
+      ],
+      [
+       "gagner",
+       1.067,
+       1.407
+      ],
+      [
+       "pour",
+       1.482,
+       1.784
+      ],
+      [
+       "remporter",
+       1.822,
+       2.237
+      ],
+      [
+       "un",
+       2.287,
+       2.388
+      ],
+      [
+       "set",
+       2.463,
+       2.69
+      ],
+      [
+       "au",
+       2.715,
+       2.765
+      ],
+      [
+       "tennis,",
+       2.841,
+       3.595
+      ],
+      [
+       "sauf",
+       3.645,
+       3.822
+      ],
+      [
+       "cas",
+       3.878,
+       4.048
+      ],
+      [
+       "particulier",
+       4.09,
+       4.577
+      ],
+      [
+       "?",
+       4.614,
+       4.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/19-a.mp3",
+     "sec": 1.470091,
+     "text": "6, évidemment !",
+     "words": [
+      [
+       "6,",
+       0.364,
+       0.591
+      ],
+      [
+       "évidemment",
+       0.704,
+       1.194
+      ],
+      [
+       "!",
+       1.383,
+       1.572
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le symbole chimique du fer ?",
+    "choices": [
+     "Fi",
+     "F",
+     "Fr",
+     "Fe"
+    ],
+    "correct": 3
+   },
+   "answer": "Fe",
+   "level": "moyen",
+   "fact": "Le symbole Fe vient du mot latin « ferrum », qui veut dire fer.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/20-q.mp3",
+     "sec": 1.586531,
+     "text": "Quel est le symbole chimique du fer ?",
+     "words": [
+      [
+       "Quel",
+       0.045,
+       0.066
+      ],
+      [
+       "est",
+       0.085,
+       0.142
+      ],
+      [
+       "le",
+       0.192,
+       0.293
+      ],
+      [
+       "symbole",
+       0.33,
+       0.594
+      ],
+      [
+       "chimique",
+       0.64,
+       0.972
+      ],
+      [
+       "du",
+       0.997,
+       1.047
+      ],
+      [
+       "fer",
+       1.16,
+       1.5
+      ],
+      [
+       "?",
+       1.538,
+       1.576
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/20-a.mp3",
+     "sec": 1.278912,
+     "text": "Eh oui : Fe !",
+     "words": [
+      [
+       "Eh",
+       0.07,
+       0.09
+      ],
+      [
+       "oui",
+       0.128,
+       0.241
+      ],
+      [
+       ":",
+       0.543,
+       0.845
+      ],
+      [
+       "Fe",
+       0.92,
+       1.071
+      ],
+      [
+       "!",
+       1.109,
+       1.146
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/20-f.mp3",
+     "sec": 6.328753,
+     "text": "Pour briller en société : Le symbole Fe vient du mot latin « ferrum », qui veut dire fer.",
+     "words": [
+      [
+       "Pour",
+       0.042,
+       0.053
+      ],
+      [
+       "briller",
+       0.128,
+       0.43
+      ],
+      [
+       "en",
+       0.456,
+       0.506
+      ],
+      [
+       "société",
+       0.572,
+       1.034
+      ],
+      [
+       ":",
+       1.336,
+       1.638
+      ],
+      [
+       "Le",
+       1.663,
+       1.713
+      ],
+      [
+       "symbole",
+       1.789,
+       2.241
+      ],
+      [
+       "Fe",
+       2.493,
+       2.996
+      ],
+      [
+       "vient",
+       3.084,
+       3.524
+      ],
+      [
+       "du",
+       3.55,
+       3.6
+      ],
+      [
+       "mot",
+       3.638,
+       3.751
+      ],
+      [
+       "latin",
+       3.814,
+       4.128
+      ],
+      [
+       "«",
+       4.241,
+       4.355
+      ],
+      [
+       "ferrum",
+       4.415,
+       4.807
+      ],
+      [
+       "»,",
+       4.933,
+       5.185
+      ],
+      [
+       "qui",
+       5.204,
+       5.26
+      ],
+      [
+       "veut",
+       5.29,
+       5.411
+      ],
+      [
+       "dire",
+       5.457,
+       5.638
+      ],
+      [
+       "fer.",
+       5.789,
+       6.317
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la capitale de la Suède ?",
+    "choices": [
+     "Stockholm",
+     "Oslo",
+     "Copenhague",
+     "Helsinki"
+    ],
+    "correct": 0
+   },
+   "answer": "Stockholm",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/21-q.mp3",
+     "sec": 1.514921,
+     "text": "Quelle est la capitale de la Suède ?",
+     "words": [
+      [
+       "Quelle",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.17,
+       0.226
+      ],
+      [
+       "la",
+       0.252,
+       0.302
+      ],
+      [
+       "capitale",
+       0.365,
+       0.83
+      ],
+      [
+       "de",
+       0.856,
+       0.906
+      ],
+      [
+       "la",
+       0.931,
+       0.981
+      ],
+      [
+       "Suède",
+       1.057,
+       1.434
+      ],
+      [
+       "?",
+       1.472,
+       1.509
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/21-a.mp3",
+     "sec": 1.798798,
+     "text": "Réponse : Stockholm !",
+     "words": [
+      [
+       "Réponse",
+       0.111,
+       0.59
+      ],
+      [
+       ":",
+       0.778,
+       0.967
+      ],
+      [
+       "Stockholm",
+       1.035,
+       1.646
+      ],
+      [
+       "!",
+       1.722,
+       1.797
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment s'appelle le plus haut volcan du système solaire ?",
+    "choices": [
+     "Mauna Kea",
+     "Etna",
+     "Kilimandjaro",
+     "Olympus Mons"
+    ],
+    "correct": 3
+   },
+   "answer": "Olympus Mons",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/22-q.mp3",
+     "sec": 5.501859,
+     "text": "Celle-ci est pour les experts. Comment s'appelle le plus haut volcan du système solaire ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.06,
+       0.445
+      ],
+      [
+       "est",
+       0.52,
+       0.747
+      ],
+      [
+       "pour",
+       0.777,
+       0.898
+      ],
+      [
+       "les",
+       0.936,
+       1.049
+      ],
+      [
+       "experts.",
+       1.115,
+       1.653
+      ],
+      [
+       "Comment",
+       1.737,
+       2.332
+      ],
+      [
+       "s'appelle",
+       2.407,
+       2.86
+      ],
+      [
+       "le",
+       3.011,
+       3.313
+      ],
+      [
+       "plus",
+       3.358,
+       3.539
+      ],
+      [
+       "haut",
+       3.6,
+       3.841
+      ],
+      [
+       "volcan",
+       3.906,
+       4.294
+      ],
+      [
+       "du",
+       4.32,
+       4.37
+      ],
+      [
+       "système",
+       4.436,
+       4.898
+      ],
+      [
+       "solaire",
+       4.973,
+       5.426
+      ],
+      [
+       "?",
+       5.464,
+       5.502
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/22-a.mp3",
+     "sec": 1.99941,
+     "text": "Réponse : Olympus Mons !",
+     "words": [
+      [
+       "Réponse",
+       0.153,
+       0.555
+      ],
+      [
+       ":",
+       0.782,
+       1.008
+      ],
+      [
+       "Olympus",
+       1.065,
+       1.461
+      ],
+      [
+       "Mons",
+       1.552,
+       1.914
+      ],
+      [
+       "!",
+       1.952,
+       1.989
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui a écrit « Madame Bovary » ?",
+    "choices": [
+     "Stendhal",
+     "Honoré de Balzac",
+     "Guy de Maupassant",
+     "Gustave Flaubert"
+    ],
+    "correct": 3
+   },
+   "answer": "Gustave Flaubert",
+   "level": "difficile",
+   "fact": "Flaubert a mis environ cinq ans pour écrire « Madame Bovary ».",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/23-q.mp3",
+     "sec": 1.99576,
+     "text": "Qui a écrit « Madame Bovary » ?",
+     "words": [
+      [
+       "Qui",
+       0.146,
+       0.174
+      ],
+      [
+       "a",
+       0.288,
+       0.401
+      ],
+      [
+       "écrit",
+       0.476,
+       0.854
+      ],
+      [
+       "«",
+       0.929,
+       1.005
+      ],
+      [
+       "Madame",
+       1.048,
+       1.306
+      ],
+      [
+       "Bovary",
+       1.382,
+       1.91
+      ],
+      [
+       "»",
+       1.929,
+       1.948
+      ],
+      [
+       "?",
+       1.967,
+       1.986
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/23-a.mp3",
+     "sec": 2.132812,
+     "text": "Eh oui : Gustave Flaubert !",
+     "words": [
+      [
+       "Eh",
+       0.067,
+       0.087
+      ],
+      [
+       "oui",
+       0.144,
+       0.314
+      ],
+      [
+       ":",
+       0.54,
+       0.767
+      ],
+      [
+       "Gustave",
+       0.857,
+       1.37
+      ],
+      [
+       "Flaubert",
+       1.42,
+       1.974
+      ],
+      [
+       "!",
+       2.05,
+       2.125
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/23-f.mp3",
+     "sec": 4.338934,
+     "text": "Petit bonus : Flaubert a mis environ cinq ans pour écrire « Madame Bovary ».",
+     "words": [
+      [
+       "Petit",
+       0.155,
+       0.187
+      ],
+      [
+       "bonus",
+       0.274,
+       0.715
+      ],
+      [
+       ":",
+       0.904,
+       1.092
+      ],
+      [
+       "Flaubert",
+       1.142,
+       1.621
+      ],
+      [
+       "a",
+       1.734,
+       1.847
+      ],
+      [
+       "mis",
+       1.885,
+       1.998
+      ],
+      [
+       "environ",
+       2.045,
+       2.375
+      ],
+      [
+       "cinq",
+       2.489,
+       2.753
+      ],
+      [
+       "ans",
+       2.809,
+       2.979
+      ],
+      [
+       "pour",
+       3.009,
+       3.13
+      ],
+      [
+       "écrire",
+       3.205,
+       3.432
+      ],
+      [
+       "«",
+       3.47,
+       3.507
+      ],
+      [
+       "Madame",
+       3.551,
+       3.809
+      ],
+      [
+       "Bovary",
+       3.847,
+       4.262
+      ],
+      [
+       "».",
+       4.288,
+       4.338
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+    "choices": [
+     "La vitamine A",
+     "La vitamine C",
+     "La vitamine D",
+     "La vitamine B12"
+    ],
+    "correct": 2
+   },
+   "answer": "La vitamine D",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/24-q.mp3",
+     "sec": 3.174218,
+     "text": "Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?",
+     "words": [
+      [
+       "Quelle",
+       0.065,
+       0.151
+      ],
+      [
+       "vitamine",
+       0.208,
+       0.679
+      ],
+      [
+       "notre",
+       0.729,
+       0.981
+      ],
+      [
+       "peau",
+       1.057,
+       1.283
+      ],
+      [
+       "fabrique-t-elle",
+       1.321,
+       1.887
+      ],
+      [
+       "grâce",
+       1.988,
+       2.491
+      ],
+      [
+       "au",
+       2.516,
+       2.566
+      ],
+      [
+       "soleil",
+       2.626,
+       3.019
+      ],
+      [
+       "?",
+       3.094,
+       3.17
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/24-a.mp3",
+     "sec": 2.628776,
+     "text": "La bonne réponse, c'est La vitamine D.",
+     "words": [
+      [
+       "La",
+       0.101,
+       0.131
+      ],
+      [
+       "bonne",
+       0.157,
+       0.282
+      ],
+      [
+       "réponse,",
+       0.339,
+       0.886
+      ],
+      [
+       "c'est",
+       0.924,
+       1.112
+      ],
+      [
+       "La",
+       1.263,
+       1.565
+      ],
+      [
+       "vitamine",
+       1.659,
+       2.244
+      ],
+      [
+       "D.",
+       2.395,
+       2.622
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel empereur romain refonde Byzance sous le nom de Constantinople ?",
+    "choices": [
+     "Auguste",
+     "Néron",
+     "Hadrien",
+     "Constantin Ier"
+    ],
+    "correct": 3
+   },
+   "answer": "Constantin Ier",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/25-q.mp3",
+     "sec": 4.589909,
+     "text": "Quel empereur romain refonde Byzance sous le nom de Constantinople ?",
+     "words": [
+      [
+       "Quel",
+       0.048,
+       0.136
+      ],
+      [
+       "empereur",
+       0.192,
+       0.664
+      ],
+      [
+       "romain",
+       0.72,
+       1.117
+      ],
+      [
+       "refonde",
+       1.249,
+       1.947
+      ],
+      [
+       "Byzance",
+       2.022,
+       2.626
+      ],
+      [
+       "sous",
+       2.702,
+       3.003
+      ],
+      [
+       "le",
+       3.029,
+       3.079
+      ],
+      [
+       "nom",
+       3.136,
+       3.305
+      ],
+      [
+       "de",
+       3.355,
+       3.456
+      ],
+      [
+       "Constantinople",
+       3.518,
+       4.437
+      ],
+      [
+       "?",
+       4.513,
+       4.588
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/25-a.mp3",
+     "sec": 1.455102,
+     "text": "Constantin Ier, évidemment !",
+     "words": [
+      [
+       "Constantin",
+       0.315,
+       0.398
+      ],
+      [
+       "Ier,",
+       0.549,
+       0.85
+      ],
+      [
+       "évidemment",
+       0.888,
+       1.303
+      ],
+      [
+       "!",
+       1.379,
+       1.454
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui dépose le brevet du téléphone en 1876 ?",
+    "choices": [
+     "Graham Bell",
+     "Thomas Edison",
+     "Nikola Tesla",
+     "Samuel Morse"
+    ],
+    "correct": 0
+   },
+   "answer": "Graham Bell",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/26-q.mp3",
+     "sec": 3.511247,
+     "text": "Qui dépose le brevet du téléphone en 1876 ?",
+     "words": [
+      [
+       "Qui",
+       0.084,
+       0.112
+      ],
+      [
+       "dépose",
+       0.188,
+       0.565
+      ],
+      [
+       "le",
+       0.591,
+       0.641
+      ],
+      [
+       "brevet",
+       0.697,
+       1.018
+      ],
+      [
+       "du",
+       1.044,
+       1.094
+      ],
+      [
+       "téléphone",
+       1.154,
+       1.697
+      ],
+      [
+       "en",
+       1.823,
+       2.075
+      ],
+      [
+       "1876",
+       2.565,
+       3.433
+      ],
+      [
+       "?",
+       3.471,
+       3.509
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/26-a.mp3",
+     "sec": 2.141179,
+     "text": "La bonne réponse, c'est Graham Bell.",
+     "words": [
+      [
+       "La",
+       0.037,
+       0.087
+      ],
+      [
+       "bonne",
+       0.125,
+       0.313
+      ],
+      [
+       "réponse,",
+       0.379,
+       1.068
+      ],
+      [
+       "c'est",
+       1.106,
+       1.294
+      ],
+      [
+       "Graham",
+       1.348,
+       1.672
+      ],
+      [
+       "Bell.",
+       1.747,
+       2.125
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Par quel pays passe l'équateur ?",
+    "choices": [
+     "Le Mexique",
+     "L'Égypte",
+     "L'Inde",
+     "Le Brésil"
+    ],
+    "correct": 3
+   },
+   "answer": "Le Brésil",
+   "level": "difficile",
+   "fact": "Le pays appelé Équateur doit son nom à la ligne imaginaire qui le traverse.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/27-q.mp3",
+     "sec": 4.469116,
+     "text": "Celle-ci est pour les experts. Par quel pays passe l'équateur ?",
+     "words": [
+      [
+       "Celle-ci",
+       0.125,
+       0.541
+      ],
+      [
+       "est",
+       0.635,
+       0.918
+      ],
+      [
+       "pour",
+       0.933,
+       0.993
+      ],
+      [
+       "les",
+       1.031,
+       1.144
+      ],
+      [
+       "experts.",
+       1.21,
+       1.748
+      ],
+      [
+       "Par",
+       1.937,
+       2.503
+      ],
+      [
+       "quel",
+       2.548,
+       2.729
+      ],
+      [
+       "pays",
+       2.805,
+       3.107
+      ],
+      [
+       "passe",
+       3.207,
+       3.71
+      ],
+      [
+       "l'équateur",
+       3.748,
+       4.39
+      ],
+      [
+       "?",
+       4.427,
+       4.465
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/27-a.mp3",
+     "sec": 1.720023,
+     "text": "Le Brésil, évidemment !",
+     "words": [
+      [
+       "Le",
+       0.11,
+       0.13
+      ],
+      [
+       "Brésil,",
+       0.205,
+       0.96
+      ],
+      [
+       "évidemment",
+       1.073,
+       1.639
+      ],
+      [
+       "!",
+       1.677,
+       1.714
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/27-f.mp3",
+     "sec": 6.299592,
+     "text": "Pour briller en société : Le pays appelé Équateur doit son nom à la ligne imaginaire qui le traverse.",
+     "words": [
+      [
+       "Pour",
+       0.109,
+       0.139
+      ],
+      [
+       "briller",
+       0.189,
+       0.517
+      ],
+      [
+       "en",
+       0.567,
+       0.668
+      ],
+      [
+       "société",
+       0.734,
+       1.196
+      ],
+      [
+       ":",
+       1.46,
+       1.724
+      ],
+      [
+       "Le",
+       1.774,
+       1.875
+      ],
+      [
+       "pays",
+       1.936,
+       2.177
+      ],
+      [
+       "appelé",
+       2.227,
+       2.554
+      ],
+      [
+       "Équateur",
+       2.668,
+       3.385
+      ],
+      [
+       "doit",
+       3.46,
+       3.762
+      ],
+      [
+       "son",
+       3.8,
+       3.913
+      ],
+      [
+       "nom",
+       3.951,
+       4.064
+      ],
+      [
+       "à",
+       4.102,
+       4.139
+      ],
+      [
+       "la",
+       4.189,
+       4.29
+      ],
+      [
+       "ligne",
+       4.328,
+       4.517
+      ],
+      [
+       "imaginaire",
+       4.592,
+       5.196
+      ],
+      [
+       "qui",
+       5.234,
+       5.347
+      ],
+      [
+       "le",
+       5.372,
+       5.422
+      ],
+      [
+       "traverse.",
+       5.498,
+       6.177
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui invente la pile électrique en 1800 ?",
+    "choices": [
+     "Thomas Edison",
+     "Michael Faraday",
+     "Alessandro Volta",
+     "Benjamin Franklin"
+    ],
+    "correct": 2
+   },
+   "answer": "Alessandro Volta",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/28-q.mp3",
+     "sec": 2.349796,
+     "text": "Qui invente la pile électrique en 1800 ?",
+     "words": [
+      [
+       "Qui",
+       0.06,
+       0.083
+      ],
+      [
+       "invente",
+       0.137,
+       0.536
+      ],
+      [
+       "la",
+       0.561,
+       0.611
+      ],
+      [
+       "pile",
+       0.656,
+       0.837
+      ],
+      [
+       "électrique",
+       0.875,
+       1.366
+      ],
+      [
+       "en",
+       1.491,
+       1.743
+      ],
+      [
+       "1800",
+       1.744,
+       2.271
+      ],
+      [
+       "?",
+       2.309,
+       2.347
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/28-a.mp3",
+     "sec": 1.821066,
+     "text": "Alessandro Volta, évidemment !",
+     "words": [
+      [
+       "Alessandro",
+       0.314,
+       0.604
+      ],
+      [
+       "Volta,",
+       0.66,
+       1.132
+      ],
+      [
+       "évidemment",
+       1.17,
+       1.66
+      ],
+      [
+       "!",
+       1.736,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la racine carrée de 144 ?",
+    "choices": [
+     "14",
+     "11",
+     "12",
+     "16"
+    ],
+    "correct": 2
+   },
+   "answer": "12",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/29-q.mp3",
+     "sec": 5.144082,
+     "text": "Réfléchis bien avant de répondre. Quelle est la racine carrée de 144 ?",
+     "words": [
+      [
+       "Réfléchis",
+       0.151,
+       0.604
+      ],
+      [
+       "bien",
+       0.649,
+       0.83
+      ],
+      [
+       "avant",
+       0.868,
+       1.057
+      ],
+      [
+       "de",
+       1.082,
+       1.132
+      ],
+      [
+       "répondre.",
+       1.186,
+       2.038
+      ],
+      [
+       "Quelle",
+       2.163,
+       2.491
+      ],
+      [
+       "est",
+       2.509,
+       2.566
+      ],
+      [
+       "la",
+       2.616,
+       2.717
+      ],
+      [
+       "racine",
+       2.792,
+       3.17
+      ],
+      [
+       "carrée",
+       3.23,
+       3.547
+      ],
+      [
+       "de",
+       3.673,
+       3.925
+      ],
+      [
+       "144",
+       4.075,
+       5.057
+      ],
+      [
+       "?",
+       5.094,
+       5.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/29-a.mp3",
+     "sec": 1.662268,
+     "text": "Réponse : 12 !",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.596
+      ],
+      [
+       ":",
+       0.86,
+       1.124
+      ],
+      [
+       "12",
+       1.313,
+       1.502
+      ],
+      [
+       "!",
+       1.577,
+       1.653
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de cavités (chambres) compte le cœur humain ?",
+    "choices": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ],
+    "correct": 2
+   },
+   "answer": "4",
+   "level": "difficile",
+   "fact": "Le cœur bat environ 100 000 fois par jour sans jamais se reposer.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/30-q.mp3",
+     "sec": 4.10229,
+     "text": "Combien de cavités (chambres) compte le cœur humain ?",
+     "words": [
+      [
+       "Combien",
+       0.137,
+       0.324
+      ],
+      [
+       "de",
+       0.374,
+       0.475
+      ],
+      [
+       "cavités",
+       0.569,
+       1.229
+      ],
+      [
+       "(chambres)",
+       1.38,
+       2.286
+      ],
+      [
+       "compte",
+       2.329,
+       2.588
+      ],
+      [
+       "le",
+       2.638,
+       2.739
+      ],
+      [
+       "cœur",
+       2.814,
+       3.041
+      ],
+      [
+       "humain",
+       3.079,
+       3.343
+      ],
+      [
+       "?",
+       3.72,
+       4.097
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/30-a.mp3",
+     "sec": 1.574875,
+     "text": "Réponse : 4 !",
+     "words": [
+      [
+       "Réponse",
+       0.183,
+       0.586
+      ],
+      [
+       ":",
+       0.85,
+       1.114
+      ],
+      [
+       "4",
+       1.303,
+       1.492
+      ],
+      [
+       "!",
+       1.53,
+       1.567
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/30-f.mp3",
+     "sec": 5.284172,
+     "text": "Tu savais ? Le cœur bat environ 100 000 fois par jour sans jamais se reposer.",
+     "words": [
+      [
+       "Tu",
+       0.058,
+       0.067
+      ],
+      [
+       "savais",
+       0.123,
+       0.369
+      ],
+      [
+       "?",
+       0.67,
+       0.972
+      ],
+      [
+       "Le",
+       0.998,
+       1.048
+      ],
+      [
+       "cœur",
+       1.161,
+       1.576
+      ],
+      [
+       "bat",
+       1.652,
+       1.878
+      ],
+      [
+       "environ",
+       1.925,
+       2.255
+      ],
+      [
+       "100",
+       2.482,
+       2.633
+      ],
+      [
+       "000",
+       2.708,
+       2.784
+      ],
+      [
+       "fois",
+       2.829,
+       3.01
+      ],
+      [
+       "par",
+       3.048,
+       3.161
+      ],
+      [
+       "jour",
+       3.221,
+       3.463
+      ],
+      [
+       "sans",
+       3.584,
+       4.067
+      ],
+      [
+       "jamais",
+       4.11,
+       4.369
+      ],
+      [
+       "se",
+       4.419,
+       4.519
+      ],
+      [
+       "reposer.",
+       4.569,
+       5.35
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la capitale de la Tanzanie ?",
+    "choices": [
+     "Dodoma",
+     "Dar es Salam",
+     "Nairobi",
+     "Kampala"
+    ],
+    "correct": 0
+   },
+   "answer": "Dodoma",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/31-q.mp3",
+     "sec": 1.612948,
+     "text": "Quelle est la capitale de la Tanzanie ?",
+     "words": [
+      [
+       "Quelle",
+       0.013,
+       0.099
+      ],
+      [
+       "est",
+       0.117,
+       0.174
+      ],
+      [
+       "la",
+       0.224,
+       0.325
+      ],
+      [
+       "capitale",
+       0.375,
+       0.778
+      ],
+      [
+       "de",
+       0.803,
+       0.853
+      ],
+      [
+       "la",
+       0.879,
+       0.929
+      ],
+      [
+       "Tanzanie",
+       0.989,
+       1.457
+      ],
+      [
+       "?",
+       1.533,
+       1.608
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/31-a.mp3",
+     "sec": 1.405011,
+     "text": "C'était Dodoma.",
+     "words": [
+      [
+       "C'était",
+       0.405,
+       0.563
+      ],
+      [
+       "Dodoma.",
+       0.658,
+       1.394
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui a composé « Clair de lune » ?",
+    "choices": [
+     "Frédéric Chopin",
+     "Franz Liszt",
+     "Claude Debussy",
+     "Erik Satie"
+    ],
+    "correct": 2
+   },
+   "answer": "Claude Debussy",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/32-q.mp3",
+     "sec": 1.863356,
+     "text": "Qui a composé « Clair de lune » ?",
+     "words": [
+      [
+       "Qui",
+       0.038,
+       0.049
+      ],
+      [
+       "a",
+       0.125,
+       0.2
+      ],
+      [
+       "composé",
+       0.265,
+       0.729
+      ],
+      [
+       "«",
+       0.88,
+       1.03
+      ],
+      [
+       "Clair",
+       1.068,
+       1.257
+      ],
+      [
+       "de",
+       1.307,
+       1.408
+      ],
+      [
+       "lune",
+       1.483,
+       1.784
+      ],
+      [
+       "»",
+       1.785,
+       1.786
+      ],
+      [
+       "?",
+       1.823,
+       1.861
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/32-a.mp3",
+     "sec": 1.662971,
+     "text": "Réponse : Claude Debussy !",
+     "words": [
+      [
+       "Réponse",
+       0.123,
+       0.444
+      ],
+      [
+       ":",
+       0.709,
+       0.973
+      ],
+      [
+       "Claude",
+       1.005,
+       1.199
+      ],
+      [
+       "Debussy",
+       1.256,
+       1.727
+      ],
+      [
+       "!",
+       1.765,
+       1.803
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la capitale du Laos ?",
+    "choices": [
+     "Hanoï",
+     "Phnom Penh",
+     "Vientiane",
+     "Rangoun"
+    ],
+    "correct": 2
+   },
+   "answer": "Vientiane",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/33-q.mp3",
+     "sec": 1.471224,
+     "text": "Quelle est la capitale du Laos ?",
+     "words": [
+      [
+       "Quelle",
+       0.011,
+       0.097
+      ],
+      [
+       "est",
+       0.116,
+       0.173
+      ],
+      [
+       "la",
+       0.198,
+       0.248
+      ],
+      [
+       "capitale",
+       0.311,
+       0.776
+      ],
+      [
+       "du",
+       0.802,
+       0.852
+      ],
+      [
+       "Laos",
+       0.942,
+       1.305
+      ],
+      [
+       "?",
+       1.38,
+       1.456
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/33-a.mp3",
+     "sec": 1.849229,
+     "text": "Vientiane, évidemment !",
+     "words": [
+      [
+       "Vientiane,",
+       0.087,
+       0.7
+      ],
+      [
+       "évidemment",
+       0.814,
+       1.304
+      ],
+      [
+       "!",
+       1.38,
+       1.455
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le plus grand pays d'Afrique par sa superficie ?",
+    "choices": [
+     "La République démocratique du Congo",
+     "Le Soudan",
+     "L'Algérie",
+     "La Libye"
+    ],
+    "correct": 2
+   },
+   "answer": "L'Algérie",
+   "level": "impossible",
+   "fact": "L'Algérie est le plus grand pays d'Afrique depuis la séparation du Soudan en 2011.",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/34-q.mp3",
+     "sec": 3.179093,
+     "text": "Quel est le plus grand pays d'Afrique par sa superficie ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.208,
+       0.377
+      ],
+      [
+       "le",
+       0.427,
+       0.528
+      ],
+      [
+       "plus",
+       0.558,
+       0.679
+      ],
+      [
+       "grand",
+       0.729,
+       0.981
+      ],
+      [
+       "pays",
+       1.057,
+       1.358
+      ],
+      [
+       "d'Afrique",
+       1.358,
+       1.811
+      ],
+      [
+       "par",
+       1.887,
+       2.113
+      ],
+      [
+       "sa",
+       2.189,
+       2.34
+      ],
+      [
+       "superficie",
+       2.393,
+       3.094
+      ],
+      [
+       "?",
+       3.132,
+       3.17
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/34-a.mp3",
+     "sec": 2.425556,
+     "text": "Bravo si tu avais dit L'Algérie.",
+     "words": [
+      [
+       "Bravo",
+       0.374,
+       0.45
+      ],
+      [
+       "si",
+       0.5,
+       0.601
+      ],
+      [
+       "tu",
+       0.651,
+       0.752
+      ],
+      [
+       "avais",
+       0.802,
+       0.978
+      ],
+      [
+       "dit",
+       1.035,
+       1.204
+      ],
+      [
+       "L'Algérie.",
+       1.431,
+       2.412
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/34-f.mp3",
+     "sec": 6.333469,
+     "text": "Au passage, L'Algérie est le plus grand pays d'Afrique depuis la séparation du Soudan en 2011.",
+     "words": [
+      [
+       "Au",
+       0.305,
+       0.355
+      ],
+      [
+       "passage,",
+       0.365,
+       0.808
+      ],
+      [
+       "L'Algérie",
+       0.846,
+       1.337
+      ],
+      [
+       "est",
+       1.355,
+       1.412
+      ],
+      [
+       "le",
+       1.487,
+       1.638
+      ],
+      [
+       "plus",
+       1.684,
+       1.865
+      ],
+      [
+       "grand",
+       1.903,
+       2.091
+      ],
+      [
+       "pays",
+       2.137,
+       2.318
+      ],
+      [
+       "d'Afrique",
+       2.355,
+       2.846
+      ],
+      [
+       "depuis",
+       2.911,
+       3.299
+      ],
+      [
+       "la",
+       3.324,
+       3.374
+      ],
+      [
+       "séparation",
+       3.45,
+       4.054
+      ],
+      [
+       "du",
+       4.079,
+       4.129
+      ],
+      [
+       "Soudan",
+       4.204,
+       4.582
+      ],
+      [
+       "en",
+       4.707,
+       4.959
+      ],
+      [
+       "2011.",
+       5.223,
+       5.714
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Le corps humain contient beaucoup d'eau.",
+   "answer": true,
+   "fact": "L'eau représente environ 60 pour cent du poids d'un adulte, et un peu plus chez un bébé.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/i0-q.mp3",
+     "sec": 4.599955,
+     "text": "Petite pause ! Vrai ou faux : Le corps humain contient beaucoup d'eau.",
+     "words": [
+      [
+       "Petite",
+       0.165,
+       0.217
+      ],
+      [
+       "pause",
+       0.28,
+       0.594
+      ],
+      [
+       "!",
+       0.632,
+       0.67
+      ],
+      [
+       "Vrai",
+       0.896,
+       1.349
+      ],
+      [
+       "ou",
+       1.475,
+       1.727
+      ],
+      [
+       "faux",
+       1.772,
+       1.953
+      ],
+      [
+       ":",
+       2.217,
+       2.481
+      ],
+      [
+       "Le",
+       2.531,
+       2.632
+      ],
+      [
+       "corps",
+       2.67,
+       2.859
+      ],
+      [
+       "humain",
+       2.896,
+       3.16
+      ],
+      [
+       "contient",
+       3.236,
+       3.764
+      ],
+      [
+       "beaucoup",
+       3.814,
+       4.217
+      ],
+      [
+       "d'eau.",
+       4.255,
+       4.594
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/i0-a.mp3",
+     "sec": 0.63805,
+     "text": "Vrai !",
+     "words": [
+      [
+       "Vrai",
+       0.097,
+       0.263
+      ],
+      [
+       "!",
+       0.452,
+       0.641
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/i0-f.mp3",
+     "sec": 6.717324,
+     "text": "Et pour la culture : L'eau représente environ 60 pour cent du poids d'un adulte, et un peu plus chez un bébé.",
+     "words": [
+      [
+       "Et",
+       0,
+       0
+      ],
+      [
+       "pour",
+       0.022,
+       0.143
+      ],
+      [
+       "la",
+       0.193,
+       0.294
+      ],
+      [
+       "culture",
+       0.36,
+       0.822
+      ],
+      [
+       ":",
+       1.124,
+       1.426
+      ],
+      [
+       "L'eau",
+       1.464,
+       1.653
+      ],
+      [
+       "représente",
+       1.706,
+       2.181
+      ],
+      [
+       "environ",
+       2.237,
+       2.634
+      ],
+      [
+       "60",
+       2.86,
+       3.313
+      ],
+      [
+       "pour",
+       3.343,
+       3.464
+      ],
+      [
+       "cent",
+       3.494,
+       3.615
+      ],
+      [
+       "du",
+       3.69,
+       3.841
+      ],
+      [
+       "poids",
+       3.879,
+       4.068
+      ],
+      [
+       "d'un",
+       4.105,
+       4.219
+      ],
+      [
+       "adulte,",
+       4.284,
+       5.049
+      ],
+      [
+       "et",
+       5.074,
+       5.124
+      ],
+      [
+       "un",
+       5.174,
+       5.275
+      ],
+      [
+       "peu",
+       5.313,
+       5.426
+      ],
+      [
+       "plus",
+       5.502,
+       5.804
+      ],
+      [
+       "chez",
+       5.879,
+       6.181
+      ],
+      [
+       "un",
+       6.231,
+       6.332
+      ],
+      [
+       "bébé.",
+       6.357,
+       6.709
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quelle scientifique a reçu 2 prix Nobel dans 2 sciences ?",
+   "choices": [
+    "Ada Lovelace",
+    "Rosalind Franklin",
+    "Marie Curie"
+   ],
+   "correct": 2,
+   "fact": "Elle a reçu le prix Nobel de physique en 1903, puis celui de chimie en 1911.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/i1-q.mp3",
+     "sec": 8.108299,
+     "text": "Intermède ! Quelle scientifique a reçu 2 prix Nobel dans 2 sciences : Ada Lovelace, Rosalind Franklin, ou Marie Curie ?",
+     "words": [
+      [
+       "Intermède",
+       0.079,
+       0.554
+      ],
+      [
+       "!",
+       0.818,
+       1.083
+      ],
+      [
+       "Quelle",
+       1.108,
+       1.233
+      ],
+      [
+       "scientifique",
+       1.277,
+       1.837
+      ],
+      [
+       "a",
+       1.875,
+       1.913
+      ],
+      [
+       "reçu",
+       1.988,
+       2.29
+      ],
+      [
+       "2",
+       2.441,
+       2.516
+      ],
+      [
+       "prix",
+       2.562,
+       2.743
+      ],
+      [
+       "Nobel",
+       2.806,
+       3.12
+      ],
+      [
+       "dans",
+       3.181,
+       3.422
+      ],
+      [
+       "2",
+       3.498,
+       3.573
+      ],
+      [
+       "sciences",
+       3.64,
+       4.177
+      ],
+      [
+       ":",
+       4.441,
+       4.705
+      ],
+      [
+       "Ada",
+       4.762,
+       4.932
+      ],
+      [
+       "Lovelace,",
+       4.988,
+       5.837
+      ],
+      [
+       "Rosalind",
+       5.913,
+       6.366
+      ],
+      [
+       "Franklin,",
+       6.424,
+       7.196
+      ],
+      [
+       "ou",
+       7.221,
+       7.271
+      ],
+      [
+       "Marie",
+       7.321,
+       7.573
+      ],
+      [
+       "Curie",
+       7.649,
+       7.95
+      ],
+      [
+       "?",
+       8.026,
+       8.101
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/i1-a.mp3",
+     "sec": 1.110771,
+     "text": "C'est Marie Curie !",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "Marie",
+       0.264,
+       0.453
+      ],
+      [
+       "Curie",
+       0.509,
+       0.83
+      ],
+      [
+       "!",
+       1.019,
+       1.208
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/i1-f.mp3",
+     "sec": 6.64161,
+     "text": "Détail amusant : Elle a reçu le prix Nobel de physique en 1903, puis celui de chimie en 1911.",
+     "words": [
+      [
+       "Détail",
+       0.053,
+       0.287
+      ],
+      [
+       "amusant",
+       0.337,
+       0.665
+      ],
+      [
+       ":",
+       0.853,
+       1.042
+      ],
+      [
+       "Elle",
+       1.057,
+       1.117
+      ],
+      [
+       "a",
+       1.193,
+       1.268
+      ],
+      [
+       "reçu",
+       1.318,
+       1.57
+      ],
+      [
+       "le",
+       1.596,
+       1.646
+      ],
+      [
+       "prix",
+       1.706,
+       1.948
+      ],
+      [
+       "Nobel",
+       1.998,
+       2.249
+      ],
+      [
+       "de",
+       2.275,
+       2.325
+      ],
+      [
+       "physique",
+       2.392,
+       2.929
+      ],
+      [
+       "en",
+       3.004,
+       3.155
+      ],
+      [
+       "1903,",
+       3.495,
+       4.212
+      ],
+      [
+       "puis",
+       4.242,
+       4.363
+      ],
+      [
+       "celui",
+       4.413,
+       4.665
+      ],
+      [
+       "de",
+       4.715,
+       4.815
+      ],
+      [
+       "chimie",
+       4.876,
+       5.495
+      ],
+      [
+       "en",
+       5.57,
+       5.721
+      ],
+      [
+       "1911.",
+       6.023,
+       6.627
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Les poissons dorment les yeux fermés.",
+   "answer": false,
+   "fact": "La plupart n'ont pas de paupières, donc ils dorment les yeux ouverts.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/i2-q.mp3",
+     "sec": 5.062766,
+     "text": "Une question à côté, pour le plaisir : Vrai ou faux : Les poissons dorment les yeux fermés.",
+     "words": [
+      [
+       "Une",
+       0.137,
+       0.151
+      ],
+      [
+       "question",
+       0.185,
+       0.453
+      ],
+      [
+       "à",
+       0.528,
+       0.604
+      ],
+      [
+       "côté,",
+       0.649,
+       0.981
+      ],
+      [
+       "pour",
+       0.996,
+       1.057
+      ],
+      [
+       "le",
+       1.082,
+       1.132
+      ],
+      [
+       "plaisir",
+       1.189,
+       1.585
+      ],
+      [
+       ":",
+       1.811,
+       2.038
+      ],
+      [
+       "Vrai",
+       2.075,
+       2.264
+      ],
+      [
+       "ou",
+       2.314,
+       2.415
+      ],
+      [
+       "faux",
+       2.46,
+       2.642
+      ],
+      [
+       ":",
+       2.83,
+       3.019
+      ],
+      [
+       "Les",
+       3.057,
+       3.17
+      ],
+      [
+       "poissons",
+       3.23,
+       3.698
+      ],
+      [
+       "dorment",
+       3.774,
+       4.151
+      ],
+      [
+       "les",
+       4.17,
+       4.226
+      ],
+      [
+       "yeux",
+       4.302,
+       4.642
+      ],
+      [
+       "fermés.",
+       4.679,
+       5.057
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/i2-a.mp3",
+     "sec": 1.545442,
+     "text": "Eh non, c'est faux.",
+     "words": [
+      [
+       "Eh",
+       0.155,
+       0.185
+      ],
+      [
+       "non,",
+       0.261,
+       0.562
+      ],
+      [
+       "c'est",
+       0.638,
+       0.789
+      ],
+      [
+       "faux.",
+       0.849,
+       1.544
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/i2-f.mp3",
+     "sec": 4.760295,
+     "text": "Petit bonus : La plupart n'ont pas de paupières, donc ils dorment les yeux ouverts.",
+     "words": [
+      [
+       "Petit",
+       0.117,
+       0.155
+      ],
+      [
+       "bonus",
+       0.231,
+       0.608
+      ],
+      [
+       ":",
+       0.759,
+       0.91
+      ],
+      [
+       "La",
+       0.96,
+       1.061
+      ],
+      [
+       "plupart",
+       1.111,
+       1.514
+      ],
+      [
+       "n'ont",
+       1.551,
+       1.815
+      ],
+      [
+       "pas",
+       1.834,
+       1.891
+      ],
+      [
+       "de",
+       1.916,
+       1.966
+      ],
+      [
+       "paupières,",
+       2.016,
+       2.797
+      ],
+      [
+       "donc",
+       2.842,
+       3.023
+      ],
+      [
+       "ils",
+       3.061,
+       3.174
+      ],
+      [
+       "dorment",
+       3.231,
+       3.627
+      ],
+      [
+       "les",
+       3.683,
+       3.853
+      ],
+      [
+       "yeux",
+       3.929,
+       4.155
+      ],
+      [
+       "ouverts.",
+       4.205,
+       4.759
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel savant a découvert les lois de la gravité ?",
+   "choices": [
+    "Galilée",
+    "Isaac Newton",
+    "Albert Einstein"
+   ],
+   "correct": 1,
+   "fact": "Newton a aussi montré que la lumière blanche contient toutes les couleurs de l'arc-en-ciel.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-18-culture-generale/i3-q.mp3",
+     "sec": 7.222222,
+     "text": "Intermède ! Quel savant a découvert les lois de la gravité : Galilée, Isaac Newton, ou Albert Einstein ?",
+     "words": [
+      [
+       "Intermède",
+       0.098,
+       0.504
+      ],
+      [
+       "!",
+       0.731,
+       0.957
+      ],
+      [
+       "Quel",
+       0.982,
+       1.108
+      ],
+      [
+       "savant",
+       1.202,
+       1.636
+      ],
+      [
+       "a",
+       1.712,
+       1.787
+      ],
+      [
+       "découvert",
+       1.837,
+       2.315
+      ],
+      [
+       "les",
+       2.353,
+       2.466
+      ],
+      [
+       "lois",
+       2.516,
+       2.693
+      ],
+      [
+       "de",
+       2.743,
+       2.844
+      ],
+      [
+       "la",
+       2.869,
+       2.919
+      ],
+      [
+       "gravité",
+       2.964,
+       3.447
+      ],
+      [
+       ":",
+       3.712,
+       3.976
+      ],
+      [
+       "Galilée,",
+       4.032,
+       4.806
+      ],
+      [
+       "Isaac",
+       4.869,
+       5.183
+      ],
+      [
+       "Newton,",
+       5.259,
+       5.9
+      ],
+      [
+       "ou",
+       5.964,
+       6.089
+      ],
+      [
+       "Albert",
+       6.154,
+       6.542
+      ],
+      [
+       "Einstein",
+       6.6,
+       7.07
+      ],
+      [
+       "?",
+       7.146,
+       7.221
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-18-culture-generale/i3-a.mp3",
+     "sec": 1.881882,
+     "text": "Eh oui : Isaac Newton !",
+     "words": [
+      [
+       "Eh",
+       0.059,
+       0.07
+      ],
+      [
+       "oui",
+       0.145,
+       0.371
+      ],
+      [
+       ":",
+       0.598,
+       0.824
+      ],
+      [
+       "Isaac",
+       0.912,
+       1.353
+      ],
+      [
+       "Newton",
+       1.418,
+       1.805
+      ],
+      [
+       "!",
+       1.843,
+       1.881
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-18-culture-generale/i3-f.mp3",
+     "sec": 6.157778,
+     "text": "Et pour la culture : Newton a aussi montré que la lumière blanche contient toutes les couleurs de l'arc-en-ciel.",
+     "words": [
+      [
+       "Et",
+       0.025,
+       0.036
+      ],
+      [
+       "pour",
+       0.066,
+       0.187
+      ],
+      [
+       "la",
+       0.212,
+       0.262
+      ],
+      [
+       "culture",
+       0.338,
+       0.866
+      ],
+      [
+       ":",
+       1.13,
+       1.394
+      ],
+      [
+       "Newton",
+       1.47,
+       1.922
+      ],
+      [
+       "a",
+       2.036,
+       2.149
+      ],
+      [
+       "aussi",
+       2.187,
+       2.375
+      ],
+      [
+       "montré",
+       2.432,
+       2.753
+      ],
+      [
+       "que",
+       2.79,
+       2.904
+      ],
+      [
+       "la",
+       2.954,
+       3.055
+      ],
+      [
+       "lumière",
+       3.092,
+       3.356
+      ],
+      [
+       "blanche",
+       3.406,
+       3.809
+      ],
+      [
+       "contient",
+       3.885,
+       4.489
+      ],
+      [
+       "toutes",
+       4.521,
+       4.715
+      ],
+      [
+       "les",
+       4.753,
+       4.866
+      ],
+      [
+       "couleurs",
+       4.885,
+       5.168
+      ],
+      [
+       "de",
+       5.193,
+       5.243
+      ],
+      [
+       "l'arc-en-ciel.",
+       5.281,
+       6.149
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 5,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Le même quiz en version jouable : youqwiz.com"
+ },
+ "meta": {
+  "description": "Quiz CULTURE GÉNÉRALE en 35 questions, du niveau facile au niveau génie. Niveaux : 13 facile, 9 moyens, 9 difficiles, 4 impossible. 7 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Crée ton propre quiz gratuit en 2 minutes : https://youqwiz.com/quiz-du-jour/2026-12-18-culture-generale\n🔔 Abonne-toi : un quiz par jour à 17 h 30.\n\n#quiz #culturegenerale #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n00:10 Niveau facile\n03:28 Niveau moyen\n06:11 Niveau difficile\n09:14 Niveau impossible\n10:59 Ton score\n11:13 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "culture generale",
+   "culture générale",
+   "quiz culture générale",
+   "test de connaissances",
+   "devinette",
+   "facile à impossible",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Quiz",
+   "line2": "35 QUESTIONS",
+   "emoji": "🧠",
+   "sticker": "IMPOSSIBLE ?",
+   "layouts": [
+    2,
+    3
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Tu tiens combien de questions ? 😱 35 QUESTIONS de CULTURE GÉNÉRALE #Shorts",
+  "shortDescription": "La réponse + 35 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "TU TIENS 8 QUESTIONS ?",
+   "line": "3 secondes chacune ⏱️"
+  },
+  "short2": {
+   "title": "Niveau IMPOSSIBLE 🔥 35 QUESTIONS de CULTURE GÉNÉRALE #Shorts",
+   "description": "Vidéo complète avec les 35 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "MODE EXPERT",
+   "line": "les 8 questions que personne n'a 👑"
+  },
+  "short3": {
+   "title": "8 questions, 3 secondes chacune ⏱️ 35 QUESTIONS de CULTURE GÉNÉRALE #Shorts",
+   "description": "La réponse + 35 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU PASSES LA 5e ?",
+   "line": "niveau moyen-difficile 😏"
+  },
+  "social": {
+   "caption": "Seuls les vrais experts passent la 8e 😏 35 QUESTIONS de CULTURE GÉNÉRALE",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "culturegénérale",
+    "quizculturegénérale"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 10.2,
+    "title": "Niveau facile"
+   },
+   {
+    "at": 208.53333333333333,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 371.03333333333336,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 554.2333333333333,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 659.5333333333333,
+    "title": "Ton score"
+   },
+   {
+    "at": 673.5333333333333,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/139b82cf3489857f.mp3",
+   "sec": 2.583492,
+   "text": "Premier niveau, zéro pression. On démarre.",
+   "words": [
+    [
+     "Premier",
+     0.183,
+     0.236
+    ],
+    [
+     "niveau,",
+     0.279,
+     0.839
+    ],
+    [
+     "zéro",
+     0.915,
+     1.141
+    ],
+    [
+     "pression.",
+     1.191,
+     1.821
+    ],
+    [
+     "On",
+     1.871,
+     1.972
+    ],
+    [
+     "démarre.",
+     2.022,
+     2.575
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/dd39c2bdca6b08b9.mp3",
+   "sec": 2.786054,
+   "text": "Niveau moyen. Attention, il y a des pièges.",
+   "words": [
+    [
+     "Niveau",
+     0.059,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.293,
+     0.746
+    ],
+    [
+     "Attention,",
+     0.829,
+     1.652
+    ],
+    [
+     "il",
+     1.753,
+     1.954
+    ],
+    [
+     "y",
+     1.992,
+     2.029
+    ],
+    [
+     "a",
+     2.067,
+     2.105
+    ],
+    [
+     "des",
+     2.143,
+     2.256
+    ],
+    [
+     "pièges.",
+     2.312,
+     2.784
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ca1313e1df6c785d.mp3",
+   "sec": 1.969546,
+   "text": "Niveau difficile. Accroche-toi !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.362,
+     1.17
+    ],
+    [
+     "Accroche-toi",
+     1.236,
+     1.811
+    ],
+    [
+     "!",
+     1.887,
+     1.962
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/978dc0ef4036d7a4.mp3",
+   "sec": 3.086417,
+   "text": "Niveau impossible. Seuls les génies…",
+   "words": [
+    [
+     "Niveau",
+     0.051,
+     0.436
+    ],
+    [
+     "impossible.",
+     0.539,
+     1.832
+    ],
+    [
+     "Seuls",
+     1.92,
+     2.247
+    ],
+    [
+     "les",
+     2.304,
+     2.474
+    ],
+    [
+     "génies…",
+     2.568,
+     3.077
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/67848db59130f312.mp3",
+   "sec": 8.157664,
+   "text": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+   "words": [
+    [
+     "C'est",
+     0.181,
+     0.226
+    ],
+    [
+     "l'heure",
+     0.264,
+     0.528
+    ],
+    [
+     "des",
+     0.547,
+     0.604
+    ],
+    [
+     "comptes",
+     0.679,
+     1.132
+    ],
+    [
+     "!",
+     1.358,
+     1.585
+    ],
+    [
+     "Ton",
+     1.623,
+     1.736
+    ],
+    [
+     "score",
+     1.786,
+     2.038
+    ],
+    [
+     "en",
+     2.088,
+     2.189
+    ],
+    [
+     "commentaire",
+     2.233,
+     2.717
+    ],
+    [
+     ":",
+     2.906,
+     3.094
+    ],
+    [
+     "le",
+     3.12,
+     3.17
+    ],
+    [
+     "meilleur",
+     3.228,
+     3.698
+    ],
+    [
+     "de",
+     3.724,
+     3.774
+    ],
+    [
+     "la",
+     3.799,
+     3.849
+    ],
+    [
+     "journée",
+     3.906,
+     4.302
+    ],
+    [
+     "est",
+     4.396,
+     4.679
+    ],
+    [
+     "félicité",
+     4.729,
+     5.208
+    ],
+    [
+     "demain,",
+     5.264,
+     5.962
+    ],
+    [
+     "et",
+     6.012,
+     6.113
+    ],
+    [
+     "le",
+     6.139,
+     6.189
+    ],
+    [
+     "champion",
+     6.239,
+     6.642
+    ],
+    [
+     "de",
+     6.667,
+     6.717
+    ],
+    [
+     "la",
+     6.742,
+     6.792
+    ],
+    [
+     "semaine",
+     6.877,
+     7.472
+    ],
+    [
+     "passe",
+     7.509,
+     7.698
+    ],
+    [
+     "lundi",
+     7.736,
+     8
+    ],
+    [
+     "!",
+     8.075,
+     8.151
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/7ee645b26936998d.mp3",
+   "sec": 4.160771,
+   "text": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !",
+   "words": [
+    [
+     "Abonne-toi",
+     0.064,
+     0.461
+    ],
+    [
+     "et",
+     0.511,
+     0.612
+    ],
+    [
+     "active",
+     0.666,
+     0.989
+    ],
+    [
+     "la",
+     1.015,
+     1.065
+    ],
+    [
+     "cloche,",
+     1.121,
+     1.518
+    ],
+    [
+     "pour",
+     1.548,
+     1.669
+    ],
+    [
+     "être",
+     1.729,
+     1.97
+    ],
+    [
+     "prévenu",
+     2.008,
+     2.348
+    ],
+    [
+     "gratuitement",
+     2.406,
+     3.102
+    ],
+    [
+     "du",
+     3.152,
+     3.253
+    ],
+    [
+     "prochain",
+     3.31,
+     3.631
+    ],
+    [
+     "quiz",
+     3.721,
+     4.084
+    ],
+    [
+     "!",
+     4.121,
+     4.159
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/a35f2bbf15425966.mp3",
+   "sec": 3.53127,
+   "text": "Partage cette vidéo à quelqu'un qui pense faire mieux que toi. On verra.",
+   "words": [
+    [
+     "Partage",
+     0.171,
+     0.358
+    ],
+    [
+     "cette",
+     0.384,
+     0.509
+    ],
+    [
+     "vidéo",
+     0.559,
+     0.811
+    ],
+    [
+     "à",
+     0.887,
+     0.962
+    ],
+    [
+     "quelqu'un",
+     0.992,
+     1.339
+    ],
+    [
+     "qui",
+     1.396,
+     1.566
+    ],
+    [
+     "pense",
+     1.604,
+     1.792
+    ],
+    [
+     "faire",
+     1.83,
+     2.019
+    ],
+    [
+     "mieux",
+     2.044,
+     2.17
+    ],
+    [
+     "que",
+     2.207,
+     2.321
+    ],
+    [
+     "toi.",
+     2.396,
+     3.075
+    ],
+    [
+     "On",
+     3.101,
+     3.151
+    ],
+    [
+     "verra.",
+     3.188,
+     3.528
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/1a935a7e5ed5935e.mp3",
+   "sec": 4.429569,
+   "text": "Content de te revoir sur YouQwiz ! Installe-toi, le quiz du jour commence !",
+   "words": [
+    [
+     "Content",
+     0.215,
+     0.268
+    ],
+    [
+     "de",
+     0.293,
+     0.343
+    ],
+    [
+     "te",
+     0.393,
+     0.494
+    ],
+    [
+     "revoir",
+     0.544,
+     0.872
+    ],
+    [
+     "sur",
+     0.909,
+     1.023
+    ],
+    [
+     "YouQwiz",
+     1.079,
+     1.551
+    ],
+    [
+     "!",
+     1.702,
+     1.853
+    ],
+    [
+     "Installe-toi,",
+     1.898,
+     2.758
+    ],
+    [
+     "le",
+     2.808,
+     2.909
+    ],
+    [
+     "quiz",
+     2.97,
+     3.211
+    ],
+    [
+     "du",
+     3.261,
+     3.362
+    ],
+    [
+     "jour",
+     3.438,
+     3.74
+    ],
+    [
+     "commence",
+     3.807,
+     4.343
+    ],
+    [
+     "!",
+     4.381,
+     4.419
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-18-culture-generale/intro.mp3",
+   "sec": 4.462041,
+   "text": "35 Questions de Culture Générale ! Allez, montre-moi ce que tu vaux !",
+   "words": [
+    [
+     "35",
+     0.318,
+     0.393
+    ],
+    [
+     "Questions",
+     0.438,
+     0.846
+    ],
+    [
+     "de",
+     0.896,
+     0.997
+    ],
+    [
+     "Culture",
+     1.063,
+     1.525
+    ],
+    [
+     "Générale",
+     1.563,
+     2.053
+    ],
+    [
+     "!",
+     2.28,
+     2.506
+    ],
+    [
+     "Allez,",
+     2.532,
+     2.959
+    ],
+    [
+     "montre-moi",
+     2.989,
+     3.412
+    ],
+    [
+     "ce",
+     3.437,
+     3.487
+    ],
+    [
+     "que",
+     3.506,
+     3.563
+    ],
+    [
+     "tu",
+     3.613,
+     3.714
+    ],
+    [
+     "vaux",
+     3.764,
+     3.94
+    ],
+    [
+     "!",
+     3.978,
+     4.016
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/75e81ef3c4db3369.mp3",
+   "sec": 4.464807,
+   "text": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive.",
+   "words": [
+    [
+     "Défie",
+     0.139,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "proches",
+     0.509,
+     0.83
+    ],
+    [
+     "sur",
+     0.849,
+     0.906
+    ],
+    [
+     "youqwiz",
+     0.981,
+     1.358
+    ],
+    [
+     "point",
+     1.384,
+     1.509
+    ],
+    [
+     "com",
+     1.604,
+     1.887
+    ],
+    [
+     ":",
+     2.038,
+     2.189
+    ],
+    [
+     "le",
+     2.264,
+     2.415
+    ],
+    [
+     "quiz",
+     2.46,
+     2.642
+    ],
+    [
+     "du",
+     2.692,
+     2.792
+    ],
+    [
+     "jour,",
+     2.853,
+     3.245
+    ],
+    [
+     "en",
+     3.295,
+     3.396
+    ],
+    [
+     "version",
+     3.443,
+     3.774
+    ],
+    [
+     "interactive.",
+     3.824,
+     4.453
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/c6ec491e8cfd81d8.mp3",
+   "sec": 3.109637,
+   "text": "Choisis ton prochain défi en cliquant sur une des deux vidéos !",
+   "words": [
+    [
+     "Choisis",
+     0.128,
+     0.302
+    ],
+    [
+     "ton",
+     0.358,
+     0.528
+    ],
+    [
+     "prochain",
+     0.566,
+     0.83
+    ],
+    [
+     "défi",
+     0.906,
+     1.208
+    ],
+    [
+     "en",
+     1.333,
+     1.585
+    ],
+    [
+     "cliquant",
+     1.623,
+     1.962
+    ],
+    [
+     "sur",
+     2.038,
+     2.264
+    ],
+    [
+     "une",
+     2.302,
+     2.415
+    ],
+    [
+     "des",
+     2.453,
+     2.566
+    ],
+    [
+     "deux",
+     2.596,
+     2.717
+    ],
+    [
+     "vidéos",
+     2.76,
+     3.019
+    ],
+    [
+     "!",
+     3.057,
+     3.094
+    ]
+   ]
+  }
+ }
+}
