@@ -1,0 +1,5243 @@
+{
+ "id": "2026-12-21-pays-sans-voyelles",
+ "pillar": "devine",
+ "template": "DevineEn3s",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 0,
+ "style": {
+  "pattern": "confetti",
+  "timer": "digits",
+  "reveal": "zoom",
+  "card": "tilt",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Bon lundi ! On joue ?",
+   "voice": "Content de te revoir sur YouQwiz ! Bon lundi ! On joue ?"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🎯 Objectif : finir sans perdre ta série",
+  "subscribe": {
+   "title": "Rejoins les joueurs YouQwiz",
+   "sub": "abonne-toi, le prochain quiz arrive demain 🔔",
+   "voice": "Rejoins les joueurs YouQwiz : abonne-toi, le prochain quiz arrive demain."
+  },
+  "levels": {
+   "facile": {
+    "card": "Tranquille pour commencer ☕",
+    "voice": "Niveau facile. Tranquille pour commencer."
+   },
+   "moyen": {
+    "card": "Les choses sérieuses commencent 💪",
+    "voice": "Niveau moyen. Les choses sérieuses commencent."
+   },
+   "difficile": {
+    "card": "Concentration maximale 🧠",
+    "voice": "Niveau difficile. Concentration maximale."
+   },
+   "impossible": {
+    "card": "Dernier niveau : le boss 👑",
+    "voice": "Dernier niveau : le boss. Bonne chance."
+   }
+  },
+  "scoreVoice": "Compte tes points, écris ton score juste en dessous : le meilleur score est félicité dès demain !",
+  "outro": {
+   "title": "Ton score en commentaire 👇 le meilleur est félicité demain",
+   "voice": "Un nouveau quiz chaque jour. Abonne-toi, active la cloche, et à demain !"
+  },
+  "packshot": {
+   "headline": "Défie tes proches sur youqwiz.com",
+   "sub": "le quiz du jour, en version interactive 🎮",
+   "cta": "👉 youqwiz.com",
+   "voice": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive."
+  },
+  "rule": "Retrouve le pays avant la fin du chrono 🔤 et compte tes points ⭐",
+  "ruleVoice": "Retrouve le pays avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Et maintenant ? Un autre quiz t'attend : clique sur une des vidéos !"
+ },
+ "title": "Défi PAYS sans VOYELLES 🌍🚩✅ 41 questions, 4 niveaux, un seul génie",
+ "question": "Quel est ce pays sans voyelles ?",
+ "intro": {
+  "hook": "Devine 41 PAYS sans VOYELLES",
+  "sub": "5 secondes par question, sans pause ⏱️"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "text",
+    "value": "DJ_B__T_"
+   },
+   "answer": "Djibouti",
+   "voice": {
+    "q": {
+     "src": "tts-cache/08dc84a99e4d6271.mp3",
+     "sec": 1.75127,
+     "text": "Top départ ! On commence en douceur !",
+     "words": [
+      [
+       "Top",
+       0.052,
+       0.075
+      ],
+      [
+       "départ",
+       0.14,
+       0.528
+      ],
+      [
+       "!",
+       0.641,
+       0.754
+      ],
+      [
+       "On",
+       0.779,
+       0.829
+      ],
+      [
+       "commence",
+       0.871,
+       1.207
+      ],
+      [
+       "en",
+       1.232,
+       1.282
+      ],
+      [
+       "douceur",
+       1.32,
+       1.735
+      ],
+      [
+       "!",
+       1.735,
+       1.735
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/0-a.mp3",
+     "sec": 1.705669,
+     "text": "Eh oui, Djibouti !",
+     "words": [
+      [
+       "Eh",
+       0.029,
+       0.039
+      ],
+      [
+       "oui,",
+       0.096,
+       0.492
+      ],
+      [
+       "Djibouti",
+       0.567,
+       1.171
+      ],
+      [
+       "!",
+       1.435,
+       1.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M_L_"
+   },
+   "answer": "Mali",
+   "voice": {
+    "q": {
+     "src": "tts-cache/1f75ceb807c4aa4a.mp3",
+     "sec": 1.064603,
+     "text": "Vite, vite !",
+     "words": [
+      [
+       "Vite,",
+       0.068,
+       0.491
+      ],
+      [
+       "vite",
+       0.528,
+       0.679
+      ],
+      [
+       "!",
+       0.981,
+       1.057
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/1-a.mp3",
+     "sec": 1.582971,
+     "text": "Réponse : Mali.",
+     "words": [
+      [
+       "Réponse",
+       0.13,
+       0.603
+      ],
+      [
+       ":",
+       0.867,
+       1.131
+      ],
+      [
+       "Mali.",
+       1.191,
+       1.584
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S__NT_-L_C__"
+   },
+   "answer": "Sainte-Lucie",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/2-a.mp3",
+     "sec": 1.129955,
+     "text": "Sainte-Lucie !",
+     "words": [
+      [
+       "Sainte-Lucie",
+       0.195,
+       0.755
+      ],
+      [
+       "!",
+       0.792,
+       0.83
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S__CH_LL_S"
+   },
+   "answer": "Seychelles",
+   "fact": "Les Seychelles abritent le coco de mer, qui a la plus grosse graine du monde.",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/3-a.mp3",
+     "sec": 1.382245,
+     "text": "Eh oui, Seychelles !",
+     "words": [
+      [
+       "Eh",
+       0.146,
+       0.171
+      ],
+      [
+       "oui,",
+       0.265,
+       0.624
+      ],
+      [
+       "Seychelles",
+       0.718,
+       1.303
+      ],
+      [
+       "!",
+       1.341,
+       1.379
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/3-f.mp3",
+     "sec": 5.669932,
+     "text": "Et pour la culture : Les Seychelles abritent le coco de mer, qui a la plus grosse graine du monde.",
+     "words": [
+      [
+       "Et",
+       0.067,
+       0.075
+      ],
+      [
+       "pour",
+       0.106,
+       0.226
+      ],
+      [
+       "la",
+       0.252,
+       0.302
+      ],
+      [
+       "culture",
+       0.377,
+       0.906
+      ],
+      [
+       ":",
+       1.094,
+       1.283
+      ],
+      [
+       "Les",
+       1.302,
+       1.358
+      ],
+      [
+       "Seychelles",
+       1.434,
+       1.962
+      ],
+      [
+       "abritent",
+       2.038,
+       2.415
+      ],
+      [
+       "le",
+       2.441,
+       2.491
+      ],
+      [
+       "coco",
+       2.581,
+       2.943
+      ],
+      [
+       "de",
+       2.993,
+       3.094
+      ],
+      [
+       "mer,",
+       3.189,
+       3.547
+      ],
+      [
+       "qui",
+       3.642,
+       3.925
+      ],
+      [
+       "a",
+       3.962,
+       4
+      ],
+      [
+       "la",
+       4.05,
+       4.151
+      ],
+      [
+       "plus",
+       4.181,
+       4.302
+      ],
+      [
+       "grosse",
+       4.356,
+       4.679
+      ],
+      [
+       "graine",
+       4.729,
+       4.981
+      ],
+      [
+       "du",
+       5.031,
+       5.132
+      ],
+      [
+       "monde.",
+       5.195,
+       5.66
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "V__T N_M"
+   },
+   "answer": "Viêt Nam",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/4-a.mp3",
+     "sec": 1.82771,
+     "text": "Eh oui, Viêt Nam !",
+     "words": [
+      [
+       "Eh",
+       0.133,
+       0.164
+      ],
+      [
+       "oui,",
+       0.258,
+       0.767
+      ],
+      [
+       "Viêt",
+       0.868,
+       1.22
+      ],
+      [
+       "Nam",
+       1.333,
+       1.673
+      ],
+      [
+       "!",
+       1.748,
+       1.824
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "CH_PR_"
+   },
+   "answer": "Chypre",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/5-a.mp3",
+     "sec": 0.923787,
+     "text": "Chypre !",
+     "words": [
+      [
+       "Chypre",
+       0.146,
+       0.473
+      ],
+      [
+       "!",
+       0.851,
+       0.926
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "D_N_M_RK"
+   },
+   "answer": "Danemark",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/6-a.mp3",
+     "sec": 0.981723,
+     "text": "Danemark !",
+     "words": [
+      [
+       "Danemark",
+       0.176,
+       0.657
+      ],
+      [
+       "!",
+       0.883,
+       1.11
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "B_N_N"
+   },
+   "answer": "Bénin",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/7-a.mp3",
+     "sec": 0.719252,
+     "text": "C'est Bénin.",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "Bénin.",
+       0.264,
+       1.208
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M_LD_V_S"
+   },
+   "answer": "Maldives",
+   "fact": "Le point culminant naturel des Maldives est à moins de trois mètres au-dessus de la mer.",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/8-a.mp3",
+     "sec": 2.195737,
+     "text": "Bravo si tu as dit Maldives.",
+     "words": [
+      [
+       "Bravo",
+       0.493,
+       0.604
+      ],
+      [
+       "si",
+       0.654,
+       0.755
+      ],
+      [
+       "tu",
+       0.805,
+       0.906
+      ],
+      [
+       "as",
+       0.956,
+       1.057
+      ],
+      [
+       "dit",
+       1.113,
+       1.283
+      ],
+      [
+       "Maldives.",
+       1.396,
+       2.189
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/8-f.mp3",
+     "sec": 5.891293,
+     "text": "Petit bonus : Le point culminant naturel des Maldives est à moins de trois mètres au-dessus de la mer.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.302,
+       0.679
+      ],
+      [
+       ":",
+       0.83,
+       0.981
+      ],
+      [
+       "Le",
+       1.007,
+       1.057
+      ],
+      [
+       "point",
+       1.107,
+       1.358
+      ],
+      [
+       "culminant",
+       1.434,
+       1.962
+      ],
+      [
+       "naturel",
+       2.016,
+       2.491
+      ],
+      [
+       "des",
+       2.509,
+       2.566
+      ],
+      [
+       "Maldives",
+       2.623,
+       3.094
+      ],
+      [
+       "est",
+       3.226,
+       3.623
+      ],
+      [
+       "à",
+       3.698,
+       3.774
+      ],
+      [
+       "moins",
+       3.811,
+       4
+      ],
+      [
+       "de",
+       4.025,
+       4.075
+      ],
+      [
+       "trois",
+       4.125,
+       4.377
+      ],
+      [
+       "mètres",
+       4.453,
+       4.83
+      ],
+      [
+       "au-dessus",
+       4.88,
+       5.283
+      ],
+      [
+       "de",
+       5.308,
+       5.358
+      ],
+      [
+       "la",
+       5.408,
+       5.509
+      ],
+      [
+       "mer.",
+       5.585,
+       5.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S__RR_ L__N_"
+   },
+   "answer": "Sierra Leone",
+   "voice": {
+    "q": {
+     "src": "tts-cache/04f41301031808fb.mp3",
+     "sec": 2.341905,
+     "text": "Question 10. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.248,
+       0.302
+      ],
+      [
+       "10.",
+       0.453,
+       0.755
+      ],
+      [
+       "Ta",
+       0.931,
+       1.283
+      ],
+      [
+       "série",
+       1.346,
+       1.66
+      ],
+      [
+       "tient",
+       1.736,
+       1.962
+      ],
+      [
+       "toujours",
+       1.996,
+       2.264
+      ],
+      [
+       "?",
+       2.302,
+       2.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/9-a.mp3",
+     "sec": 1.404717,
+     "text": "Sierra Leone !",
+     "words": [
+      [
+       "Sierra",
+       0.1,
+       0.358
+      ],
+      [
+       "Leone",
+       0.434,
+       0.811
+      ],
+      [
+       "!",
+       0.849,
+       0.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "N_P_L"
+   },
+   "answer": "Népal",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/10-a.mp3",
+     "sec": 1.592585,
+     "text": "Eh oui, Népal !",
+     "words": [
+      [
+       "Eh",
+       0.06,
+       0.072
+      ],
+      [
+       "oui,",
+       0.167,
+       0.752
+      ],
+      [
+       "Népal",
+       0.827,
+       1.355
+      ],
+      [
+       "!",
+       1.469,
+       1.582
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S__SS_"
+   },
+   "answer": "Suisse",
+   "fact": "La Suisse compte quatre langues nationales, dont le romanche.",
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5bf2b30ea4f3884.mp3",
+     "sec": 1.014104,
+     "text": "Hop, le suivant !",
+     "words": [
+      [
+       "Hop,",
+       0.143,
+       0.328
+      ],
+      [
+       "le",
+       0.378,
+       0.479
+      ],
+      [
+       "suivant",
+       0.524,
+       0.856
+      ],
+      [
+       "!",
+       1.121,
+       1.385
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/11-a.mp3",
+     "sec": 1.955578,
+     "text": "Réponse : Suisse.",
+     "words": [
+      [
+       "Réponse",
+       0.13,
+       0.52
+      ],
+      [
+       ":",
+       0.859,
+       1.199
+      ],
+      [
+       "Suisse.",
+       1.237,
+       1.954
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/11-f.mp3",
+     "sec": 4.767755,
+     "text": "Au passage, La Suisse compte quatre langues nationales, dont le romanche.",
+     "words": [
+      [
+       "Au",
+       0.067,
+       0.075
+      ],
+      [
+       "passage,",
+       0.142,
+       0.755
+      ],
+      [
+       "La",
+       0.805,
+       0.906
+      ],
+      [
+       "Suisse",
+       0.981,
+       1.283
+      ],
+      [
+       "compte",
+       1.326,
+       1.585
+      ],
+      [
+       "quatre",
+       1.639,
+       1.962
+      ],
+      [
+       "langues",
+       2.008,
+       2.264
+      ],
+      [
+       "nationales,",
+       2.329,
+       3.245
+      ],
+      [
+       "dont",
+       3.291,
+       3.472
+      ],
+      [
+       "le",
+       3.597,
+       3.849
+      ],
+      [
+       "romanche.",
+       3.943,
+       4.755
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_R_B__ S___D_T_"
+   },
+   "answer": "Arabie saoudite",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3f3615a3e7c5b1ad.mp3",
+     "sec": 0.699206,
+     "text": "On continue.",
+     "words": [
+      [
+       "On",
+       0.026,
+       0.036
+      ],
+      [
+       "continue.",
+       0.086,
+       1.093
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/12-a.mp3",
+     "sec": 1.425964,
+     "text": "Arabie saoudite !",
+     "words": [
+      [
+       "Arabie",
+       0.227,
+       0.363
+      ],
+      [
+       "saoudite",
+       0.439,
+       0.967
+      ],
+      [
+       "!",
+       1.156,
+       1.344
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "PH_L_PP_N_S"
+   },
+   "answer": "Philippines",
+   "voice": {
+    "q": {
+     "src": "tts-cache/651ff52a4dfd5200.mp3",
+     "sec": 0.881882,
+     "text": "Regarde bien.",
+     "words": [
+      [
+       "Regarde",
+       0.198,
+       0.453
+      ],
+      [
+       "bien.",
+       0.498,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/13-a.mp3",
+     "sec": 1.124331,
+     "text": "C'est Philippines.",
+     "words": [
+      [
+       "C'est",
+       0.17,
+       0.226
+      ],
+      [
+       "Philippines.",
+       0.276,
+       1.283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M_D_G_SC_R"
+   },
+   "answer": "Madagascar",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3f3615a3e7c5b1ad.mp3",
+     "sec": 0.699206,
+     "text": "On continue.",
+     "words": [
+      [
+       "On",
+       0.026,
+       0.036
+      ],
+      [
+       "continue.",
+       0.086,
+       1.093
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/14-a.mp3",
+     "sec": 1.941315,
+     "text": "Réponse : Madagascar.",
+     "words": [
+      [
+       "Réponse",
+       0.107,
+       0.648
+      ],
+      [
+       ":",
+       0.874,
+       1.1
+      ],
+      [
+       "Madagascar.",
+       1.169,
+       1.931
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S_R_N_M_"
+   },
+   "answer": "Suriname",
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/15-a.mp3",
+     "sec": 1.139297,
+     "text": "C'est Suriname.",
+     "words": [
+      [
+       "C'est",
+       0.06,
+       0.219
+      ],
+      [
+       "Suriname.",
+       0.275,
+       1.426
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "TCH_D"
+   },
+   "answer": "Tchad",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/16-a.mp3",
+     "sec": 1.938889,
+     "text": "Bravo si tu as dit Tchad.",
+     "words": [
+      [
+       "Bravo",
+       0.29,
+       0.353
+      ],
+      [
+       "si",
+       0.428,
+       0.579
+      ],
+      [
+       "tu",
+       0.605,
+       0.655
+      ],
+      [
+       "as",
+       0.705,
+       0.806
+      ],
+      [
+       "dit",
+       0.843,
+       0.957
+      ],
+      [
+       "Tchad.",
+       1.145,
+       1.938
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_SP_GN_"
+   },
+   "answer": "Espagne",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/17-a.mp3",
+     "sec": 1.293084,
+     "text": "C'est Espagne.",
+     "words": [
+      [
+       "C'est",
+       0.156,
+       0.201
+      ],
+      [
+       "Espagne.",
+       0.333,
+       1.711
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_T_TS-_N_S"
+   },
+   "answer": "États-Unis",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/18-a.mp3",
+     "sec": 1.45898,
+     "text": "C'est États-Unis.",
+     "words": [
+      [
+       "C'est",
+       0.107,
+       0.343
+      ],
+      [
+       "États-Unis.",
+       0.531,
+       1.852
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "D_M_N_Q__"
+   },
+   "answer": "Dominique",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a19b0e752a8341bf.mp3",
+     "sec": 2.122132,
+     "text": "Question 20. Ta série tient toujours ?",
+     "words": [
+      [
+       "Question",
+       0.238,
+       0.305
+      ],
+      [
+       "20.",
+       0.456,
+       0.682
+      ],
+      [
+       "Ta",
+       0.808,
+       1.06
+      ],
+      [
+       "série",
+       1.123,
+       1.437
+      ],
+      [
+       "tient",
+       1.475,
+       1.663
+      ],
+      [
+       "toujours",
+       1.697,
+       1.965
+      ],
+      [
+       "?",
+       2.041,
+       2.116
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/19-a.mp3",
+     "sec": 1.704649,
+     "text": "Eh oui, Dominique !",
+     "words": [
+      [
+       "Eh",
+       0.142,
+       0.172
+      ],
+      [
+       "oui,",
+       0.266,
+       0.625
+      ],
+      [
+       "Dominique",
+       0.688,
+       1.379
+      ],
+      [
+       "!",
+       1.455,
+       1.53
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M_X_Q__"
+   },
+   "answer": "Mexique",
+   "voice": {
+    "q": {
+     "src": "tts-cache/9f07014517cde8c7.mp3",
+     "sec": 1.197755,
+     "text": "Réfléchis bien.",
+     "words": [
+      [
+       "Réfléchis",
+       0.177,
+       0.592
+      ],
+      [
+       "bien.",
+       0.652,
+       1.196
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/20-a.mp3",
+     "sec": 1.636145,
+     "text": "Eh oui, Mexique !",
+     "words": [
+      [
+       "Eh",
+       0.048,
+       0.199
+      ],
+      [
+       "oui,",
+       0.255,
+       0.727
+      ],
+      [
+       "Mexique",
+       0.821,
+       1.331
+      ],
+      [
+       "!",
+       1.595,
+       1.859
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "BR_S_L"
+   },
+   "answer": "Brésil",
+   "fact": "Le Brésil doit son nom au bois-brésil, un arbre dont on tirait une teinture rouge.",
+   "voice": {
+    "q": {
+     "src": "tts-cache/ec9062ffcd7d64d5.mp3",
+     "sec": 1.285329,
+     "text": "Concentre-toi.",
+     "words": [
+      [
+       "Concentre-toi.",
+       0.542,
+       1.278
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/21-a.mp3",
+     "sec": 1.833061,
+     "text": "Eh oui, Brésil !",
+     "words": [
+      [
+       "Eh",
+       0.264,
+       0.314
+      ],
+      [
+       "oui,",
+       0.39,
+       0.918
+      ],
+      [
+       "Brésil",
+       0.993,
+       1.673
+      ],
+      [
+       "!",
+       1.748,
+       1.824
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/21-f.mp3",
+     "sec": 6.226054,
+     "text": "Et pour la culture : Le Brésil doit son nom au bois-brésil, un arbre dont on tirait une teinture rouge.",
+     "words": [
+      [
+       "Et",
+       0.016,
+       0.025
+      ],
+      [
+       "pour",
+       0.055,
+       0.176
+      ],
+      [
+       "la",
+       0.226,
+       0.327
+      ],
+      [
+       "culture",
+       0.383,
+       0.78
+      ],
+      [
+       ":",
+       1.044,
+       1.308
+      ],
+      [
+       "Le",
+       1.333,
+       1.383
+      ],
+      [
+       "Brésil",
+       1.459,
+       1.836
+      ],
+      [
+       "doit",
+       1.897,
+       2.138
+      ],
+      [
+       "son",
+       2.176,
+       2.289
+      ],
+      [
+       "nom",
+       2.346,
+       2.515
+      ],
+      [
+       "au",
+       2.616,
+       2.817
+      ],
+      [
+       "bois-brésil,",
+       2.878,
+       4.025
+      ],
+      [
+       "un",
+       4.075,
+       4.176
+      ],
+      [
+       "arbre",
+       4.251,
+       4.553
+      ],
+      [
+       "dont",
+       4.598,
+       4.78
+      ],
+      [
+       "on",
+       4.805,
+       4.855
+      ],
+      [
+       "tirait",
+       4.912,
+       5.157
+      ],
+      [
+       "une",
+       5.195,
+       5.308
+      ],
+      [
+       "teinture",
+       5.333,
+       5.685
+      ],
+      [
+       "rouge.",
+       5.761,
+       6.214
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "J_M__Q__"
+   },
+   "answer": "Jamaïque",
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5eb8e0dcc2c2a6d.mp3",
+     "sec": 1.185351,
+     "text": "Ça te dit quelque chose ?",
+     "words": [
+      [
+       "Ça",
+       0.043,
+       0.126
+      ],
+      [
+       "te",
+       0.176,
+       0.276
+      ],
+      [
+       "dit",
+       0.333,
+       0.503
+      ],
+      [
+       "quelque",
+       0.531,
+       0.729
+      ],
+      [
+       "chose",
+       0.779,
+       1.031
+      ],
+      [
+       "?",
+       1.107,
+       1.182
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/22-a.mp3",
+     "sec": 1.418299,
+     "text": "Jamaïque !",
+     "words": [
+      [
+       "Jamaïque",
+       0.135,
+       0.814
+      ],
+      [
+       "!",
+       1.116,
+       1.418
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M_NT_N_GR_"
+   },
+   "answer": "Monténégro",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a7d3a45a2475439.mp3",
+     "sec": 0.967596,
+     "text": "Et maintenant ?",
+     "words": [
+      [
+       "Et",
+       0.056,
+       0.066
+      ],
+      [
+       "maintenant",
+       0.1,
+       0.444
+      ],
+      [
+       "?",
+       0.708,
+       0.972
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/23-a.mp3",
+     "sec": 1.750023,
+     "text": "Eh oui, Monténégro !",
+     "words": [
+      [
+       "Eh",
+       0.266,
+       0.316
+      ],
+      [
+       "oui,",
+       0.392,
+       0.845
+      ],
+      [
+       "Monténégro",
+       0.905,
+       1.599
+      ],
+      [
+       "!",
+       1.675,
+       1.75
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "C_R__ D_ S_D"
+   },
+   "answer": "Corée du Sud",
+   "voice": {
+    "q": {
+     "src": "tts-cache/b05534a2c6dd071f.mp3",
+     "sec": 1.281769,
+     "text": "Facile, non ?",
+     "words": [
+      [
+       "Facile,",
+       0.198,
+       0.528
+      ],
+      [
+       "non",
+       0.547,
+       0.604
+      ],
+      [
+       "?",
+       0.679,
+       0.755
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/24-a.mp3",
+     "sec": 1.856599,
+     "text": "Eh oui, Corée du Sud !",
+     "words": [
+      [
+       "Eh",
+       0.026,
+       0.127
+      ],
+      [
+       "oui,",
+       0.183,
+       0.504
+      ],
+      [
+       "Corée",
+       0.561,
+       0.806
+      ],
+      [
+       "du",
+       0.856,
+       0.957
+      ],
+      [
+       "Sud",
+       1.051,
+       1.334
+      ],
+      [
+       "!",
+       1.41,
+       1.485
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "BH__T_N"
+   },
+   "answer": "Bhoutan",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/25-a.mp3",
+     "sec": 1.620658,
+     "text": "Réponse : Bhoutan.",
+     "words": [
+      [
+       "Réponse",
+       0.144,
+       0.552
+      ],
+      [
+       ":",
+       0.816,
+       1.08
+      ],
+      [
+       "Bhoutan.",
+       1.105,
+       1.608
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "B_TSW_N_"
+   },
+   "answer": "Botswana",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3da12bbc6536d993.mp3",
+     "sec": 1.445601,
+     "text": "Je parie que tu sèches.",
+     "words": [
+      [
+       "Je",
+       0.201,
+       0.226
+      ],
+      [
+       "parie",
+       0.302,
+       0.604
+      ],
+      [
+       "que",
+       0.623,
+       0.679
+      ],
+      [
+       "tu",
+       0.729,
+       0.83
+      ],
+      [
+       "sèches.",
+       0.906,
+       1.434
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/26-a.mp3",
+     "sec": 1.810998,
+     "text": "Réponse : Botswana.",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.528
+      ],
+      [
+       ":",
+       0.83,
+       1.132
+      ],
+      [
+       "Botswana.",
+       1.189,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_M_N"
+   },
+   "answer": "Oman",
+   "voice": {
+    "q": {
+     "src": "tts-cache/d0332425686cefde.mp3",
+     "sec": 1.128934,
+     "text": "À toi.",
+     "words": [
+      [
+       "À",
+       0,
+       0.006
+      ],
+      [
+       "toi.",
+       0.1,
+       1.138
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/27-a.mp3",
+     "sec": 1.021338,
+     "text": "C'est Oman.",
+     "words": [
+      [
+       "C'est",
+       0.078,
+       0.191
+      ],
+      [
+       "Oman.",
+       0.312,
+       1.021
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "C_T_ D'_V__R_"
+   },
+   "answer": "Côte d'Ivoire",
+   "voice": {
+    "q": {
+     "src": "tts-cache/353e32743d4b4fc4.mp3",
+     "sec": 2.581247,
+     "text": "Attention, celui-là piège tout le monde.",
+     "words": [
+      [
+       "Attention,",
+       0.426,
+       0.981
+      ],
+      [
+       "celui-là",
+       1.031,
+       1.434
+      ],
+      [
+       "piège",
+       1.528,
+       1.887
+      ],
+      [
+       "tout",
+       1.917,
+       2.038
+      ],
+      [
+       "le",
+       2.063,
+       2.113
+      ],
+      [
+       "monde.",
+       2.163,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/28-a.mp3",
+     "sec": 1.803583,
+     "text": "Bravo si tu as dit Côte d'Ivoire.",
+     "words": [
+      [
+       "Bravo",
+       0.301,
+       0.364
+      ],
+      [
+       "si",
+       0.44,
+       0.591
+      ],
+      [
+       "tu",
+       0.641,
+       0.742
+      ],
+      [
+       "as",
+       0.767,
+       0.817
+      ],
+      [
+       "dit",
+       0.855,
+       0.968
+      ],
+      [
+       "Côte",
+       1.044,
+       1.195
+      ],
+      [
+       "d'Ivoire.",
+       1.232,
+       1.798
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_RG_NT_N_"
+   },
+   "answer": "Argentine",
+   "voice": {
+    "q": {
+     "src": "tts-cache/67c29de6990aba8e.mp3",
+     "sec": 2.344921,
+     "text": "On passe la question 30. Compte bien tes points.",
+     "words": [
+      [
+       "On",
+       0.056,
+       0.066
+      ],
+      [
+       "passe",
+       0.104,
+       0.293
+      ],
+      [
+       "la",
+       0.318,
+       0.368
+      ],
+      [
+       "question",
+       0.41,
+       0.745
+      ],
+      [
+       "30.",
+       0.821,
+       1.311
+      ],
+      [
+       "Compte",
+       1.359,
+       1.651
+      ],
+      [
+       "bien",
+       1.696,
+       1.877
+      ],
+      [
+       "tes",
+       1.915,
+       2.028
+      ],
+      [
+       "points.",
+       2.06,
+       2.33
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/29-a.mp3",
+     "sec": 1.431678,
+     "text": "Eh oui, Argentine !",
+     "words": [
+      [
+       "Eh",
+       0.09,
+       0.14
+      ],
+      [
+       "oui,",
+       0.197,
+       0.442
+      ],
+      [
+       "Argentine",
+       0.532,
+       1.347
+      ],
+      [
+       "!",
+       1.385,
+       1.423
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S_M_L__"
+   },
+   "answer": "Somalie",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3efc1bb55dc3456e.mp3",
+     "sec": 1.202834,
+     "text": "Peu de gens l'ont.",
+     "words": [
+      [
+       "Peu",
+       0.065,
+       0.151
+      ],
+      [
+       "de",
+       0.201,
+       0.302
+      ],
+      [
+       "gens",
+       0.347,
+       0.528
+      ],
+      [
+       "l'ont.",
+       0.566,
+       1.208
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/30-a.mp3",
+     "sec": 1.75576,
+     "text": "Réponse : Somalie.",
+     "words": [
+      [
+       "Réponse",
+       0.139,
+       0.604
+      ],
+      [
+       ":",
+       0.83,
+       1.056
+      ],
+      [
+       "Somalie.",
+       1.094,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M_LT_"
+   },
+   "answer": "Malte",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/31-a.mp3",
+     "sec": 1.96898,
+     "text": "Bravo si tu as dit Malte.",
+     "words": [
+      [
+       "Bravo",
+       0.314,
+       0.377
+      ],
+      [
+       "si",
+       0.453,
+       0.604
+      ],
+      [
+       "tu",
+       0.654,
+       0.755
+      ],
+      [
+       "as",
+       0.78,
+       0.83
+      ],
+      [
+       "dit",
+       0.868,
+       0.981
+      ],
+      [
+       "Malte.",
+       1.057,
+       1.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_KR__N_"
+   },
+   "answer": "Ukraine",
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/32-a.mp3",
+     "sec": 1.884444,
+     "text": "Eh oui, Ukraine !",
+     "words": [
+      [
+       "Eh",
+       0.131,
+       0.143
+      ],
+      [
+       "oui,",
+       0.2,
+       0.596
+      ],
+      [
+       "Ukraine",
+       0.681,
+       1.275
+      ],
+      [
+       "!",
+       1.577,
+       1.879
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "L_S_TH_"
+   },
+   "answer": "Lesotho",
+   "voice": {
+    "q": {
+     "src": "tts-cache/903359a06dc52503.mp3",
+     "sec": 2.198662,
+     "text": "Prends ton temps, enfin, pas trop.",
+     "words": [
+      [
+       "Prends",
+       0.064,
+       0.151
+      ],
+      [
+       "ton",
+       0.208,
+       0.377
+      ],
+      [
+       "temps,",
+       0.453,
+       1.057
+      ],
+      [
+       "enfin,",
+       1.107,
+       1.509
+      ],
+      [
+       "pas",
+       1.566,
+       1.736
+      ],
+      [
+       "trop.",
+       1.796,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/33-a.mp3",
+     "sec": 1.944422,
+     "text": "Bravo si tu as dit Lesotho.",
+     "words": [
+      [
+       "Bravo",
+       0.329,
+       0.423
+      ],
+      [
+       "si",
+       0.499,
+       0.65
+      ],
+      [
+       "tu",
+       0.7,
+       0.801
+      ],
+      [
+       "as",
+       0.851,
+       0.951
+      ],
+      [
+       "dit",
+       0.989,
+       1.102
+      ],
+      [
+       "Lesotho.",
+       1.216,
+       1.933
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "T_NZ_N__"
+   },
+   "answer": "Tanzanie",
+   "fact": "La Tanzanie abrite le Kilimandjaro, le plus haut sommet d'Afrique.",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7c4d3be41931bc81.mp3",
+     "sec": 2.040408,
+     "text": "Celui-là, il est vicieux.",
+     "words": [
+      [
+       "Celui-là,",
+       0.257,
+       1.057
+      ],
+      [
+       "il",
+       1.107,
+       1.208
+      ],
+      [
+       "est",
+       1.264,
+       1.434
+      ],
+      [
+       "vicieux.",
+       1.491,
+       2.038
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/34-a.mp3",
+     "sec": 1.23483,
+     "text": "Eh oui, Tanzanie !",
+     "words": [
+      [
+       "Eh",
+       0.07,
+       0.171
+      ],
+      [
+       "oui,",
+       0.227,
+       0.548
+      ],
+      [
+       "Tanzanie",
+       0.624,
+       1.152
+      ],
+      [
+       "!",
+       1.19,
+       1.227
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/34-f.mp3",
+     "sec": 5.515964,
+     "text": "Tu savais ? La Tanzanie abrite le Kilimandjaro, le plus haut sommet d'Afrique.",
+     "words": [
+      [
+       "Tu",
+       0.067,
+       0.075
+      ],
+      [
+       "savais",
+       0.132,
+       0.377
+      ],
+      [
+       "?",
+       0.642,
+       0.906
+      ],
+      [
+       "La",
+       0.956,
+       1.057
+      ],
+      [
+       "Tanzanie",
+       1.117,
+       1.585
+      ],
+      [
+       "abrite",
+       1.66,
+       2.113
+      ],
+      [
+       "le",
+       2.163,
+       2.264
+      ],
+      [
+       "Kilimandjaro,",
+       2.321,
+       3.623
+      ],
+      [
+       "le",
+       3.698,
+       3.849
+      ],
+      [
+       "plus",
+       3.879,
+       4
+      ],
+      [
+       "haut",
+       4.075,
+       4.377
+      ],
+      [
+       "sommet",
+       4.434,
+       4.755
+      ],
+      [
+       "d'Afrique.",
+       4.792,
+       5.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S__NT-K_TTS-_T-N_V_S"
+   },
+   "answer": "Saint-Kitts-et-Nevis",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2218ef1cbaa7bf3e.mp3",
+     "sec": 0.839048,
+     "text": "Pas de panique.",
+     "words": [
+      [
+       "Pas",
+       0.031,
+       0.043
+      ],
+      [
+       "de",
+       0.093,
+       0.194
+      ],
+      [
+       "panique.",
+       0.231,
+       0.646
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/35-a.mp3",
+     "sec": 2.334354,
+     "text": "Réponse : Saint-Kitts-et-Nevis.",
+     "words": [
+      [
+       "Réponse",
+       0.18,
+       0.508
+      ],
+      [
+       ":",
+       0.696,
+       0.885
+      ],
+      [
+       "Saint-Kitts-et-Nevis.",
+       0.91,
+       2.319
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "M__R_T_N__"
+   },
+   "answer": "Mauritanie",
+   "voice": {
+    "q": {
+     "src": "tts-cache/651ff52a4dfd5200.mp3",
+     "sec": 0.881882,
+     "text": "Regarde bien.",
+     "words": [
+      [
+       "Regarde",
+       0.198,
+       0.453
+      ],
+      [
+       "bien.",
+       0.498,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/36-a.mp3",
+     "sec": 2.124943,
+     "text": "Bravo si tu as dit Mauritanie.",
+     "words": [
+      [
+       "Bravo",
+       0.375,
+       0.453
+      ],
+      [
+       "si",
+       0.528,
+       0.679
+      ],
+      [
+       "tu",
+       0.729,
+       0.83
+      ],
+      [
+       "as",
+       0.88,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "Mauritanie.",
+       1.223,
+       2.113
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "S__D_N"
+   },
+   "answer": "Soudan",
+   "voice": {
+    "q": {
+     "src": "tts-cache/fc89f54212cb6e88.mp3",
+     "sec": 1.655079,
+     "text": "Quel est ce pays sans voyelles ?",
+     "words": [
+      [
+       "Quel",
+       0,
+       0.143
+      ],
+      [
+       "est",
+       0.18,
+       0.294
+      ],
+      [
+       "ce",
+       0.319,
+       0.369
+      ],
+      [
+       "pays",
+       0.445,
+       0.747
+      ],
+      [
+       "sans",
+       0.807,
+       1.048
+      ],
+      [
+       "voyelles",
+       1.105,
+       1.501
+      ],
+      [
+       "?",
+       1.577,
+       1.652
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/37-a.mp3",
+     "sec": 0.833175,
+     "text": "C'est Soudan.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.151
+      ],
+      [
+       "Soudan.",
+       0.264,
+       0.83
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "T_V_L_"
+   },
+   "answer": "Tuvalu",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6477915e063378b9.mp3",
+     "sec": 1.274218,
+     "text": "Respect si tu l'as.",
+     "words": [
+      [
+       "Respect",
+       0.482,
+       0.597
+      ],
+      [
+       "si",
+       0.647,
+       0.748
+      ],
+      [
+       "tu",
+       0.798,
+       0.899
+      ],
+      [
+       "l'as.",
+       0.936,
+       1.578
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/38-a.mp3",
+     "sec": 1.894943,
+     "text": "Bravo si tu as dit Tuvalu.",
+     "words": [
+      [
+       "Bravo",
+       0.441,
+       0.528
+      ],
+      [
+       "si",
+       0.604,
+       0.755
+      ],
+      [
+       "tu",
+       0.78,
+       0.83
+      ],
+      [
+       "as",
+       0.88,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "Tuvalu.",
+       1.233,
+       1.887
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "FR_NC_"
+   },
+   "answer": "France",
+   "fact": "La France compte plus de fuseaux horaires que n'importe quel autre pays, grâce à l'outre-mer.",
+   "voice": {
+    "q": {
+     "src": "tts-cache/44035e66f9ae67d6.mp3",
+     "sec": 2.186463,
+     "text": "Déjà la question 40 ! Tu tiens le rythme ?",
+     "words": [
+      [
+       "Déjà",
+       0.201,
+       0.377
+      ],
+      [
+       "la",
+       0.403,
+       0.453
+      ],
+      [
+       "question",
+       0.494,
+       0.83
+      ],
+      [
+       "40",
+       0.906,
+       1.208
+      ],
+      [
+       "!",
+       1.245,
+       1.283
+      ],
+      [
+       "Tu",
+       1.384,
+       1.585
+      ],
+      [
+       "tiens",
+       1.61,
+       1.736
+      ],
+      [
+       "le",
+       1.761,
+       1.811
+      ],
+      [
+       "rythme",
+       1.861,
+       2.113
+      ],
+      [
+       "?",
+       2.151,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/39-a.mp3",
+     "sec": 1.63839,
+     "text": "Bravo si tu as dit France.",
+     "words": [
+      [
+       "Bravo",
+       0.313,
+       0.376
+      ],
+      [
+       "si",
+       0.451,
+       0.602
+      ],
+      [
+       "tu",
+       0.652,
+       0.753
+      ],
+      [
+       "as",
+       0.779,
+       0.829
+      ],
+      [
+       "dit",
+       0.866,
+       0.98
+      ],
+      [
+       "France.",
+       1.033,
+       1.659
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/39-f.mp3",
+     "sec": 6.181361,
+     "text": "Petit bonus : La France compte plus de fuseaux horaires que n'importe quel autre pays, grâce à l'outre-mer.",
+     "words": [
+      [
+       "Petit",
+       0.116,
+       0.137
+      ],
+      [
+       "bonus",
+       0.2,
+       0.514
+      ],
+      [
+       ":",
+       0.703,
+       0.892
+      ],
+      [
+       "La",
+       0.942,
+       1.043
+      ],
+      [
+       "France",
+       1.108,
+       1.495
+      ],
+      [
+       "compte",
+       1.56,
+       1.948
+      ],
+      [
+       "plus",
+       2.009,
+       2.25
+      ],
+      [
+       "de",
+       2.276,
+       2.326
+      ],
+      [
+       "fuseaux",
+       2.401,
+       2.778
+      ],
+      [
+       "horaires",
+       2.816,
+       3.458
+      ],
+      [
+       "que",
+       3.495,
+       3.609
+      ],
+      [
+       "n'importe",
+       3.684,
+       4.137
+      ],
+      [
+       "quel",
+       4.167,
+       4.288
+      ],
+      [
+       "autre",
+       4.326,
+       4.514
+      ],
+      [
+       "pays,",
+       4.575,
+       5.193
+      ],
+      [
+       "grâce",
+       5.243,
+       5.495
+      ],
+      [
+       "à",
+       5.514,
+       5.533
+      ],
+      [
+       "l'outre-mer.",
+       5.552,
+       6.175
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "_RL_ND_"
+   },
+   "answer": "Irlande",
+   "voice": {
+    "q": {
+     "src": "tts-cache/4ac4a554bb3a963a.mp3",
+     "sec": 1.45415,
+     "text": "Dernière question !",
+     "words": [
+      [
+       "Dernière",
+       0.054,
+       0.318
+      ],
+      [
+       "question",
+       0.36,
+       0.696
+      ],
+      [
+       "!",
+       1.073,
+       1.45
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/40-a.mp3",
+     "sec": 1.854512,
+     "text": "Réponse : Irlande.",
+     "words": [
+      [
+       "Réponse",
+       0.154,
+       0.562
+      ],
+      [
+       ":",
+       0.826,
+       1.09
+      ],
+      [
+       "Irlande.",
+       1.165,
+       1.845
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "La Bolivie n'a qu'une seule capitale.",
+   "answer": false,
+   "fact": "La Paz accueille le gouvernement, et Sucre est la capitale constitutionnelle.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i0-q.mp3",
+     "sec": 4.896599,
+     "text": "Petite pause ! Vrai ou faux : La Bolivie n'a qu'une seule capitale.",
+     "words": [
+      [
+       "Petite",
+       0.176,
+       0.215
+      ],
+      [
+       "pause",
+       0.302,
+       0.743
+      ],
+      [
+       "!",
+       1.007,
+       1.271
+      ],
+      [
+       "Vrai",
+       1.309,
+       1.573
+      ],
+      [
+       "ou",
+       1.699,
+       1.95
+      ],
+      [
+       "faux",
+       2.011,
+       2.252
+      ],
+      [
+       ":",
+       2.441,
+       2.63
+      ],
+      [
+       "La",
+       2.68,
+       2.781
+      ],
+      [
+       "Bolivie",
+       2.856,
+       3.309
+      ],
+      [
+       "n'a",
+       3.422,
+       3.611
+      ],
+      [
+       "qu'une",
+       3.686,
+       3.913
+      ],
+      [
+       "seule",
+       3.95,
+       4.139
+      ],
+      [
+       "capitale.",
+       4.189,
+       4.894
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i0-a.mp3",
+     "sec": 0.918776,
+     "text": "Faux !",
+     "words": [
+      [
+       "Faux",
+       0.188,
+       0.528
+      ],
+      [
+       "!",
+       0.83,
+       0.905
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i0-f.mp3",
+     "sec": 5.803424,
+     "text": "Détail amusant : La Paz accueille le gouvernement, et Sucre est la capitale constitutionnelle.",
+     "words": [
+      [
+       "Détail",
+       0.055,
+       0.364
+      ],
+      [
+       "amusant",
+       0.414,
+       0.742
+      ],
+      [
+       ":",
+       0.968,
+       1.195
+      ],
+      [
+       "La",
+       1.245,
+       1.346
+      ],
+      [
+       "Paz",
+       1.44,
+       1.723
+      ],
+      [
+       "accueille",
+       1.817,
+       2.251
+      ],
+      [
+       "le",
+       2.301,
+       2.402
+      ],
+      [
+       "gouvernement,",
+       2.446,
+       3.308
+      ],
+      [
+       "et",
+       3.333,
+       3.383
+      ],
+      [
+       "Sucre",
+       3.484,
+       3.912
+      ],
+      [
+       "est",
+       3.987,
+       4.213
+      ],
+      [
+       "la",
+       4.239,
+       4.289
+      ],
+      [
+       "capitale",
+       4.352,
+       4.817
+      ],
+      [
+       "constitutionnelle.",
+       4.869,
+       5.798
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel pays est entièrement entouré par l'Italie ?",
+   "choices": [
+    "Monaco",
+    "Andorre",
+    "Saint-Marin"
+   ],
+   "correct": 2,
+   "fact": "Saint-Marin est l'un des plus petits pays d'Europe, avec environ 34 000 habitants.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i1-q.mp3",
+     "sec": 7.020567,
+     "text": "Petit bonus entre deux questions : Quel pays est entièrement entouré par l'Italie : Monaco, Andorre, ou Saint-Marin ?",
+     "words": [
+      [
+       "Petit",
+       0.189,
+       0.226
+      ],
+      [
+       "bonus",
+       0.29,
+       0.604
+      ],
+      [
+       "entre",
+       0.654,
+       0.906
+      ],
+      [
+       "deux",
+       0.951,
+       1.132
+      ],
+      [
+       "questions",
+       1.177,
+       1.585
+      ],
+      [
+       ":",
+       1.849,
+       2.113
+      ],
+      [
+       "Quel",
+       2.139,
+       2.264
+      ],
+      [
+       "pays",
+       2.325,
+       2.566
+      ],
+      [
+       "est",
+       2.623,
+       2.792
+      ],
+      [
+       "entièrement",
+       2.849,
+       3.245
+      ],
+      [
+       "entouré",
+       3.302,
+       3.698
+      ],
+      [
+       "par",
+       3.717,
+       3.774
+      ],
+      [
+       "l'Italie",
+       3.811,
+       4.226
+      ],
+      [
+       ":",
+       4.491,
+       4.755
+      ],
+      [
+       "Monaco,",
+       4.841,
+       5.585
+      ],
+      [
+       "Andorre,",
+       5.642,
+       6.264
+      ],
+      [
+       "ou",
+       6.314,
+       6.415
+      ],
+      [
+       "Saint-Marin",
+       6.453,
+       6.943
+      ],
+      [
+       "?",
+       6.981,
+       7.019
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i1-a.mp3",
+     "sec": 1.124331,
+     "text": "C'est Saint-Marin !",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "Saint-Marin",
+       0.252,
+       0.755
+      ],
+      [
+       "!",
+       0.981,
+       1.208
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i1-f.mp3",
+     "sec": 6.01,
+     "text": "Petit bonus : Saint-Marin est l'un des plus petits pays d'Europe, avec environ 34 000 habitants.",
+     "words": [
+      [
+       "Petit",
+       0.121,
+       0.158
+      ],
+      [
+       "bonus",
+       0.234,
+       0.611
+      ],
+      [
+       ":",
+       0.875,
+       1.14
+      ],
+      [
+       "Saint-Marin",
+       1.165,
+       1.743
+      ],
+      [
+       "est",
+       1.8,
+       1.97
+      ],
+      [
+       "l'un",
+       2.008,
+       2.121
+      ],
+      [
+       "des",
+       2.196,
+       2.423
+      ],
+      [
+       "plus",
+       2.468,
+       2.649
+      ],
+      [
+       "petits",
+       2.692,
+       2.951
+      ],
+      [
+       "pays",
+       2.996,
+       3.177
+      ],
+      [
+       "d'Europe,",
+       3.215,
+       3.781
+      ],
+      [
+       "avec",
+       3.826,
+       4.008
+      ],
+      [
+       "environ",
+       4.055,
+       4.385
+      ],
+      [
+       "34",
+       4.838,
+       5.291
+      ],
+      [
+       "000",
+       5.366,
+       5.442
+      ],
+      [
+       "habitants.",
+       5.479,
+       5.97
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "La Nouvelle-Zélande est dans l'hémisphère Nord.",
+   "answer": false,
+   "fact": "Elle est dans l'hémisphère Sud, et ses saisons sont inversées par rapport à celles de la France.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i2-q.mp3",
+     "sec": 6.29898,
+     "text": "Une question à côté, pour le plaisir : Vrai ou faux : La Nouvelle-Zélande est dans l'hémisphère Nord.",
+     "words": [
+      [
+       "Une",
+       0.078,
+       0.101
+      ],
+      [
+       "question",
+       0.142,
+       0.478
+      ],
+      [
+       "à",
+       0.516,
+       0.554
+      ],
+      [
+       "côté,",
+       0.614,
+       0.931
+      ],
+      [
+       "pour",
+       0.946,
+       1.007
+      ],
+      [
+       "le",
+       1.057,
+       1.158
+      ],
+      [
+       "plaisir",
+       1.214,
+       1.61
+      ],
+      [
+       ":",
+       1.837,
+       2.063
+      ],
+      [
+       "Vrai",
+       2.139,
+       2.441
+      ],
+      [
+       "ou",
+       2.516,
+       2.667
+      ],
+      [
+       "faux",
+       2.727,
+       2.969
+      ],
+      [
+       ":",
+       3.195,
+       3.422
+      ],
+      [
+       "La",
+       3.472,
+       3.573
+      ],
+      [
+       "Nouvelle-Zélande",
+       3.629,
+       4.478
+      ],
+      [
+       "est",
+       4.573,
+       4.856
+      ],
+      [
+       "dans",
+       4.886,
+       5.007
+      ],
+      [
+       "l'hémisphère",
+       5.082,
+       5.686
+      ],
+      [
+       "Nord.",
+       5.776,
+       6.29
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i2-a.mp3",
+     "sec": 0.427302,
+     "text": "Faux !",
+     "words": [
+      [
+       "Faux",
+       0.181,
+       0.226
+      ],
+      [
+       "!",
+       0.377,
+       0.528
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i2-f.mp3",
+     "sec": 5.801247,
+     "text": "Et pour la culture : Elle est dans l'hémisphère Sud, et ses saisons sont inversées par rapport à celles de la France.",
+     "words": [
+      [
+       "Et",
+       0.041,
+       0.052
+      ],
+      [
+       "pour",
+       0.082,
+       0.202
+      ],
+      [
+       "la",
+       0.228,
+       0.278
+      ],
+      [
+       "culture",
+       0.344,
+       0.806
+      ],
+      [
+       ":",
+       1.033,
+       1.259
+      ],
+      [
+       "Elle",
+       1.289,
+       1.41
+      ],
+      [
+       "est",
+       1.429,
+       1.486
+      ],
+      [
+       "dans",
+       1.516,
+       1.636
+      ],
+      [
+       "l'hémisphère",
+       1.674,
+       2.089
+      ],
+      [
+       "Sud,",
+       2.184,
+       2.693
+      ],
+      [
+       "et",
+       2.743,
+       2.844
+      ],
+      [
+       "ses",
+       2.901,
+       3.07
+      ],
+      [
+       "saisons",
+       3.12,
+       3.448
+      ],
+      [
+       "sont",
+       3.508,
+       3.75
+      ],
+      [
+       "inversées",
+       3.803,
+       4.278
+      ],
+      [
+       "par",
+       4.316,
+       4.429
+      ],
+      [
+       "rapport",
+       4.467,
+       4.731
+      ],
+      [
+       "à",
+       4.769,
+       4.806
+      ],
+      [
+       "celles",
+       4.844,
+       5.033
+      ],
+      [
+       "de",
+       5.058,
+       5.108
+      ],
+      [
+       "la",
+       5.134,
+       5.184
+      ],
+      [
+       "France.",
+       5.249,
+       5.787
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quelle est la capitale de la Grèce ?",
+   "choices": [
+    "Sparte",
+    "Thessalonique",
+    "Athènes"
+   ],
+   "correct": 2,
+   "fact": "Athènes est habitée depuis plus de 3 000 ans, c'est l'une des plus anciennes villes du monde.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i3-q.mp3",
+     "sec": 6.641859,
+     "text": "Petit bonus entre deux questions : Quelle est la capitale de la Grèce : Sparte, Thessalonique, ou Athènes ?",
+     "words": [
+      [
+       "Petit",
+       0.189,
+       0.226
+      ],
+      [
+       "bonus",
+       0.276,
+       0.528
+      ],
+      [
+       "entre",
+       0.566,
+       0.755
+      ],
+      [
+       "deux",
+       0.785,
+       0.906
+      ],
+      [
+       "questions",
+       0.951,
+       1.358
+      ],
+      [
+       ":",
+       1.698,
+       2.038
+      ],
+      [
+       "Quelle",
+       2.063,
+       2.189
+      ],
+      [
+       "est",
+       2.208,
+       2.264
+      ],
+      [
+       "la",
+       2.29,
+       2.34
+      ],
+      [
+       "capitale",
+       2.403,
+       2.868
+      ],
+      [
+       "de",
+       2.893,
+       2.943
+      ],
+      [
+       "la",
+       2.993,
+       3.094
+      ],
+      [
+       "Grèce",
+       3.17,
+       3.547
+      ],
+      [
+       ":",
+       3.774,
+       4
+      ],
+      [
+       "Sparte,",
+       4.05,
+       4.755
+      ],
+      [
+       "Thessalonique,",
+       4.83,
+       5.66
+      ],
+      [
+       "ou",
+       5.786,
+       6.038
+      ],
+      [
+       "Athènes",
+       6.094,
+       6.566
+      ],
+      [
+       "?",
+       6.604,
+       6.642
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i3-a.mp3",
+     "sec": 1.202698,
+     "text": "C'est Athènes !",
+     "words": [
+      [
+       "C'est",
+       0.057,
+       0.14
+      ],
+      [
+       "Athènes",
+       0.197,
+       0.668
+      ],
+      [
+       "!",
+       0.706,
+       0.744
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i3-f.mp3",
+     "sec": 6.804263,
+     "text": "Petit bonus : Athènes est habitée depuis plus de 3 000 ans, c'est l'une des plus anciennes villes du monde.",
+     "words": [
+      [
+       "Petit",
+       0.124,
+       0.15
+      ],
+      [
+       "bonus",
+       0.225,
+       0.602
+      ],
+      [
+       ":",
+       0.791,
+       0.98
+      ],
+      [
+       "Athènes",
+       1.055,
+       1.583
+      ],
+      [
+       "est",
+       1.64,
+       1.81
+      ],
+      [
+       "habitée",
+       1.86,
+       2.187
+      ],
+      [
+       "depuis",
+       2.241,
+       2.565
+      ],
+      [
+       "plus",
+       2.61,
+       2.791
+      ],
+      [
+       "de",
+       2.867,
+       3.017
+      ],
+      [
+       "3",
+       3.093,
+       3.47
+      ],
+      [
+       "000",
+       3.546,
+       3.697
+      ],
+      [
+       "ans,",
+       3.734,
+       4.376
+      ],
+      [
+       "c'est",
+       4.414,
+       4.602
+      ],
+      [
+       "l'une",
+       4.64,
+       4.829
+      ],
+      [
+       "des",
+       4.885,
+       5.055
+      ],
+      [
+       "plus",
+       5.116,
+       5.357
+      ],
+      [
+       "anciennes",
+       5.433,
+       5.885
+      ],
+      [
+       "villes",
+       5.923,
+       6.112
+      ],
+      [
+       "du",
+       6.162,
+       6.263
+      ],
+      [
+       "monde.",
+       6.326,
+       6.791
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Le Japon est un archipel de milliers d'îles.",
+   "answer": true,
+   "fact": "L'archipel japonais compte plus de 14 000 îles, dont 4 très grandes.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i4-q.mp3",
+     "sec": 5.541179,
+     "text": "Petite pause ! Vrai ou faux : Le Japon est un archipel de milliers d'îles.",
+     "words": [
+      [
+       "Petite",
+       0.178,
+       0.217
+      ],
+      [
+       "pause",
+       0.28,
+       0.595
+      ],
+      [
+       "!",
+       0.632,
+       0.67
+      ],
+      [
+       "Vrai",
+       0.972,
+       1.5
+      ],
+      [
+       "ou",
+       1.626,
+       1.878
+      ],
+      [
+       "faux",
+       1.938,
+       2.179
+      ],
+      [
+       ":",
+       2.368,
+       2.557
+      ],
+      [
+       "Le",
+       2.607,
+       2.708
+      ],
+      [
+       "Japon",
+       2.771,
+       3.085
+      ],
+      [
+       "est",
+       3.179,
+       3.462
+      ],
+      [
+       "un",
+       3.512,
+       3.613
+      ],
+      [
+       "archipel",
+       3.659,
+       4.293
+      ],
+      [
+       "de",
+       4.318,
+       4.368
+      ],
+      [
+       "milliers",
+       4.444,
+       4.896
+      ],
+      [
+       "d'îles.",
+       4.934,
+       8.293
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i4-a.mp3",
+     "sec": 0.616304,
+     "text": "Vrai !",
+     "words": [
+      [
+       "Vrai",
+       0.082,
+       0.318
+      ],
+      [
+       "!",
+       0.469,
+       0.62
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-21-pays-sans-voyelles/i4-f.mp3",
+     "sec": 5.56941,
+     "text": "Tu savais ? L'archipel japonais compte plus de 14 000 îles, dont 4 très grandes.",
+     "words": [
+      [
+       "Tu",
+       0.044,
+       0.054
+      ],
+      [
+       "savais",
+       0.111,
+       0.432
+      ],
+      [
+       "?",
+       0.621,
+       0.809
+      ],
+      [
+       "L'archipel",
+       0.847,
+       1.488
+      ],
+      [
+       "japonais",
+       1.552,
+       2.017
+      ],
+      [
+       "compte",
+       2.06,
+       2.319
+      ],
+      [
+       "plus",
+       2.364,
+       2.545
+      ],
+      [
+       "de",
+       2.646,
+       2.847
+      ],
+      [
+       "14",
+       3.111,
+       3.375
+      ],
+      [
+       "000",
+       3.451,
+       3.526
+      ],
+      [
+       "îles,",
+       3.564,
+       4.054
+      ],
+      [
+       "dont",
+       4.115,
+       4.356
+      ],
+      [
+       "4",
+       4.357,
+       4.809
+      ],
+      [
+       "très",
+       4.854,
+       5.036
+      ],
+      [
+       "grandes.",
+       5.092,
+       5.564
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 3,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Crée ton quiz gratuit sur youqwiz.com"
+ },
+ "meta": {
+  "description": "41 PAYS sans VOYELLES à deviner en 5 secondes chacun, du plus facile au plus impossible. 6 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Joue à la version interactive et défie tes proches : https://youqwiz.com/quiz-du-jour/2026-12-21-pays-sans-voyelles\n🔔 Un nouveau quiz chaque jour, abonne-toi !\n\n#quiz #payssansvoyelles #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n02:34 Niveau moyen\n04:53 Niveau difficile\n07:27 Niveau impossible\n10:52 Ton score\n11:04 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "pays sans voyelles",
+   "pays",
+   "géographie",
+   "quiz pays",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Reconnais",
+   "line2": "41 PAYS sans VOYELLES",
+   "emoji": "✅",
+   "sticker": "IMPOSSIBLE ?",
+   "layouts": [
+    3,
+    1
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "3 secondes par question ⏱️ Devine 41 PAYS sans VOYELLES #Shorts",
+  "shortDescription": "La réponse + 41 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "99 % ÉCHOUENT",
+   "line": "à la 8e question 😱"
+  },
+  "short2": {
+   "title": "Le boss final de pays sans voyelles 👑 #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (41 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "MODE EXPERT",
+   "line": "les 8 questions que personne n'a 👑"
+  },
+  "short3": {
+   "title": "pays sans voyelles : le milieu fait mal 😅 #Shorts",
+   "description": "Vidéo complète avec les 41 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "ÇA SE CORSE",
+   "line": "8 questions, 3 secondes chacune ⏱️"
+  },
+  "social": {
+   "caption": "41 PAYS sans VOYELLES à deviner aujourd'hui sur YouQwiz 🎯 Ton score en commentaire !",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "payssansvoyelles",
+    "pays"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 154.23333333333332,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 293.4,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 447.8333333333333,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 652.8666666666667,
+    "title": "Ton score"
+   },
+   {
+    "at": 664.0666666666667,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/1dc6cc820acd47d2.mp3",
+   "sec": 2.192313,
+   "text": "Niveau facile. Tranquille pour commencer.",
+   "words": [
+    [
+     "Niveau",
+     0.221,
+     0.289
+    ],
+    [
+     "facile.",
+     0.354,
+     1.044
+    ],
+    [
+     "Tranquille",
+     1.104,
+     1.497
+    ],
+    [
+     "pour",
+     1.542,
+     1.723
+    ],
+    [
+     "commencer.",
+     1.738,
+     2.176
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/7b9799f8be85d949.mp3",
+   "sec": 2.344853,
+   "text": "Niveau moyen. Les choses sérieuses commencent.",
+   "words": [
+    [
+     "Niveau",
+     0.06,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.282,
+     0.671
+    ],
+    [
+     "Les",
+     0.765,
+     1.049
+    ],
+    [
+     "choses",
+     1.102,
+     1.426
+    ],
+    [
+     "sérieuses",
+     1.464,
+     1.803
+    ],
+    [
+     "commencent.",
+     1.833,
+     2.332
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ed6a26488dfa87ab.mp3",
+   "sec": 3.107596,
+   "text": "Niveau difficile. Concentration maximale.",
+   "words": [
+    [
+     "Niveau",
+     0.234,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.377,
+     1.434
+    ],
+    [
+     "Concentration",
+     1.481,
+     2.189
+    ],
+    [
+     "maximale.",
+     2.29,
+     3.094
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/e36437e7e34316c6.mp3",
+   "sec": 2.922766,
+   "text": "Dernier niveau : le boss. Bonne chance.",
+   "words": [
+    [
+     "Dernier",
+     0.202,
+     0.345
+    ],
+    [
+     "niveau",
+     0.389,
+     0.647
+    ],
+    [
+     ":",
+     0.873,
+     1.1
+    ],
+    [
+     "le",
+     1.125,
+     1.175
+    ],
+    [
+     "boss.",
+     1.266,
+     1.704
+    ],
+    [
+     "Bonne",
+     1.855,
+     2.383
+    ],
+    [
+     "chance.",
+     2.437,
+     2.911
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/ef37813bbe80df17.mp3",
+   "sec": 5.349977,
+   "text": "Compte tes points, écris ton score juste en dessous : le meilleur score est félicité dès demain !",
+   "words": [
+    [
+     "Compte",
+     0.046,
+     0.133
+    ],
+    [
+     "tes",
+     0.171,
+     0.284
+    ],
+    [
+     "points,",
+     0.327,
+     0.812
+    ],
+    [
+     "écris",
+     0.888,
+     1.114
+    ],
+    [
+     "ton",
+     1.152,
+     1.265
+    ],
+    [
+     "score",
+     1.328,
+     1.642
+    ],
+    [
+     "juste",
+     1.692,
+     1.944
+    ],
+    [
+     "en",
+     1.97,
+     2.02
+    ],
+    [
+     "dessous",
+     2.065,
+     2.397
+    ],
+    [
+     ":",
+     2.586,
+     2.774
+    ],
+    [
+     "le",
+     2.824,
+     2.925
+    ],
+    [
+     "meilleur",
+     2.967,
+     3.303
+    ],
+    [
+     "score",
+     3.366,
+     3.68
+    ],
+    [
+     "est",
+     3.774,
+     4.057
+    ],
+    [
+     "félicité",
+     4.083,
+     4.661
+    ],
+    [
+     "dès",
+     4.737,
+     4.963
+    ],
+    [
+     "demain",
+     5.001,
+     5.265
+    ],
+    [
+     "!",
+     5.303,
+     5.34
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/ab071e4d28ebf644.mp3",
+   "sec": 3.707823,
+   "text": "Rejoins les joueurs YouQwiz : abonne-toi, le prochain quiz arrive demain.",
+   "words": [
+    [
+     "Rejoins",
+     0.201,
+     0.377
+    ],
+    [
+     "les",
+     0.396,
+     0.453
+    ],
+    [
+     "joueurs",
+     0.491,
+     0.755
+    ],
+    [
+     "YouQwiz",
+     0.811,
+     1.283
+    ],
+    [
+     ":",
+     1.434,
+     1.585
+    ],
+    [
+     "abonne-toi,",
+     1.61,
+     2.264
+    ],
+    [
+     "le",
+     2.34,
+     2.491
+    ],
+    [
+     "prochain",
+     2.528,
+     2.792
+    ],
+    [
+     "quiz",
+     2.853,
+     3.094
+    ],
+    [
+     "arrive",
+     3.138,
+     3.396
+    ],
+    [
+     "demain.",
+     3.434,
+     3.698
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/1f9992e0720603a7.mp3",
+   "sec": 4.003152,
+   "text": "Un nouveau quiz chaque jour. Abonne-toi, active la cloche, et à demain !",
+   "words": [
+    [
+     "Un",
+     0.065,
+     0.075
+    ],
+    [
+     "nouveau",
+     0.123,
+     0.453
+    ],
+    [
+     "quiz",
+     0.543,
+     0.906
+    ],
+    [
+     "chaque",
+     0.938,
+     1.132
+    ],
+    [
+     "jour.",
+     1.208,
+     1.585
+    ],
+    [
+     "Abonne-toi,",
+     1.686,
+     2.491
+    ],
+    [
+     "active",
+     2.534,
+     2.792
+    ],
+    [
+     "la",
+     2.818,
+     2.868
+    ],
+    [
+     "cloche,",
+     2.925,
+     3.472
+    ],
+    [
+     "et",
+     3.497,
+     3.547
+    ],
+    [
+     "à",
+     3.585,
+     3.623
+    ],
+    [
+     "demain",
+     3.66,
+     3.849
+    ],
+    [
+     "!",
+     3.925,
+     4
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/0495e72efc952af4.mp3",
+   "sec": 3.046984,
+   "text": "Content de te revoir sur YouQwiz ! Bon lundi ! On joue ?",
+   "words": [
+    [
+     "Content",
+     0.204,
+     0.257
+    ],
+    [
+     "de",
+     0.282,
+     0.332
+    ],
+    [
+     "te",
+     0.382,
+     0.483
+    ],
+    [
+     "revoir",
+     0.533,
+     0.861
+    ],
+    [
+     "sur",
+     0.88,
+     0.936
+    ],
+    [
+     "YouQwiz",
+     0.993,
+     1.465
+    ],
+    [
+     "!",
+     1.653,
+     1.842
+    ],
+    [
+     "Bon",
+     1.88,
+     1.993
+    ],
+    [
+     "lundi",
+     2.031,
+     2.295
+    ],
+    [
+     "!",
+     2.446,
+     2.597
+    ],
+    [
+     "On",
+     2.647,
+     2.748
+    ],
+    [
+     "joue",
+     2.785,
+     2.974
+    ],
+    [
+     "?",
+     3.012,
+     3.049
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-21-pays-sans-voyelles/intro.mp3",
+   "sec": 5.053878,
+   "text": "Devine 41 Pays sans Voyelles ! Allez, montre-moi ce que tu vaux !",
+   "words": [
+    [
+     "Devine",
+     0.202,
+     0.396
+    ],
+    [
+     "41",
+     0.697,
+     1.301
+    ],
+    [
+     "Pays",
+     1.422,
+     1.905
+    ],
+    [
+     "sans",
+     1.965,
+     2.207
+    ],
+    [
+     "Voyelles",
+     2.282,
+     2.735
+    ],
+    [
+     "!",
+     2.999,
+     3.263
+    ],
+    [
+     "Allez,",
+     3.289,
+     3.867
+    ],
+    [
+     "montre-moi",
+     3.897,
+     4.32
+    ],
+    [
+     "ce",
+     4.346,
+     4.396
+    ],
+    [
+     "que",
+     4.414,
+     4.471
+    ],
+    [
+     "tu",
+     4.521,
+     4.622
+    ],
+    [
+     "vaux",
+     4.647,
+     4.848
+    ],
+    [
+     "!",
+     5.15,
+     5.528
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/75e81ef3c4db3369.mp3",
+   "sec": 4.464807,
+   "text": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive.",
+   "words": [
+    [
+     "Défie",
+     0.139,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "proches",
+     0.509,
+     0.83
+    ],
+    [
+     "sur",
+     0.849,
+     0.906
+    ],
+    [
+     "youqwiz",
+     0.981,
+     1.358
+    ],
+    [
+     "point",
+     1.384,
+     1.509
+    ],
+    [
+     "com",
+     1.604,
+     1.887
+    ],
+    [
+     ":",
+     2.038,
+     2.189
+    ],
+    [
+     "le",
+     2.264,
+     2.415
+    ],
+    [
+     "quiz",
+     2.46,
+     2.642
+    ],
+    [
+     "du",
+     2.692,
+     2.792
+    ],
+    [
+     "jour,",
+     2.853,
+     3.245
+    ],
+    [
+     "en",
+     3.295,
+     3.396
+    ],
+    [
+     "version",
+     3.443,
+     3.774
+    ],
+    [
+     "interactive.",
+     3.824,
+     4.453
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/10b6a3c5821dabb0.mp3",
+   "sec": 4.436304,
+   "text": "Et maintenant ? Un autre quiz t'attend : clique sur une des vidéos !",
+   "words": [
+    [
+     "Et",
+     0.043,
+     0.053
+    ],
+    [
+     "maintenant",
+     0.095,
+     0.506
+    ],
+    [
+     "?",
+     0.544,
+     0.582
+    ],
+    [
+     "Un",
+     0.909,
+     1.563
+    ],
+    [
+     "autre",
+     1.613,
+     1.865
+    ],
+    [
+     "quiz",
+     1.94,
+     2.242
+    ],
+    [
+     "t'attend",
+     2.261,
+     2.619
+    ],
+    [
+     ":",
+     2.808,
+     2.997
+    ],
+    [
+     "clique",
+     3.04,
+     3.299
+    ],
+    [
+     "sur",
+     3.355,
+     3.525
+    ],
+    [
+     "une",
+     3.601,
+     3.827
+    ],
+    [
+     "des",
+     3.846,
+     3.902
+    ],
+    [
+     "vidéos",
+     3.956,
+     4.28
+    ],
+    [
+     "!",
+     4.355,
+     4.431
+    ]
+   ]
+  }
+ }
+}
