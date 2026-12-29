@@ -1,0 +1,5215 @@
+{
+ "id": "2026-12-31-animaux",
+ "pillar": "devine",
+ "template": "DevineEn3s",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 3,
+ "style": {
+  "pattern": "stars",
+  "timer": "ring",
+  "reveal": "zoom",
+  "card": "round",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Bon jeudi ! On joue ?",
+   "voice": "Content de te revoir sur YouQwiz ! Bon jeudi ! On joue ?"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🔥 Garde ta série le plus longtemps possible",
+  "subscribe": {
+   "title": "Pas encore abonné ? 👀",
+   "sub": "un clic, et tu ne rates plus rien 🔔",
+   "voice": "Pas encore abonné ? Un clic, et tu ne rates plus rien."
+  },
+  "levels": {
+   "facile": {
+    "card": "Tranquille pour commencer ☕",
+    "voice": "Niveau facile. Tranquille pour commencer."
+   },
+   "moyen": {
+    "card": "Ça se corse 👀",
+    "voice": "Niveau moyen. Ça se corse !"
+   },
+   "difficile": {
+    "card": "Ici, beaucoup abandonnent 😅",
+    "voice": "Niveau difficile. Ici, beaucoup abandonnent. Pas toi, j'espère."
+   },
+   "impossible": {
+    "card": "Seuls les génies 🧠",
+    "voice": "Niveau impossible. Seuls les génies…"
+   }
+  },
+  "scoreVoice": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+  "outro": {
+   "title": "Ton score en commentaire 👇 le meilleur est félicité demain",
+   "voice": "Un nouveau quiz chaque jour. Abonne-toi, active la cloche, et à demain !"
+  },
+  "packshot": {
+   "headline": "Défie tes proches sur youqwiz.com",
+   "sub": "le quiz du jour, en version interactive 🎮",
+   "cta": "👉 youqwiz.com",
+   "voice": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive."
+  },
+  "rule": "Devine l'animal avant la fin du chrono 🐾 et compte tes points ⭐",
+  "ruleVoice": "Devine l'animal avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !"
+ },
+ "title": "40 ANIMAUX en 5 secondes chrono 🐯🦓🐙 Test de rapidité",
+ "question": "Quel est cet animal ?",
+ "intro": {
+  "hook": "Devine 40 ANIMAUX",
+  "sub": "Du facile à l'impossible, en 5 secondes 🔥"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐯"
+   },
+   "answer": "Le tigre",
+   "fact": "Le tigre a des rayures aussi sur la peau, pas seulement sur le pelage.",
+   "rank": 4,
+   "voice": {
+    "q": {
+     "src": "tts-cache/72ac88051aab08ed.mp3",
+     "sec": 2.27873,
+     "text": "C'est parti ! Première image, facile !",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "parti",
+       0.264,
+       0.453
+      ],
+      [
+       "!",
+       0.679,
+       0.906
+      ],
+      [
+       "Première",
+       0.951,
+       1.208
+      ],
+      [
+       "image,",
+       1.271,
+       1.736
+      ],
+      [
+       "facile",
+       1.801,
+       2.189
+      ],
+      [
+       "!",
+       2.226,
+       2.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/0-a.mp3",
+     "sec": 0.980522,
+     "text": "Le tigre !",
+     "words": [
+      [
+       "Le",
+       0.131,
+       0.151
+      ],
+      [
+       "tigre",
+       0.264,
+       0.755
+      ],
+      [
+       "!",
+       1.057,
+       1.358
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/0-f.mp3",
+     "sec": 4.980159,
+     "text": "Détail amusant : Le tigre a des rayures aussi sur la peau, pas seulement sur le pelage.",
+     "words": [
+      [
+       "Détail",
+       0.062,
+       0.296
+      ],
+      [
+       "amusant",
+       0.346,
+       0.673
+      ],
+      [
+       ":",
+       0.9,
+       1.126
+      ],
+      [
+       "Le",
+       1.152,
+       1.202
+      ],
+      [
+       "tigre",
+       1.277,
+       1.579
+      ],
+      [
+       "a",
+       1.617,
+       1.655
+      ],
+      [
+       "des",
+       1.673,
+       1.73
+      ],
+      [
+       "rayures",
+       1.787,
+       2.183
+      ],
+      [
+       "aussi",
+       2.258,
+       2.636
+      ],
+      [
+       "sur",
+       2.673,
+       2.787
+      ],
+      [
+       "la",
+       2.837,
+       2.938
+      ],
+      [
+       "peau,",
+       2.988,
+       3.541
+      ],
+      [
+       "pas",
+       3.579,
+       3.692
+      ],
+      [
+       "seulement",
+       3.723,
+       3.994
+      ],
+      [
+       "sur",
+       4.051,
+       4.221
+      ],
+      [
+       "le",
+       4.246,
+       4.296
+      ],
+      [
+       "pelage.",
+       4.372,
+       4.975
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐴"
+   },
+   "answer": "Le cheval",
+   "rank": 8,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/1-a.mp3",
+     "sec": 1.442698,
+     "text": "C'est Le cheval.",
+     "words": [
+      [
+       "C'est",
+       0.067,
+       0.301
+      ],
+      [
+       "Le",
+       0.402,
+       0.603
+      ],
+      [
+       "cheval.",
+       0.697,
+       1.433
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐔"
+   },
+   "answer": "La poule",
+   "rank": 9,
+   "voice": {
+    "q": {
+     "src": "tts-cache/651ff52a4dfd5200.mp3",
+     "sec": 0.881882,
+     "text": "Regarde bien.",
+     "words": [
+      [
+       "Regarde",
+       0.198,
+       0.453
+      ],
+      [
+       "bien.",
+       0.498,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/2-a.mp3",
+     "sec": 0.967891,
+     "text": "La poule !",
+     "words": [
+      [
+       "La",
+       0.12,
+       0.139
+      ],
+      [
+       "poule",
+       0.253,
+       0.743
+      ],
+      [
+       "!",
+       0.894,
+       0.97
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐼"
+   },
+   "answer": "Le panda",
+   "rank": 10,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/3-a.mp3",
+     "sec": 1.644807,
+     "text": "Réponse : Le panda.",
+     "words": [
+      [
+       "Réponse",
+       0.114,
+       0.579
+      ],
+      [
+       ":",
+       0.806,
+       1.032
+      ],
+      [
+       "Le",
+       1.057,
+       1.107
+      ],
+      [
+       "panda.",
+       1.183,
+       1.636
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐵"
+   },
+   "answer": "Le singe",
+   "rank": 12,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a25891246b62386.mp3",
+     "sec": 0.988481,
+     "text": "Celui-là ?",
+     "words": [
+      [
+       "Celui-là",
+       0.198,
+       0.453
+      ],
+      [
+       "?",
+       0.717,
+       0.981
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/4-a.mp3",
+     "sec": 2.157143,
+     "text": "Réponse : Le singe.",
+     "words": [
+      [
+       "Réponse",
+       0.093,
+       0.647
+      ],
+      [
+       ":",
+       0.949,
+       1.251
+      ],
+      [
+       "Le",
+       1.276,
+       1.326
+      ],
+      [
+       "singe.",
+       1.432,
+       2.156
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐢"
+   },
+   "answer": "La tortue",
+   "rank": 13,
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/5-a.mp3",
+     "sec": 1.559637,
+     "text": "Eh oui, La tortue !",
+     "words": [
+      [
+       "Eh",
+       0.033,
+       0.043
+      ],
+      [
+       "oui,",
+       0.1,
+       0.345
+      ],
+      [
+       "La",
+       0.47,
+       0.722
+      ],
+      [
+       "tortue",
+       0.783,
+       1.1
+      ],
+      [
+       "!",
+       1.175,
+       1.251
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐌"
+   },
+   "answer": "L'escargot",
+   "fact": "L'escargot a des milliers de minuscules dents sur sa langue.",
+   "rank": 16,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/6-a.mp3",
+     "sec": 1.187483,
+     "text": "L'escargot !",
+     "words": [
+      [
+       "L'escargot",
+       0.053,
+       0.589
+      ],
+      [
+       "!",
+       0.891,
+       1.193
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/6-f.mp3",
+     "sec": 4.077415,
+     "text": "Au passage, L'escargot a des milliers de minuscules dents sur sa langue.",
+     "words": [
+      [
+       "Au",
+       0.067,
+       0.075
+      ],
+      [
+       "passage,",
+       0.132,
+       0.604
+      ],
+      [
+       "L'escargot",
+       0.792,
+       1.434
+      ],
+      [
+       "a",
+       1.509,
+       1.585
+      ],
+      [
+       "des",
+       1.642,
+       1.811
+      ],
+      [
+       "milliers",
+       1.857,
+       2.189
+      ],
+      [
+       "de",
+       2.264,
+       2.415
+      ],
+      [
+       "minuscules",
+       2.453,
+       3.019
+      ],
+      [
+       "dents",
+       3.057,
+       3.245
+      ],
+      [
+       "sur",
+       3.302,
+       3.472
+      ],
+      [
+       "sa",
+       3.497,
+       3.547
+      ],
+      [
+       "langue.",
+       3.601,
+       4.075
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐳"
+   },
+   "answer": "La baleine",
+   "rank": 18,
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5bf2b30ea4f3884.mp3",
+     "sec": 1.014104,
+     "text": "Hop, le suivant !",
+     "words": [
+      [
+       "Hop,",
+       0.143,
+       0.328
+      ],
+      [
+       "le",
+       0.378,
+       0.479
+      ],
+      [
+       "suivant",
+       0.524,
+       0.856
+      ],
+      [
+       "!",
+       1.121,
+       1.385
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/7-a.mp3",
+     "sec": 1.660907,
+     "text": "C'est La baleine.",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.351
+      ],
+      [
+       "La",
+       0.427,
+       0.578
+      ],
+      [
+       "baleine.",
+       0.691,
+       1.785
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦊"
+   },
+   "answer": "Le renard",
+   "rank": 23,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/8-a.mp3",
+     "sec": 2.246395,
+     "text": "Bravo si tu as dit Le renard.",
+     "words": [
+      [
+       "Bravo",
+       0.348,
+       0.426
+      ],
+      [
+       "si",
+       0.527,
+       0.728
+      ],
+      [
+       "tu",
+       0.778,
+       0.879
+      ],
+      [
+       "as",
+       0.904,
+       0.954
+      ],
+      [
+       "dit",
+       1.011,
+       1.181
+      ],
+      [
+       "Le",
+       1.306,
+       1.558
+      ],
+      [
+       "renard.",
+       1.634,
+       2.237
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐧"
+   },
+   "answer": "Le manchot",
+   "fact": "Chez le manchot empereur, c'est le papa qui garde l'œuf au chaud sur ses pattes.",
+   "rank": 27,
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/9-a.mp3",
+     "sec": 1.795918,
+     "text": "Réponse : Le manchot.",
+     "words": [
+      [
+       "Réponse",
+       0.109,
+       0.498
+      ],
+      [
+       ":",
+       0.725,
+       0.951
+      ],
+      [
+       "Le",
+       1.001,
+       1.102
+      ],
+      [
+       "manchot.",
+       1.178,
+       1.781
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/9-f.mp3",
+     "sec": 4.485374,
+     "text": "Au passage, Chez le manchot empereur, c'est le papa qui garde l'œuf au chaud sur ses pattes.",
+     "words": [
+      [
+       "Au",
+       0.021,
+       0.029
+      ],
+      [
+       "passage,",
+       0.086,
+       0.709
+      ],
+      [
+       "Chez",
+       0.746,
+       0.935
+      ],
+      [
+       "le",
+       0.961,
+       1.011
+      ],
+      [
+       "manchot",
+       1.067,
+       1.463
+      ],
+      [
+       "empereur,",
+       1.501,
+       2.067
+      ],
+      [
+       "c'est",
+       2.143,
+       2.294
+      ],
+      [
+       "le",
+       2.319,
+       2.369
+      ],
+      [
+       "papa",
+       2.407,
+       2.671
+      ],
+      [
+       "qui",
+       2.728,
+       2.897
+      ],
+      [
+       "garde",
+       2.935,
+       3.124
+      ],
+      [
+       "l'œuf",
+       3.162,
+       3.35
+      ],
+      [
+       "au",
+       3.376,
+       3.426
+      ],
+      [
+       "chaud",
+       3.476,
+       3.728
+      ],
+      [
+       "sur",
+       3.765,
+       3.878
+      ],
+      [
+       "ses",
+       3.916,
+       4.029
+      ],
+      [
+       "pattes.",
+       4.09,
+       4.482
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐞"
+   },
+   "answer": "La coccinelle",
+   "rank": 30,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0e8964525b225b65.mp3",
+     "sec": 0.838073,
+     "text": "Je t'écoute.",
+     "words": [
+      [
+       "Je",
+       0.101,
+       0.151
+      ],
+      [
+       "t'écoute.",
+       0.189,
+       0.83
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/10-a.mp3",
+     "sec": 2.40068,
+     "text": "Bravo si tu as dit La coccinelle.",
+     "words": [
+      [
+       "Bravo",
+       0.356,
+       0.434
+      ],
+      [
+       "si",
+       0.484,
+       0.585
+      ],
+      [
+       "tu",
+       0.635,
+       0.736
+      ],
+      [
+       "as",
+       0.786,
+       0.887
+      ],
+      [
+       "dit",
+       0.925,
+       1.038
+      ],
+      [
+       "La",
+       1.163,
+       1.415
+      ],
+      [
+       "coccinelle.",
+       1.528,
+       2.396
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐙"
+   },
+   "answer": "La pieuvre",
+   "rank": 31,
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a7d3a45a2475439.mp3",
+     "sec": 0.967596,
+     "text": "Et maintenant ?",
+     "words": [
+      [
+       "Et",
+       0.056,
+       0.066
+      ],
+      [
+       "maintenant",
+       0.1,
+       0.444
+      ],
+      [
+       "?",
+       0.708,
+       0.972
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/11-a.mp3",
+     "sec": 1.291497,
+     "text": "La pieuvre !",
+     "words": [
+      [
+       "La",
+       0.065,
+       0.075
+      ],
+      [
+       "pieuvre",
+       0.17,
+       0.755
+      ],
+      [
+       "!",
+       0.83,
+       1.283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐑"
+   },
+   "answer": "Le mouton",
+   "rank": 35,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/12-a.mp3",
+     "sec": 1.133787,
+     "text": "C'est Le mouton.",
+     "words": [
+      [
+       "C'est",
+       0.068,
+       0.302
+      ],
+      [
+       "Le",
+       0.403,
+       0.604
+      ],
+      [
+       "mouton.",
+       0.679,
+       1.132
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦢"
+   },
+   "answer": "Le cygne",
+   "rank": 41,
+   "voice": {
+    "q": {
+     "src": "tts-cache/2218ef1cbaa7bf3e.mp3",
+     "sec": 0.839048,
+     "text": "Pas de panique.",
+     "words": [
+      [
+       "Pas",
+       0.031,
+       0.043
+      ],
+      [
+       "de",
+       0.093,
+       0.194
+      ],
+      [
+       "panique.",
+       0.231,
+       0.646
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/13-a.mp3",
+     "sec": 1.417982,
+     "text": "Le cygne !",
+     "words": [
+      [
+       "Le",
+       0.109,
+       0.21
+      ],
+      [
+       "cygne",
+       0.335,
+       0.889
+      ],
+      [
+       "!",
+       1.153,
+       1.417
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦏"
+   },
+   "answer": "Le rhinocéros",
+   "fact": "La corne du rhinocéros est faite de kératine, comme tes ongles.",
+   "rank": 43,
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5bf2b30ea4f3884.mp3",
+     "sec": 1.014104,
+     "text": "Hop, le suivant !",
+     "words": [
+      [
+       "Hop,",
+       0.143,
+       0.328
+      ],
+      [
+       "le",
+       0.378,
+       0.479
+      ],
+      [
+       "suivant",
+       0.524,
+       0.856
+      ],
+      [
+       "!",
+       1.121,
+       1.385
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/14-a.mp3",
+     "sec": 2.483991,
+     "text": "Bravo si tu as dit Le rhinocéros.",
+     "words": [
+      [
+       "Bravo",
+       0.357,
+       0.436
+      ],
+      [
+       "si",
+       0.511,
+       0.662
+      ],
+      [
+       "tu",
+       0.712,
+       0.813
+      ],
+      [
+       "as",
+       0.863,
+       0.964
+      ],
+      [
+       "dit",
+       1.002,
+       1.115
+      ],
+      [
+       "Le",
+       1.24,
+       1.492
+      ],
+      [
+       "rhinocéros.",
+       1.542,
+       2.474
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/14-f.mp3",
+     "sec": 6.285193,
+     "text": "Pour briller en société : La corne du rhinocéros est faite de kératine, comme tes ongles.",
+     "words": [
+      [
+       "Pour",
+       0.069,
+       0.089
+      ],
+      [
+       "briller",
+       0.165,
+       0.542
+      ],
+      [
+       "en",
+       0.592,
+       0.693
+      ],
+      [
+       "société",
+       0.759,
+       1.221
+      ],
+      [
+       ":",
+       1.485,
+       1.749
+      ],
+      [
+       "La",
+       1.799,
+       1.9
+      ],
+      [
+       "corne",
+       1.957,
+       2.353
+      ],
+      [
+       "du",
+       2.379,
+       2.429
+      ],
+      [
+       "rhinocéros",
+       2.479,
+       3.183
+      ],
+      [
+       "est",
+       3.259,
+       3.485
+      ],
+      [
+       "faite",
+       3.511,
+       3.712
+      ],
+      [
+       "de",
+       3.762,
+       3.863
+      ],
+      [
+       "kératine,",
+       3.9,
+       4.542
+      ],
+      [
+       "comme",
+       4.63,
+       5.07
+      ],
+      [
+       "tes",
+       5.127,
+       5.297
+      ],
+      [
+       "ongles.",
+       5.347,
+       6.278
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦛"
+   },
+   "answer": "L'hippopotame",
+   "rank": 44,
+   "voice": {
+    "q": {
+     "src": "tts-cache/2218ef1cbaa7bf3e.mp3",
+     "sec": 0.839048,
+     "text": "Pas de panique.",
+     "words": [
+      [
+       "Pas",
+       0.031,
+       0.043
+      ],
+      [
+       "de",
+       0.093,
+       0.194
+      ],
+      [
+       "panique.",
+       0.231,
+       0.646
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/15-a.mp3",
+     "sec": 2.096168,
+     "text": "Réponse : L'hippopotame.",
+     "words": [
+      [
+       "Réponse",
+       0.104,
+       0.501
+      ],
+      [
+       ":",
+       0.841,
+       1.18
+      ],
+      [
+       "L'hippopotame.",
+       1.218,
+       2.086
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦀"
+   },
+   "answer": "Le crabe",
+   "rank": 46,
+   "voice": {
+    "q": {
+     "src": "tts-cache/4b286127aadc1be5.mp3",
+     "sec": 0.983741,
+     "text": "Suivant !",
+     "words": [
+      [
+       "Suivant",
+       0.1,
+       0.346
+      ],
+      [
+       "!",
+       0.874,
+       0.95
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/16-a.mp3",
+     "sec": 1.893719,
+     "text": "Eh oui, Le crabe !",
+     "words": [
+      [
+       "Eh",
+       0.195,
+       0.233
+      ],
+      [
+       "oui,",
+       0.309,
+       0.761
+      ],
+      [
+       "Le",
+       0.837,
+       0.988
+      ],
+      [
+       "crabe",
+       1.089,
+       1.516
+      ],
+      [
+       "!",
+       1.667,
+       1.894
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐟"
+   },
+   "answer": "Le poisson",
+   "rank": 48,
+   "voice": {
+    "q": {
+     "src": "tts-cache/b05534a2c6dd071f.mp3",
+     "sec": 1.281769,
+     "text": "Facile, non ?",
+     "words": [
+      [
+       "Facile,",
+       0.198,
+       0.528
+      ],
+      [
+       "non",
+       0.547,
+       0.604
+      ],
+      [
+       "?",
+       0.679,
+       0.755
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/17-a.mp3",
+     "sec": 1.71517,
+     "text": "Réponse : Le poisson.",
+     "words": [
+      [
+       "Réponse",
+       0.175,
+       0.582
+      ],
+      [
+       ":",
+       0.771,
+       0.96
+      ],
+      [
+       "Le",
+       0.985,
+       1.035
+      ],
+      [
+       "poisson.",
+       1.111,
+       1.714
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦖"
+   },
+   "answer": "Le tyrannosaure",
+   "rank": 51,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/18-a.mp3",
+     "sec": 2.268957,
+     "text": "Réponse : Le tyrannosaure.",
+     "words": [
+      [
+       "Réponse",
+       0.11,
+       0.442
+      ],
+      [
+       ":",
+       0.744,
+       1.046
+      ],
+      [
+       "Le",
+       1.071,
+       1.121
+      ],
+      [
+       "tyrannosaure.",
+       1.216,
+       2.253
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦔"
+   },
+   "answer": "Le hérisson",
+   "fact": "Le hérisson a plus de cinq mille piquants sur le dos.",
+   "rank": 54,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/19-a.mp3",
+     "sec": 1.260454,
+     "text": "C'est Le hérisson.",
+     "words": [
+      [
+       "C'est",
+       0.064,
+       0.147
+      ],
+      [
+       "Le",
+       0.197,
+       0.298
+      ],
+      [
+       "hérisson.",
+       0.424,
+       1.506
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/19-f.mp3",
+     "sec": 3.306395,
+     "text": "Au passage, Le hérisson a plus de cinq mille piquants sur le dos.",
+     "words": [
+      [
+       "Au",
+       0.039,
+       0.05
+      ],
+      [
+       "passage,",
+       0.097,
+       0.729
+      ],
+      [
+       "Le",
+       0.779,
+       0.88
+      ],
+      [
+       "hérisson",
+       0.905,
+       1.333
+      ],
+      [
+       "a",
+       1.408,
+       1.484
+      ],
+      [
+       "plus",
+       1.514,
+       1.634
+      ],
+      [
+       "de",
+       1.71,
+       1.861
+      ],
+      [
+       "cinq",
+       1.899,
+       2.012
+      ],
+      [
+       "mille",
+       2.087,
+       2.238
+      ],
+      [
+       "piquants",
+       2.314,
+       2.691
+      ],
+      [
+       "sur",
+       2.729,
+       2.842
+      ],
+      [
+       "le",
+       2.892,
+       2.993
+      ],
+      [
+       "dos.",
+       3.05,
+       3.295
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐿️"
+   },
+   "answer": "L'écureuil",
+   "rank": 55,
+   "voice": {
+    "q": {
+     "src": "tts-cache/ec9062ffcd7d64d5.mp3",
+     "sec": 1.285329,
+     "text": "Concentre-toi.",
+     "words": [
+      [
+       "Concentre-toi.",
+       0.542,
+       1.278
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/20-a.mp3",
+     "sec": 1.148254,
+     "text": "L'écureuil !",
+     "words": [
+      [
+       "L'écureuil",
+       0.131,
+       0.924
+      ],
+      [
+       "!",
+       1.263,
+       1.603
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐹"
+   },
+   "answer": "Le hamster",
+   "rank": 56,
+   "voice": {
+    "q": {
+     "src": "tts-cache/3efc1bb55dc3456e.mp3",
+     "sec": 1.202834,
+     "text": "Peu de gens l'ont.",
+     "words": [
+      [
+       "Peu",
+       0.065,
+       0.151
+      ],
+      [
+       "de",
+       0.201,
+       0.302
+      ],
+      [
+       "gens",
+       0.347,
+       0.528
+      ],
+      [
+       "l'ont.",
+       0.566,
+       1.208
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/21-a.mp3",
+     "sec": 2.006168,
+     "text": "Eh oui, Le hamster !",
+     "words": [
+      [
+       "Eh",
+       0.086,
+       0.187
+      ],
+      [
+       "oui,",
+       0.243,
+       0.791
+      ],
+      [
+       "Le",
+       0.866,
+       1.017
+      ],
+      [
+       "hamster",
+       1.093,
+       1.923
+      ],
+      [
+       "!",
+       1.96,
+       1.998
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦂"
+   },
+   "answer": "Le scorpion",
+   "rank": 60,
+   "voice": {
+    "q": {
+     "src": "tts-cache/903359a06dc52503.mp3",
+     "sec": 2.198662,
+     "text": "Prends ton temps, enfin, pas trop.",
+     "words": [
+      [
+       "Prends",
+       0.064,
+       0.151
+      ],
+      [
+       "ton",
+       0.208,
+       0.377
+      ],
+      [
+       "temps,",
+       0.453,
+       1.057
+      ],
+      [
+       "enfin,",
+       1.107,
+       1.509
+      ],
+      [
+       "pas",
+       1.566,
+       1.736
+      ],
+      [
+       "trop.",
+       1.796,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/22-a.mp3",
+     "sec": 2.059048,
+     "text": "Bravo si tu as dit Le scorpion.",
+     "words": [
+      [
+       "Bravo",
+       0.079,
+       0.394
+      ],
+      [
+       "si",
+       0.469,
+       0.62
+      ],
+      [
+       "tu",
+       0.67,
+       0.771
+      ],
+      [
+       "as",
+       0.821,
+       0.922
+      ],
+      [
+       "dit",
+       0.96,
+       1.073
+      ],
+      [
+       "Le",
+       1.174,
+       1.375
+      ],
+      [
+       "scorpion.",
+       1.45,
+       2.054
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦇"
+   },
+   "answer": "La chauve-souris",
+   "fact": "La chauve-souris est le seul mammifère capable de voler pour de vrai.",
+   "rank": 62,
+   "voice": {
+    "q": {
+     "src": "tts-cache/13f6dec086664307.mp3",
+     "sec": 1.518345,
+     "text": "Là, ça devient sérieux.",
+     "words": [
+      [
+       "Là,",
+       0.136,
+       0.302
+      ],
+      [
+       "ça",
+       0.427,
+       0.679
+      ],
+      [
+       "devient",
+       0.717,
+       0.981
+      ],
+      [
+       "sérieux.",
+       1.031,
+       1.509
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/23-a.mp3",
+     "sec": 2.17941,
+     "text": "Bravo si tu as dit La chauve-souris.",
+     "words": [
+      [
+       "Bravo",
+       0.3,
+       0.364
+      ],
+      [
+       "si",
+       0.414,
+       0.514
+      ],
+      [
+       "tu",
+       0.564,
+       0.665
+      ],
+      [
+       "as",
+       0.691,
+       0.741
+      ],
+      [
+       "dit",
+       0.797,
+       0.967
+      ],
+      [
+       "La",
+       1.093,
+       1.345
+      ],
+      [
+       "chauve-souris.",
+       1.42,
+       2.175
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/23-f.mp3",
+     "sec": 5.735079,
+     "text": "Pour briller en société : La chauve-souris est le seul mammifère capable de voler pour de vrai.",
+     "words": [
+      [
+       "Pour",
+       0.119,
+       0.139
+      ],
+      [
+       "briller",
+       0.214,
+       0.592
+      ],
+      [
+       "en",
+       0.617,
+       0.667
+      ],
+      [
+       "société",
+       0.733,
+       1.196
+      ],
+      [
+       ":",
+       1.497,
+       1.799
+      ],
+      [
+       "La",
+       1.849,
+       1.95
+      ],
+      [
+       "chauve-souris",
+       2,
+       2.78
+      ],
+      [
+       "est",
+       2.799,
+       2.856
+      ],
+      [
+       "le",
+       2.931,
+       3.082
+      ],
+      [
+       "seul",
+       3.128,
+       3.309
+      ],
+      [
+       "mammifère",
+       3.354,
+       3.913
+      ],
+      [
+       "capable",
+       3.96,
+       4.29
+      ],
+      [
+       "de",
+       4.34,
+       4.441
+      ],
+      [
+       "voler",
+       4.516,
+       4.818
+      ],
+      [
+       "pour",
+       4.879,
+       5.12
+      ],
+      [
+       "de",
+       5.196,
+       5.346
+      ],
+      [
+       "vrai.",
+       5.407,
+       5.724
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐫"
+   },
+   "answer": "Le chameau",
+   "rank": 64,
+   "voice": {
+    "q": {
+     "src": "tts-cache/7824a50440fc0e93.mp3",
+     "sec": 0.959456,
+     "text": "Accroche-toi.",
+     "words": [
+      [
+       "Accroche-toi.",
+       0.108,
+       0.583
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/24-a.mp3",
+     "sec": 1.747937,
+     "text": "Eh oui, Le chameau !",
+     "words": [
+      [
+       "Eh",
+       0.123,
+       0.153
+      ],
+      [
+       "oui,",
+       0.228,
+       0.53
+      ],
+      [
+       "Le",
+       0.707,
+       1.059
+      ],
+      [
+       "chameau",
+       1.134,
+       1.587
+      ],
+      [
+       "!",
+       1.662,
+       1.738
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐀"
+   },
+   "answer": "Le rat",
+   "rank": 69,
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5bf2b30ea4f3884.mp3",
+     "sec": 1.014104,
+     "text": "Hop, le suivant !",
+     "words": [
+      [
+       "Hop,",
+       0.143,
+       0.328
+      ],
+      [
+       "le",
+       0.378,
+       0.479
+      ],
+      [
+       "suivant",
+       0.524,
+       0.856
+      ],
+      [
+       "!",
+       1.121,
+       1.385
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/25-a.mp3",
+     "sec": 1.323673,
+     "text": "Eh oui, Le rat !",
+     "words": [
+      [
+       "Eh",
+       0.167,
+       0.192
+      ],
+      [
+       "oui,",
+       0.249,
+       0.72
+      ],
+      [
+       "Le",
+       0.796,
+       0.947
+      ],
+      [
+       "rat",
+       1.003,
+       1.173
+      ],
+      [
+       "!",
+       1.249,
+       1.324
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐦‍⬛"
+   },
+   "answer": "Le corbeau",
+   "rank": 73,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/26-a.mp3",
+     "sec": 1.127483,
+     "text": "C'est Le corbeau.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.151
+      ],
+      [
+       "Le",
+       0.176,
+       0.226
+      ],
+      [
+       "corbeau.",
+       0.302,
+       1.132
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦞"
+   },
+   "answer": "Le homard",
+   "rank": 76,
+   "voice": {
+    "q": {
+     "src": "tts-cache/2b76a4ce3cff8b7b.mp3",
+     "sec": 1.058776,
+     "text": "Et celui-ci ?",
+     "words": [
+      [
+       "Et",
+       0.065,
+       0.075
+      ],
+      [
+       "celui-ci",
+       0.125,
+       0.528
+      ],
+      [
+       "?",
+       0.604,
+       0.679
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/27-a.mp3",
+     "sec": 2.169683,
+     "text": "Bravo si tu as dit Le homard.",
+     "words": [
+      [
+       "Bravo",
+       0.351,
+       0.429
+      ],
+      [
+       "si",
+       0.504,
+       0.655
+      ],
+      [
+       "tu",
+       0.705,
+       0.806
+      ],
+      [
+       "as",
+       0.832,
+       0.882
+      ],
+      [
+       "dit",
+       0.938,
+       1.108
+      ],
+      [
+       "Le",
+       1.259,
+       1.561
+      ],
+      [
+       "homard.",
+       1.618,
+       2.165
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦑"
+   },
+   "answer": "Le calamar",
+   "fact": "Le calamar géant a les plus grands yeux de tout le règne animal.",
+   "rank": 77,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/28-a.mp3",
+     "sec": 1.222358,
+     "text": "C'est Le calamar.",
+     "words": [
+      [
+       "C'est",
+       0.084,
+       0.169
+      ],
+      [
+       "Le",
+       0.195,
+       0.245
+      ],
+      [
+       "calamar.",
+       0.339,
+       1.226
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/28-f.mp3",
+     "sec": 5.070771,
+     "text": "Petit bonus : Le calamar géant a les plus grands yeux de tout le règne animal.",
+     "words": [
+      [
+       "Petit",
+       0.195,
+       0.226
+      ],
+      [
+       "bonus",
+       0.301,
+       0.679
+      ],
+      [
+       ":",
+       0.905,
+       1.132
+      ],
+      [
+       "Le",
+       1.157,
+       1.207
+      ],
+      [
+       "calamar",
+       1.264,
+       1.735
+      ],
+      [
+       "géant",
+       1.785,
+       2.037
+      ],
+      [
+       "a",
+       2.188,
+       2.339
+      ],
+      [
+       "les",
+       2.396,
+       2.566
+      ],
+      [
+       "plus",
+       2.611,
+       2.792
+      ],
+      [
+       "grands",
+       2.867,
+       3.32
+      ],
+      [
+       "yeux",
+       3.346,
+       3.698
+      ],
+      [
+       "de",
+       3.773,
+       3.924
+      ],
+      [
+       "tout",
+       3.954,
+       4.075
+      ],
+      [
+       "le",
+       4.125,
+       4.226
+      ],
+      [
+       "règne",
+       4.276,
+       4.452
+      ],
+      [
+       "animal.",
+       4.528,
+       5.056
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐡"
+   },
+   "answer": "Le poisson-globe",
+   "rank": 80,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6c46ef74da4efaac.mp3",
+     "sec": 2.505918,
+     "text": "Déjà la question 30 ! Tu tiens le rythme ?",
+     "words": [
+      [
+       "Déjà",
+       0.2,
+       0.313
+      ],
+      [
+       "la",
+       0.363,
+       0.464
+      ],
+      [
+       "question",
+       0.498,
+       0.766
+      ],
+      [
+       "30",
+       0.841,
+       1.219
+      ],
+      [
+       "!",
+       1.407,
+       1.596
+      ],
+      [
+       "Tu",
+       1.621,
+       1.671
+      ],
+      [
+       "tiens",
+       1.721,
+       1.898
+      ],
+      [
+       "le",
+       1.923,
+       1.973
+      ],
+      [
+       "rythme",
+       2.023,
+       2.351
+      ],
+      [
+       "?",
+       2.426,
+       2.502
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/29-a.mp3",
+     "sec": 1.446871,
+     "text": "C'est Le poisson-globe.",
+     "words": [
+      [
+       "C'est",
+       0.066,
+       0.225
+      ],
+      [
+       "Le",
+       0.25,
+       0.3
+      ],
+      [
+       "poisson-globe.",
+       0.401,
+       1.433
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦪"
+   },
+   "answer": "L'huître",
+   "rank": 81,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/30-a.mp3",
+     "sec": 1.743243,
+     "text": "Réponse : L'huître.",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.604
+      ],
+      [
+       ":",
+       0.906,
+       1.208
+      ],
+      [
+       "L'huître.",
+       1.245,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦦"
+   },
+   "answer": "La loutre",
+   "rank": 83,
+   "voice": {
+    "q": {
+     "src": "tts-cache/13f6dec086664307.mp3",
+     "sec": 1.518345,
+     "text": "Là, ça devient sérieux.",
+     "words": [
+      [
+       "Là,",
+       0.136,
+       0.302
+      ],
+      [
+       "ça",
+       0.427,
+       0.679
+      ],
+      [
+       "devient",
+       0.717,
+       0.981
+      ],
+      [
+       "sérieux.",
+       1.031,
+       1.509
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/31-a.mp3",
+     "sec": 1.967891,
+     "text": "Réponse : La loutre.",
+     "words": [
+      [
+       "Réponse",
+       0.129,
+       0.677
+      ],
+      [
+       ":",
+       0.941,
+       1.205
+      ],
+      [
+       "La",
+       1.255,
+       1.356
+      ],
+      [
+       "loutre.",
+       1.431,
+       1.96
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦥"
+   },
+   "answer": "Le paresseux",
+   "fact": "Le paresseux peut mettre un mois entier à digérer une seule feuille.",
+   "rank": 84,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/32-a.mp3",
+     "sec": 1.727007,
+     "text": "Réponse : Le paresseux.",
+     "words": [
+      [
+       "Réponse",
+       0.114,
+       0.511
+      ],
+      [
+       ":",
+       0.738,
+       0.964
+      ],
+      [
+       "Le",
+       0.99,
+       1.04
+      ],
+      [
+       "paresseux.",
+       1.115,
+       1.719
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/32-f.mp3",
+     "sec": 4.968005,
+     "text": "Tu savais ? Le paresseux peut mettre un mois entier à digérer une seule feuille.",
+     "words": [
+      [
+       "Tu",
+       0.041,
+       0.05
+      ],
+      [
+       "savais",
+       0.106,
+       0.351
+      ],
+      [
+       "?",
+       0.54,
+       0.729
+      ],
+      [
+       "Le",
+       0.779,
+       0.88
+      ],
+      [
+       "paresseux",
+       0.955,
+       1.484
+      ],
+      [
+       "peut",
+       1.514,
+       1.635
+      ],
+      [
+       "mettre",
+       1.688,
+       2.012
+      ],
+      [
+       "un",
+       2.062,
+       2.163
+      ],
+      [
+       "mois",
+       2.223,
+       2.465
+      ],
+      [
+       "entier",
+       2.54,
+       2.918
+      ],
+      [
+       "à",
+       3.106,
+       3.295
+      ],
+      [
+       "digérer",
+       3.37,
+       4.05
+      ],
+      [
+       "une",
+       4.106,
+       4.276
+      ],
+      [
+       "seule",
+       4.314,
+       4.502
+      ],
+      [
+       "feuille.",
+       4.559,
+       4.955
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦝"
+   },
+   "answer": "Le raton laveur",
+   "rank": 85,
+   "voice": {
+    "q": {
+     "src": "tts-cache/7824a50440fc0e93.mp3",
+     "sec": 0.959456,
+     "text": "Accroche-toi.",
+     "words": [
+      [
+       "Accroche-toi.",
+       0.108,
+       0.583
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/33-a.mp3",
+     "sec": 2.00941,
+     "text": "Eh oui, Le raton laveur !",
+     "words": [
+      [
+       "Eh",
+       0.036,
+       0.187
+      ],
+      [
+       "oui,",
+       0.244,
+       0.716
+      ],
+      [
+       "Le",
+       0.791,
+       0.942
+      ],
+      [
+       "raton",
+       1.036,
+       1.395
+      ],
+      [
+       "laveur",
+       1.433,
+       1.923
+      ],
+      [
+       "!",
+       1.961,
+       1.999
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦧"
+   },
+   "answer": "L'orang-outan",
+   "rank": 86,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6477915e063378b9.mp3",
+     "sec": 1.274218,
+     "text": "Respect si tu l'as.",
+     "words": [
+      [
+       "Respect",
+       0.482,
+       0.597
+      ],
+      [
+       "si",
+       0.647,
+       0.748
+      ],
+      [
+       "tu",
+       0.798,
+       0.899
+      ],
+      [
+       "l'as.",
+       0.936,
+       1.578
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/34-a.mp3",
+     "sec": 1.86907,
+     "text": "Réponse : L'orang-outan.",
+     "words": [
+      [
+       "Réponse",
+       0.176,
+       0.583
+      ],
+      [
+       ":",
+       0.772,
+       0.961
+      ],
+      [
+       "L'orang-outan.",
+       0.998,
+       1.866
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦕"
+   },
+   "answer": "Le diplodocus",
+   "rank": 91,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/35-a.mp3",
+     "sec": 2.561066,
+     "text": "Bravo si tu as dit Le diplodocus.",
+     "words": [
+      [
+       "Bravo",
+       0.353,
+       0.431
+      ],
+      [
+       "si",
+       0.481,
+       0.582
+      ],
+      [
+       "tu",
+       0.632,
+       0.733
+      ],
+      [
+       "as",
+       0.783,
+       0.884
+      ],
+      [
+       "dit",
+       0.921,
+       1.035
+      ],
+      [
+       "Le",
+       1.16,
+       1.412
+      ],
+      [
+       "diplodocus.",
+       1.487,
+       2.544
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦟"
+   },
+   "answer": "Le moustique",
+   "rank": 93,
+   "voice": {
+    "q": {
+     "src": "tts-cache/6477915e063378b9.mp3",
+     "sec": 1.274218,
+     "text": "Respect si tu l'as.",
+     "words": [
+      [
+       "Respect",
+       0.482,
+       0.597
+      ],
+      [
+       "si",
+       0.647,
+       0.748
+      ],
+      [
+       "tu",
+       0.798,
+       0.899
+      ],
+      [
+       "l'as.",
+       0.936,
+       1.578
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/36-a.mp3",
+     "sec": 1.815805,
+     "text": "Le moustique !",
+     "words": [
+      [
+       "Le",
+       0.131,
+       0.151
+      ],
+      [
+       "moustique",
+       0.226,
+       1.057
+      ],
+      [
+       "!",
+       1.736,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦠"
+   },
+   "answer": "Le microbe",
+   "rank": 98,
+   "voice": {
+    "q": {
+     "src": "tts-cache/be8dab1cc498a850.mp3",
+     "sec": 1.587166,
+     "text": "Quel est cet animal ?",
+     "words": [
+      [
+       "Quel",
+       0.065,
+       0.151
+      ],
+      [
+       "est",
+       0.189,
+       0.302
+      ],
+      [
+       "cet",
+       0.34,
+       0.453
+      ],
+      [
+       "animal",
+       0.528,
+       0.981
+      ],
+      [
+       "?",
+       1.057,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/37-a.mp3",
+     "sec": 1.708639,
+     "text": "Le microbe !",
+     "words": [
+      [
+       "Le",
+       0.166,
+       0.196
+      ],
+      [
+       "microbe",
+       0.309,
+       1.026
+      ],
+      [
+       "!",
+       1.366,
+       1.705
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🦡"
+   },
+   "answer": "Le blaireau",
+   "rank": 99,
+   "voice": {
+    "q": {
+     "src": "tts-cache/353e32743d4b4fc4.mp3",
+     "sec": 2.581247,
+     "text": "Attention, celui-là piège tout le monde.",
+     "words": [
+      [
+       "Attention,",
+       0.426,
+       0.981
+      ],
+      [
+       "celui-là",
+       1.031,
+       1.434
+      ],
+      [
+       "piège",
+       1.528,
+       1.887
+      ],
+      [
+       "tout",
+       1.917,
+       2.038
+      ],
+      [
+       "le",
+       2.063,
+       2.113
+      ],
+      [
+       "monde.",
+       2.163,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/38-a.mp3",
+     "sec": 1.934127,
+     "text": "Réponse : Le blaireau.",
+     "words": [
+      [
+       "Réponse",
+       0.161,
+       0.714
+      ],
+      [
+       ":",
+       0.941,
+       1.167
+      ],
+      [
+       "Le",
+       1.217,
+       1.318
+      ],
+      [
+       "blaireau.",
+       1.394,
+       1.922
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "emoji",
+    "value": "🐲"
+   },
+   "answer": "Le dragon chinois",
+   "rank": 104,
+   "voice": {
+    "q": {
+     "src": "tts-cache/4ac4a554bb3a963a.mp3",
+     "sec": 1.45415,
+     "text": "Dernière question !",
+     "words": [
+      [
+       "Dernière",
+       0.054,
+       0.318
+      ],
+      [
+       "question",
+       0.36,
+       0.696
+      ],
+      [
+       "!",
+       1.073,
+       1.45
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/39-a.mp3",
+     "sec": 2.592381,
+     "text": "Bravo si tu as dit Le dragon chinois.",
+     "words": [
+      [
+       "Bravo",
+       0.078,
+       0.393
+      ],
+      [
+       "si",
+       0.468,
+       0.619
+      ],
+      [
+       "tu",
+       0.669,
+       0.77
+      ],
+      [
+       "as",
+       0.82,
+       0.921
+      ],
+      [
+       "dit",
+       0.959,
+       1.072
+      ],
+      [
+       "Le",
+       1.248,
+       1.6
+      ],
+      [
+       "dragon",
+       1.665,
+       2.053
+      ],
+      [
+       "chinois.",
+       2.103,
+       2.581
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Les manchots vivent au pôle Nord.",
+   "answer": false,
+   "fact": "Les manchots vivent dans l'hémisphère Sud, alors que les ours blancs habitent le Nord.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-animaux/i0-q.mp3",
+     "sec": 5.292834,
+     "text": "On souffle une seconde. Vrai ou faux : Les manchots vivent au pôle Nord.",
+     "words": [
+      [
+       "On",
+       0.055,
+       0.075
+      ],
+      [
+       "souffle",
+       0.15,
+       0.528
+      ],
+      [
+       "une",
+       0.547,
+       0.603
+      ],
+      [
+       "seconde.",
+       0.653,
+       1.547
+      ],
+      [
+       "Vrai",
+       1.754,
+       2.113
+      ],
+      [
+       "ou",
+       2.138,
+       2.188
+      ],
+      [
+       "faux",
+       2.248,
+       2.49
+      ],
+      [
+       ":",
+       2.754,
+       3.018
+      ],
+      [
+       "Les",
+       3.056,
+       3.169
+      ],
+      [
+       "manchots",
+       3.226,
+       3.924
+      ],
+      [
+       "vivent",
+       3.999,
+       4.377
+      ],
+      [
+       "au",
+       4.402,
+       4.452
+      ],
+      [
+       "pôle",
+       4.528,
+       4.679
+      ],
+      [
+       "Nord.",
+       4.769,
+       5.282
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/i0-a.mp3",
+     "sec": 0.603061,
+     "text": "Faux !",
+     "words": [
+      [
+       "Faux",
+       0.068,
+       0.302
+      ],
+      [
+       "!",
+       0.415,
+       0.604
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/i0-f.mp3",
+     "sec": 5.349909,
+     "text": "Tu savais ? Les manchots vivent dans l'hémisphère Sud, alors que les ours blancs habitent le Nord.",
+     "words": [
+      [
+       "Tu",
+       0.042,
+       0.052
+      ],
+      [
+       "savais",
+       0.127,
+       0.429
+      ],
+      [
+       "?",
+       0.693,
+       0.958
+      ],
+      [
+       "Les",
+       0.995,
+       1.109
+      ],
+      [
+       "manchots",
+       1.165,
+       1.712
+      ],
+      [
+       "vivent",
+       1.75,
+       1.939
+      ],
+      [
+       "dans",
+       1.954,
+       2.014
+      ],
+      [
+       "l'hémisphère",
+       2.052,
+       2.543
+      ],
+      [
+       "Sud,",
+       2.618,
+       3.146
+      ],
+      [
+       "alors",
+       3.196,
+       3.448
+      ],
+      [
+       "que",
+       3.467,
+       3.524
+      ],
+      [
+       "les",
+       3.561,
+       3.675
+      ],
+      [
+       "ours",
+       3.735,
+       3.977
+      ],
+      [
+       "blancs",
+       4.014,
+       4.429
+      ],
+      [
+       "habitent",
+       4.479,
+       4.807
+      ],
+      [
+       "le",
+       4.832,
+       4.882
+      ],
+      [
+       "Nord.",
+       4.973,
+       5.335
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel est le seul mammifère capable de voler ?",
+   "choices": [
+    "La chauve-souris",
+    "L'écureuil volant",
+    "Le pangolin"
+   ],
+   "correct": 0,
+   "fact": "Les chauves-souris se repèrent dans le noir grâce aux échos de leurs cris.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-animaux/i1-q.mp3",
+     "sec": 8.199229,
+     "text": "Petit bonus entre deux questions : Quel est le seul mammifère capable de voler : La chauve-souris, L'écureuil volant, ou Le pangolin ?",
+     "words": [
+      [
+       "Petit",
+       0.154,
+       0.192
+      ],
+      [
+       "bonus",
+       0.255,
+       0.569
+      ],
+      [
+       "entre",
+       0.607,
+       0.796
+      ],
+      [
+       "deux",
+       0.841,
+       1.022
+      ],
+      [
+       "questions",
+       1.06,
+       1.399
+      ],
+      [
+       ":",
+       1.664,
+       1.928
+      ],
+      [
+       "Quel",
+       1.953,
+       2.079
+      ],
+      [
+       "est",
+       2.098,
+       2.154
+      ],
+      [
+       "le",
+       2.204,
+       2.305
+      ],
+      [
+       "seul",
+       2.381,
+       2.682
+      ],
+      [
+       "mammifère",
+       2.728,
+       3.286
+      ],
+      [
+       "capable",
+       3.343,
+       3.739
+      ],
+      [
+       "de",
+       3.789,
+       3.89
+      ],
+      [
+       "voler",
+       3.965,
+       4.267
+      ],
+      [
+       ":",
+       4.532,
+       4.796
+      ],
+      [
+       "La",
+       4.846,
+       4.947
+      ],
+      [
+       "chauve-souris,",
+       4.997,
+       5.928
+      ],
+      [
+       "L'écureuil",
+       6.003,
+       6.456
+      ],
+      [
+       "volant,",
+       6.513,
+       6.909
+      ],
+      [
+       "ou",
+       7.034,
+       7.286
+      ],
+      [
+       "Le",
+       7.336,
+       7.437
+      ],
+      [
+       "pangolin",
+       7.498,
+       8.041
+      ],
+      [
+       "?",
+       8.116,
+       8.192
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/i1-a.mp3",
+     "sec": 1.509252,
+     "text": "C'est La chauve-souris !",
+     "words": [
+      [
+       "C'est",
+       0.068,
+       0.151
+      ],
+      [
+       "La",
+       0.201,
+       0.302
+      ],
+      [
+       "chauve-souris",
+       0.327,
+       0.83
+      ],
+      [
+       "!",
+       0.906,
+       0.981
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/i1-f.mp3",
+     "sec": 5.299705,
+     "text": "Détail amusant : Les chauves-souris se repèrent dans le noir grâce aux échos de leurs cris.",
+     "words": [
+      [
+       "Détail",
+       0.068,
+       0.302
+      ],
+      [
+       "amusant",
+       0.352,
+       0.679
+      ],
+      [
+       ":",
+       0.943,
+       1.208
+      ],
+      [
+       "Les",
+       1.245,
+       1.358
+      ],
+      [
+       "chauves-souris",
+       1.408,
+       1.962
+      ],
+      [
+       "se",
+       2.012,
+       2.113
+      ],
+      [
+       "repèrent",
+       2.189,
+       2.566
+      ],
+      [
+       "dans",
+       2.581,
+       2.642
+      ],
+      [
+       "le",
+       2.667,
+       2.717
+      ],
+      [
+       "noir",
+       2.792,
+       3.094
+      ],
+      [
+       "grâce",
+       3.22,
+       3.849
+      ],
+      [
+       "aux",
+       3.906,
+       4.075
+      ],
+      [
+       "échos",
+       4.189,
+       4.453
+      ],
+      [
+       "de",
+       4.478,
+       4.528
+      ],
+      [
+       "leurs",
+       4.566,
+       4.755
+      ],
+      [
+       "cris.",
+       4.845,
+       5.283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "La baleine bleue est le plus grand animal de la planète.",
+   "answer": true,
+   "fact": "Elle peut mesurer jusqu'à 30 mètres, c'est le plus gros animal ayant jamais vécu.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-animaux/i2-q.mp3",
+     "sec": 5.699955,
+     "text": "Petite pause ! Vrai ou faux : La baleine bleue est le plus grand animal de la planète.",
+     "words": [
+      [
+       "Petite",
+       0.138,
+       0.186
+      ],
+      [
+       "pause",
+       0.261,
+       0.639
+      ],
+      [
+       "!",
+       0.94,
+       1.242
+      ],
+      [
+       "Vrai",
+       1.28,
+       1.469
+      ],
+      [
+       "ou",
+       1.57,
+       1.771
+      ],
+      [
+       "faux",
+       1.831,
+       2.073
+      ],
+      [
+       ":",
+       2.261,
+       2.45
+      ],
+      [
+       "La",
+       2.5,
+       2.601
+      ],
+      [
+       "baleine",
+       2.676,
+       2.978
+      ],
+      [
+       "bleue",
+       3.035,
+       3.28
+      ],
+      [
+       "est",
+       3.337,
+       3.506
+      ],
+      [
+       "le",
+       3.556,
+       3.657
+      ],
+      [
+       "plus",
+       3.718,
+       3.959
+      ],
+      [
+       "grand",
+       4.023,
+       4.337
+      ],
+      [
+       "animal",
+       4.402,
+       4.79
+      ],
+      [
+       "de",
+       4.84,
+       4.94
+      ],
+      [
+       "la",
+       4.966,
+       5.016
+      ],
+      [
+       "planète.",
+       5.076,
+       5.695
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/i2-a.mp3",
+     "sec": 0.682744,
+     "text": "Vrai !",
+     "words": [
+      [
+       "Vrai",
+       0.126,
+       0.362
+      ],
+      [
+       "!",
+       0.588,
+       0.815
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/i2-f.mp3",
+     "sec": 6.580612,
+     "text": "Petit bonus : Elle peut mesurer jusqu'à 30 mètres, c'est le plus gros animal ayant jamais vécu.",
+     "words": [
+      [
+       "Petit",
+       0.117,
+       0.155
+      ],
+      [
+       "bonus",
+       0.231,
+       0.608
+      ],
+      [
+       ":",
+       0.797,
+       0.985
+      ],
+      [
+       "Elle",
+       1.015,
+       1.136
+      ],
+      [
+       "peut",
+       1.166,
+       1.287
+      ],
+      [
+       "mesurer",
+       1.344,
+       1.815
+      ],
+      [
+       "jusqu'à",
+       1.865,
+       2.193
+      ],
+      [
+       "30",
+       2.419,
+       2.797
+      ],
+      [
+       "mètres,",
+       2.872,
+       3.551
+      ],
+      [
+       "c'est",
+       3.589,
+       3.702
+      ],
+      [
+       "le",
+       3.728,
+       3.778
+      ],
+      [
+       "plus",
+       3.838,
+       4.08
+      ],
+      [
+       "gros",
+       4.155,
+       4.457
+      ],
+      [
+       "animal",
+       4.532,
+       4.985
+      ],
+      [
+       "ayant",
+       5.086,
+       5.589
+      ],
+      [
+       "jamais",
+       5.665,
+       6.117
+      ],
+      [
+       "vécu.",
+       6.174,
+       6.57
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel animal porte son petit le plus longtemps avant la naissance ?",
+   "choices": [
+    "La baleine",
+    "L'éléphant",
+    "La girafe"
+   ],
+   "correct": 1,
+   "fact": "Une éléphante porte son petit pendant environ 22 mois, la plus longue gestation des animaux terrestres.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-animaux/i3-q.mp3",
+     "sec": 9.133084,
+     "text": "Petit bonus entre deux questions : Quel animal porte son petit le plus longtemps avant la naissance : La baleine, L'éléphant, ou La girafe ?",
+     "words": [
+      [
+       "Petit",
+       0.171,
+       0.209
+      ],
+      [
+       "bonus",
+       0.272,
+       0.586
+      ],
+      [
+       "entre",
+       0.624,
+       0.813
+      ],
+      [
+       "deux",
+       0.858,
+       1.039
+      ],
+      [
+       "questions",
+       1.084,
+       1.492
+      ],
+      [
+       ":",
+       1.831,
+       2.171
+      ],
+      [
+       "Quel",
+       2.197,
+       2.398
+      ],
+      [
+       "animal",
+       2.451,
+       2.775
+      ],
+      [
+       "porte",
+       2.838,
+       3.152
+      ],
+      [
+       "son",
+       3.209,
+       3.379
+      ],
+      [
+       "petit",
+       3.429,
+       3.681
+      ],
+      [
+       "le",
+       3.731,
+       3.831
+      ],
+      [
+       "plus",
+       3.877,
+       4.058
+      ],
+      [
+       "longtemps",
+       4.103,
+       4.435
+      ],
+      [
+       "avant",
+       4.473,
+       4.662
+      ],
+      [
+       "la",
+       4.712,
+       4.813
+      ],
+      [
+       "naissance",
+       4.838,
+       5.416
+      ],
+      [
+       ":",
+       5.756,
+       6.096
+      ],
+      [
+       "La",
+       6.146,
+       6.247
+      ],
+      [
+       "baleine,",
+       6.284,
+       6.699
+      ],
+      [
+       "L'éléphant,",
+       6.85,
+       7.53
+      ],
+      [
+       "ou",
+       7.706,
+       8.058
+      ],
+      [
+       "La",
+       8.159,
+       8.36
+      ],
+      [
+       "girafe",
+       8.416,
+       8.888
+      ],
+      [
+       "?",
+       8.926,
+       8.964
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-animaux/i3-a.mp3",
+     "sec": 1.46161,
+     "text": "Eh oui : L'éléphant !",
+     "words": [
+      [
+       "Eh",
+       0.091,
+       0.11
+      ],
+      [
+       "oui",
+       0.167,
+       0.337
+      ],
+      [
+       ":",
+       0.601,
+       0.865
+      ],
+      [
+       "L'éléphant",
+       0.903,
+       1.393
+      ],
+      [
+       "!",
+       1.431,
+       1.469
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-animaux/i3-f.mp3",
+     "sec": 7.540159,
+     "text": "Pour briller en société : Une éléphante porte son petit pendant environ 22 mois, la plus longue gestation des animaux terrestres.",
+     "words": [
+      [
+       "Pour",
+       0.108,
+       0.132
+      ],
+      [
+       "briller",
+       0.182,
+       0.509
+      ],
+      [
+       "en",
+       0.535,
+       0.585
+      ],
+      [
+       "société",
+       0.651,
+       1.113
+      ],
+      [
+       ":",
+       1.415,
+       1.717
+      ],
+      [
+       "Une",
+       1.755,
+       1.868
+      ],
+      [
+       "éléphante",
+       1.918,
+       2.547
+      ],
+      [
+       "porte",
+       2.597,
+       2.849
+      ],
+      [
+       "son",
+       2.887,
+       3
+      ],
+      [
+       "petit",
+       3.05,
+       3.302
+      ],
+      [
+       "pendant",
+       3.349,
+       3.679
+      ],
+      [
+       "environ",
+       3.726,
+       4.057
+      ],
+      [
+       "22",
+       4.208,
+       4.585
+      ],
+      [
+       "mois,",
+       4.63,
+       5.189
+      ],
+      [
+       "la",
+       5.264,
+       5.415
+      ],
+      [
+       "plus",
+       5.46,
+       5.642
+      ],
+      [
+       "longue",
+       5.687,
+       5.943
+      ],
+      [
+       "gestation",
+       5.989,
+       6.472
+      ],
+      [
+       "des",
+       6.509,
+       6.623
+      ],
+      [
+       "animaux",
+       6.668,
+       6.925
+      ],
+      [
+       "terrestres.",
+       6.962,
+       7.528
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 3,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Défie tes proches sur youqwiz.com"
+ },
+ "meta": {
+  "description": "40 ANIMAUX à deviner en 5 secondes chacun, du plus facile au plus impossible. 8 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Crée ton propre quiz gratuit en 2 minutes : https://youqwiz.com/quiz-du-jour/2026-12-31-animaux\n🔔 Abonne-toi : un quiz par jour à 17 h 30.\n\n#quiz #animaux #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n02:25 Niveau moyen\n04:51 Niveau difficile\n07:34 Niveau impossible\n10:39 Ton score\n10:53 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "animaux",
+   "quiz animaux",
+   "devine l'animal",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Devine",
+   "line2": "40 ANIMAUX",
+   "emoji": "🐙",
+   "sticker": "99 % ÉCHOUENT",
+   "layouts": [
+    0,
+    2
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Tu tiens combien de questions ? 😱 Devine 40 ANIMAUX #Shorts",
+  "shortDescription": "Tu veux la réponse ? Elle est dans la vidéo complète (40 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "TU TIENS 8 QUESTIONS ?",
+   "line": "3 secondes chacune ⏱️"
+  },
+  "short2": {
+   "title": "Mode EXPERT activé 🧠🔥 Devine 40 ANIMAUX #Shorts",
+   "description": "Vidéo complète avec les 40 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "MODE EXPERT",
+   "line": "les 8 questions que personne n'a 👑"
+  },
+  "short3": {
+   "title": "Personne ne finit celui-là 😱 Devine 40 ANIMAUX #Shorts",
+   "description": "Vidéo complète avec les 40 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU PASSES LA 5e ?",
+   "line": "niveau moyen-difficile 😏"
+  },
+  "social": {
+   "caption": "Seuls les vrais experts passent la 8e 😏 Devine 40 ANIMAUX",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "animaux",
+    "quizanimaux"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 145.63333333333333,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 291.9,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 454.1333333333333,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 639.5333333333333,
+    "title": "Ton score"
+   },
+   {
+    "at": 653.5333333333333,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/1dc6cc820acd47d2.mp3",
+   "sec": 2.192313,
+   "text": "Niveau facile. Tranquille pour commencer.",
+   "words": [
+    [
+     "Niveau",
+     0.221,
+     0.289
+    ],
+    [
+     "facile.",
+     0.354,
+     1.044
+    ],
+    [
+     "Tranquille",
+     1.104,
+     1.497
+    ],
+    [
+     "pour",
+     1.542,
+     1.723
+    ],
+    [
+     "commencer.",
+     1.738,
+     2.176
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/74ae1232019170eb.mp3",
+   "sec": 1.949456,
+   "text": "Niveau moyen. Ça se corse !",
+   "words": [
+    [
+     "Niveau",
+     0.117,
+     0.359
+    ],
+    [
+     "moyen.",
+     0.422,
+     0.812
+    ],
+    [
+     "Ça",
+     1.038,
+     1.34
+    ],
+    [
+     "se",
+     1.365,
+     1.415
+    ],
+    [
+     "corse",
+     1.472,
+     1.868
+    ],
+    [
+     "!",
+     1.906,
+     1.944
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/d3bd957d532e8868.mp3",
+   "sec": 4.910317,
+   "text": "Niveau difficile. Ici, beaucoup abandonnent. Pas toi, j'espère.",
+   "words": [
+    [
+     "Niveau",
+     0.136,
+     0.377
+    ],
+    [
+     "difficile.",
+     0.445,
+     1.132
+    ],
+    [
+     "Ici,",
+     1.396,
+     1.887
+    ],
+    [
+     "beaucoup",
+     1.954,
+     2.491
+    ],
+    [
+     "abandonnent.",
+     2.547,
+     3.358
+    ],
+    [
+     "Pas",
+     3.425,
+     3.623
+    ],
+    [
+     "toi,",
+     3.679,
+     3.887
+    ],
+    [
+     "j'espère.",
+     3.906,
+     4.453
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/978dc0ef4036d7a4.mp3",
+   "sec": 3.086417,
+   "text": "Niveau impossible. Seuls les génies…",
+   "words": [
+    [
+     "Niveau",
+     0.051,
+     0.436
+    ],
+    [
+     "impossible.",
+     0.539,
+     1.832
+    ],
+    [
+     "Seuls",
+     1.92,
+     2.247
+    ],
+    [
+     "les",
+     2.304,
+     2.474
+    ],
+    [
+     "génies…",
+     2.568,
+     3.077
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/67848db59130f312.mp3",
+   "sec": 8.157664,
+   "text": "C'est l'heure des comptes ! Ton score en commentaire : le meilleur de la journée est félicité demain, et le champion de la semaine passe lundi !",
+   "words": [
+    [
+     "C'est",
+     0.181,
+     0.226
+    ],
+    [
+     "l'heure",
+     0.264,
+     0.528
+    ],
+    [
+     "des",
+     0.547,
+     0.604
+    ],
+    [
+     "comptes",
+     0.679,
+     1.132
+    ],
+    [
+     "!",
+     1.358,
+     1.585
+    ],
+    [
+     "Ton",
+     1.623,
+     1.736
+    ],
+    [
+     "score",
+     1.786,
+     2.038
+    ],
+    [
+     "en",
+     2.088,
+     2.189
+    ],
+    [
+     "commentaire",
+     2.233,
+     2.717
+    ],
+    [
+     ":",
+     2.906,
+     3.094
+    ],
+    [
+     "le",
+     3.12,
+     3.17
+    ],
+    [
+     "meilleur",
+     3.228,
+     3.698
+    ],
+    [
+     "de",
+     3.724,
+     3.774
+    ],
+    [
+     "la",
+     3.799,
+     3.849
+    ],
+    [
+     "journée",
+     3.906,
+     4.302
+    ],
+    [
+     "est",
+     4.396,
+     4.679
+    ],
+    [
+     "félicité",
+     4.729,
+     5.208
+    ],
+    [
+     "demain,",
+     5.264,
+     5.962
+    ],
+    [
+     "et",
+     6.012,
+     6.113
+    ],
+    [
+     "le",
+     6.139,
+     6.189
+    ],
+    [
+     "champion",
+     6.239,
+     6.642
+    ],
+    [
+     "de",
+     6.667,
+     6.717
+    ],
+    [
+     "la",
+     6.742,
+     6.792
+    ],
+    [
+     "semaine",
+     6.877,
+     7.472
+    ],
+    [
+     "passe",
+     7.509,
+     7.698
+    ],
+    [
+     "lundi",
+     7.736,
+     8
+    ],
+    [
+     "!",
+     8.075,
+     8.151
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/5cec8bd05b611852.mp3",
+   "sec": 2.635941,
+   "text": "Pas encore abonné ? Un clic, et tu ne rates plus rien.",
+   "words": [
+    [
+     "Pas",
+     0.039,
+     0.062
+    ],
+    [
+     "encore",
+     0.094,
+     0.288
+    ],
+    [
+     "abonné",
+     0.338,
+     0.666
+    ],
+    [
+     "?",
+     0.854,
+     1.043
+    ],
+    [
+     "Un",
+     1.093,
+     1.194
+    ],
+    [
+     "clic,",
+     1.254,
+     1.571
+    ],
+    [
+     "et",
+     1.621,
+     1.722
+    ],
+    [
+     "tu",
+     1.772,
+     1.873
+    ],
+    [
+     "ne",
+     1.899,
+     1.949
+    ],
+    [
+     "rates",
+     1.974,
+     2.099
+    ],
+    [
+     "plus",
+     2.13,
+     2.25
+    ],
+    [
+     "rien.",
+     2.311,
+     2.628
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/1f9992e0720603a7.mp3",
+   "sec": 4.003152,
+   "text": "Un nouveau quiz chaque jour. Abonne-toi, active la cloche, et à demain !",
+   "words": [
+    [
+     "Un",
+     0.065,
+     0.075
+    ],
+    [
+     "nouveau",
+     0.123,
+     0.453
+    ],
+    [
+     "quiz",
+     0.543,
+     0.906
+    ],
+    [
+     "chaque",
+     0.938,
+     1.132
+    ],
+    [
+     "jour.",
+     1.208,
+     1.585
+    ],
+    [
+     "Abonne-toi,",
+     1.686,
+     2.491
+    ],
+    [
+     "active",
+     2.534,
+     2.792
+    ],
+    [
+     "la",
+     2.818,
+     2.868
+    ],
+    [
+     "cloche,",
+     2.925,
+     3.472
+    ],
+    [
+     "et",
+     3.497,
+     3.547
+    ],
+    [
+     "à",
+     3.585,
+     3.623
+    ],
+    [
+     "demain",
+     3.66,
+     3.849
+    ],
+    [
+     "!",
+     3.925,
+     4
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/2db53caf0499817c.mp3",
+   "sec": 3.019819,
+   "text": "Content de te revoir sur YouQwiz ! Bon jeudi ! On joue ?",
+   "words": [
+    [
+     "Content",
+     0.249,
+     0.315
+    ],
+    [
+     "de",
+     0.34,
+     0.39
+    ],
+    [
+     "te",
+     0.44,
+     0.541
+    ],
+    [
+     "revoir",
+     0.567,
+     0.843
+    ],
+    [
+     "sur",
+     0.862,
+     0.919
+    ],
+    [
+     "YouQwiz",
+     0.975,
+     1.447
+    ],
+    [
+     "!",
+     1.598,
+     1.749
+    ],
+    [
+     "Bon",
+     1.787,
+     1.9
+    ],
+    [
+     "jeudi",
+     1.95,
+     2.202
+    ],
+    [
+     "!",
+     2.39,
+     2.579
+    ],
+    [
+     "On",
+     2.605,
+     2.655
+    ],
+    [
+     "joue",
+     2.711,
+     2.957
+    ],
+    [
+     "?",
+     2.994,
+     3.032
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-31-animaux/intro.mp3",
+   "sec": 3.161882,
+   "text": "Devine 40 Animaux ! Allez, montre-moi ce que tu vaux !",
+   "words": [
+    [
+     "Devine",
+     0.115,
+     0.364
+    ],
+    [
+     "40",
+     0.666,
+     0.968
+    ],
+    [
+     "Animaux",
+     1.018,
+     1.345
+    ],
+    [
+     "!",
+     1.534,
+     1.722
+    ],
+    [
+     "Allez,",
+     1.748,
+     2.024
+    ],
+    [
+     "montre-moi",
+     2.1,
+     2.628
+    ],
+    [
+     "ce",
+     2.653,
+     2.703
+    ],
+    [
+     "que",
+     2.722,
+     2.779
+    ],
+    [
+     "tu",
+     2.829,
+     2.93
+    ],
+    [
+     "vaux",
+     2.955,
+     3.081
+    ],
+    [
+     "!",
+     3.118,
+     3.156
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/75e81ef3c4db3369.mp3",
+   "sec": 4.464807,
+   "text": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive.",
+   "words": [
+    [
+     "Défie",
+     0.139,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "proches",
+     0.509,
+     0.83
+    ],
+    [
+     "sur",
+     0.849,
+     0.906
+    ],
+    [
+     "youqwiz",
+     0.981,
+     1.358
+    ],
+    [
+     "point",
+     1.384,
+     1.509
+    ],
+    [
+     "com",
+     1.604,
+     1.887
+    ],
+    [
+     ":",
+     2.038,
+     2.189
+    ],
+    [
+     "le",
+     2.264,
+     2.415
+    ],
+    [
+     "quiz",
+     2.46,
+     2.642
+    ],
+    [
+     "du",
+     2.692,
+     2.792
+    ],
+    [
+     "jour,",
+     2.853,
+     3.245
+    ],
+    [
+     "en",
+     3.295,
+     3.396
+    ],
+    [
+     "version",
+     3.443,
+     3.774
+    ],
+    [
+     "interactive.",
+     3.824,
+     4.453
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/7b54f11b901372ae.mp3",
+   "sec": 4.389637,
+   "text": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !",
+   "words": [
+    [
+     "Ne",
+     0.131,
+     0.151
+    ],
+    [
+     "t'arrête",
+     0.189,
+     0.453
+    ],
+    [
+     "pas",
+     0.491,
+     0.604
+    ],
+    [
+     "là",
+     0.654,
+     0.755
+    ],
+    [
+     ":",
+     0.906,
+     1.057
+    ],
+    [
+     "ton",
+     1.094,
+     1.208
+    ],
+    [
+     "prochain",
+     1.264,
+     1.585
+    ],
+    [
+     "quiz",
+     1.675,
+     2.038
+    ],
+    [
+     "est",
+     2.094,
+     2.264
+    ],
+    [
+     "juste",
+     2.314,
+     2.566
+    ],
+    [
+     "ici,",
+     2.642,
+     3.245
+    ],
+    [
+     "clique",
+     3.289,
+     3.547
+    ],
+    [
+     "sur",
+     3.585,
+     3.698
+    ],
+    [
+     "une",
+     3.736,
+     3.849
+    ],
+    [
+     "des",
+     3.868,
+     3.925
+    ],
+    [
+     "vidéos",
+     3.978,
+     4.302
+    ],
+    [
+     "!",
+     4.34,
+     4.377
+    ]
+   ]
+  }
+ }
+}
