@@ -1,0 +1,5050 @@
+{
+ "id": "2026-12-31-maths",
+ "pillar": "devine",
+ "template": "DevineEn3s",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 0,
+ "style": {
+  "pattern": "stars",
+  "timer": "ring",
+  "reveal": "pop",
+  "card": "round",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Échauffe tes neurones, c'est parti !",
+   "voice": "Content de te revoir sur YouQwiz ! Échauffe tes neurones, c'est parti !"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "👇 Ton score en commentaire, le meilleur passe lundi",
+  "subscribe": {
+   "title": "Abonne-toi et active la cloche",
+   "sub": "pour être prévenu gratuitement du prochain quiz 🎁",
+   "voice": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !"
+  },
+  "levels": {
+   "facile": {
+    "card": "Tranquille pour commencer ☕",
+    "voice": "Niveau facile. Tranquille pour commencer."
+   },
+   "moyen": {
+    "card": "Les choses sérieuses commencent 💪",
+    "voice": "Niveau moyen. Les choses sérieuses commencent."
+   },
+   "difficile": {
+    "card": "Accroche-toi 😰",
+    "voice": "Niveau difficile. Accroche-toi !"
+   },
+   "impossible": {
+    "card": "Seuls les génies 🧠",
+    "voice": "Niveau impossible. Seuls les génies…"
+   }
+  },
+  "scoreVoice": "Compte tes points, écris ton score juste en dessous : le meilleur score est félicité dès demain !",
+  "outro": {
+   "title": "Merci d'avoir joué 🙏",
+   "voice": "Merci d'avoir joué. Le prochain quiz arrive demain à la même heure."
+  },
+  "packshot": {
+   "headline": "Teste tes amis : qui te connaît VRAIMENT ?",
+   "sub": "ton quiz perso en 2 minutes, gratuit 🎁",
+   "cta": "👉 youqwiz.com",
+   "voice": "Teste tes amis : qui te connaît vraiment ? Crée ton quiz perso en deux minutes, gratuit, sur youqwiz point com."
+  },
+  "rule": "Trouve le résultat avant la fin du chrono 🧮 et compte tes points ⭐",
+  "ruleVoice": "Trouve le résultat avant la fin du chrono, et compte tes points !",
+  "nextQuizVoice": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !"
+ },
+ "title": "Défi CALCULS 🧮➕✖️ 47 questions, 4 niveaux, un seul génie",
+ "question": "Calcule en 5 secondes ! 🧮",
+ "intro": {
+  "hook": "47 CALCULS en 5 secondes",
+  "sub": "Du facile à l'impossible, en 5 secondes 🔥"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "text",
+    "value": "27 + 4"
+   },
+   "answer": "31",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/a804c89e08e11cc9.mp3",
+     "sec": 2.348844,
+     "text": "Première question, montre-moi ce que tu vaux !",
+     "words": [
+      [
+       "Première",
+       0.126,
+       0.226
+      ],
+      [
+       "question,",
+       0.268,
+       1.057
+      ],
+      [
+       "montre-moi",
+       1.102,
+       1.585
+      ],
+      [
+       "ce",
+       1.635,
+       1.736
+      ],
+      [
+       "que",
+       1.755,
+       1.811
+      ],
+      [
+       "tu",
+       1.887,
+       2.038
+      ],
+      [
+       "vaux",
+       2.088,
+       2.264
+      ],
+      [
+       "!",
+       2.302,
+       2.34
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/0-a.mp3",
+     "sec": 1.817098,
+     "text": "Bravo si tu as dit 31.",
+     "words": [
+      [
+       "Bravo",
+       0.139,
+       0.453
+      ],
+      [
+       "si",
+       0.554,
+       0.755
+      ],
+      [
+       "tu",
+       0.805,
+       0.906
+      ],
+      [
+       "as",
+       0.931,
+       0.981
+      ],
+      [
+       "dit",
+       1.019,
+       1.132
+      ],
+      [
+       "31.",
+       1.208,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "18 − 15"
+   },
+   "answer": "3",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0e8964525b225b65.mp3",
+     "sec": 0.838073,
+     "text": "Je t'écoute.",
+     "words": [
+      [
+       "Je",
+       0.101,
+       0.151
+      ],
+      [
+       "t'écoute.",
+       0.189,
+       0.83
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/1-a.mp3",
+     "sec": 1.574853,
+     "text": "Réponse : 3.",
+     "words": [
+      [
+       "Réponse",
+       0.131,
+       0.528
+      ],
+      [
+       ":",
+       0.83,
+       1.132
+      ],
+      [
+       "3.",
+       1.283,
+       1.585
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "4 + 27"
+   },
+   "answer": "31",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/2-a.mp3",
+     "sec": 1.012268,
+     "text": "31 !",
+     "words": [
+      [
+       "31",
+       0.527,
+       0.64
+      ],
+      [
+       "!",
+       0.942,
+       1.017
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "16 + 17"
+   },
+   "answer": "33",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/3-a.mp3",
+     "sec": 1.670476,
+     "text": "Eh oui, 33 !",
+     "words": [
+      [
+       "Eh",
+       0.073,
+       0.085
+      ],
+      [
+       "oui,",
+       0.142,
+       0.614
+      ],
+      [
+       "33",
+       0.878,
+       1.142
+      ],
+      [
+       "!",
+       1.368,
+       1.595
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "30 + 40"
+   },
+   "answer": "70",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/4-a.mp3",
+     "sec": 2.043628,
+     "text": "Bravo si tu as dit 70.",
+     "words": [
+      [
+       "Bravo",
+       0.366,
+       0.441
+      ],
+      [
+       "si",
+       0.491,
+       0.592
+      ],
+      [
+       "tu",
+       0.642,
+       0.743
+      ],
+      [
+       "as",
+       0.768,
+       0.818
+      ],
+      [
+       "dit",
+       0.875,
+       1.045
+      ],
+      [
+       "70.",
+       1.196,
+       2.026
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "25 − 20"
+   },
+   "answer": "5",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/d0332425686cefde.mp3",
+     "sec": 1.128934,
+     "text": "À toi.",
+     "words": [
+      [
+       "À",
+       0,
+       0.006
+      ],
+      [
+       "toi.",
+       0.1,
+       1.138
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/5-a.mp3",
+     "sec": 1.653878,
+     "text": "Réponse : 5.",
+     "words": [
+      [
+       "Réponse",
+       0.115,
+       0.588
+      ],
+      [
+       ":",
+       0.852,
+       1.116
+      ],
+      [
+       "5.",
+       1.192,
+       1.644
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "2 × 7"
+   },
+   "answer": "14",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/6-a.mp3",
+     "sec": 1.141859,
+     "text": "C'est 14.",
+     "words": [
+      [
+       "C'est",
+       0.187,
+       0.255
+      ],
+      [
+       "14.",
+       0.557,
+       1.01
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "30 + 11"
+   },
+   "answer": "41",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/4b286127aadc1be5.mp3",
+     "sec": 0.983741,
+     "text": "Suivant !",
+     "words": [
+      [
+       "Suivant",
+       0.1,
+       0.346
+      ],
+      [
+       "!",
+       0.874,
+       0.95
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/7-a.mp3",
+     "sec": 1.237166,
+     "text": "41 !",
+     "words": [
+      [
+       "41",
+       0.019,
+       0.698
+      ],
+      [
+       "!",
+       0.774,
+       1.227
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "3 × 8"
+   },
+   "answer": "24",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2b76a4ce3cff8b7b.mp3",
+     "sec": 1.058776,
+     "text": "Et celui-ci ?",
+     "words": [
+      [
+       "Et",
+       0.065,
+       0.075
+      ],
+      [
+       "celui-ci",
+       0.125,
+       0.528
+      ],
+      [
+       "?",
+       0.604,
+       0.679
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/8-a.mp3",
+     "sec": 1.611338,
+     "text": "Bravo si tu as dit 24.",
+     "words": [
+      [
+       "Bravo",
+       0.071,
+       0.322
+      ],
+      [
+       "si",
+       0.398,
+       0.549
+      ],
+      [
+       "tu",
+       0.599,
+       0.7
+      ],
+      [
+       "as",
+       0.725,
+       0.775
+      ],
+      [
+       "dit",
+       0.813,
+       0.926
+      ],
+      [
+       "24.",
+       1.002,
+       1.606
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "90 + 30"
+   },
+   "answer": "120",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3cff941df92e60ac.mp3",
+     "sec": 2.503424,
+     "text": "Déjà la question 10 ! Tu tiens le rythme ?",
+     "words": [
+      [
+       "Déjà",
+       0.151,
+       0.377
+      ],
+      [
+       "la",
+       0.427,
+       0.528
+      ],
+      [
+       "question",
+       0.57,
+       0.906
+      ],
+      [
+       "10",
+       1.094,
+       1.283
+      ],
+      [
+       "!",
+       1.415,
+       1.547
+      ],
+      [
+       "Tu",
+       1.635,
+       1.811
+      ],
+      [
+       "tiens",
+       1.837,
+       1.962
+      ],
+      [
+       "le",
+       1.988,
+       2.038
+      ],
+      [
+       "rythme",
+       2.088,
+       2.415
+      ],
+      [
+       "?",
+       2.453,
+       2.491
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/9-a.mp3",
+     "sec": 1.207914,
+     "text": "120 !",
+     "words": [
+      [
+       "120",
+       0.566,
+       0.679
+      ],
+      [
+       "!",
+       1.132,
+       1.208
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "27 + 5"
+   },
+   "answer": "32",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0e8964525b225b65.mp3",
+     "sec": 0.838073,
+     "text": "Je t'écoute.",
+     "words": [
+      [
+       "Je",
+       0.101,
+       0.151
+      ],
+      [
+       "t'écoute.",
+       0.189,
+       0.83
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/10-a.mp3",
+     "sec": 0.837302,
+     "text": "32 !",
+     "words": [
+      [
+       "32",
+       0.509,
+       0.623
+      ],
+      [
+       "!",
+       0.849,
+       1.075
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "10 + 90"
+   },
+   "answer": "100",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/11-a.mp3",
+     "sec": 1.63551,
+     "text": "Bravo si tu as dit 100.",
+     "words": [
+      [
+       "Bravo",
+       0.293,
+       0.356
+      ],
+      [
+       "si",
+       0.406,
+       0.507
+      ],
+      [
+       "tu",
+       0.557,
+       0.658
+      ],
+      [
+       "as",
+       0.708,
+       0.809
+      ],
+      [
+       "dit",
+       0.847,
+       0.96
+      ],
+      [
+       "100.",
+       1.262,
+       1.639
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "5 × 5"
+   },
+   "answer": "25",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/f5eb8e0dcc2c2a6d.mp3",
+     "sec": 1.185351,
+     "text": "Ça te dit quelque chose ?",
+     "words": [
+      [
+       "Ça",
+       0.043,
+       0.126
+      ],
+      [
+       "te",
+       0.176,
+       0.276
+      ],
+      [
+       "dit",
+       0.333,
+       0.503
+      ],
+      [
+       "quelque",
+       0.531,
+       0.729
+      ],
+      [
+       "chose",
+       0.779,
+       1.031
+      ],
+      [
+       "?",
+       1.107,
+       1.182
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/12-a.mp3",
+     "sec": 1.293991,
+     "text": "C'est 25.",
+     "words": [
+      [
+       "C'est",
+       0.065,
+       0.299
+      ],
+      [
+       "25.",
+       0.639,
+       1.507
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "50 + 20"
+   },
+   "answer": "70",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/13-a.mp3",
+     "sec": 1.977029,
+     "text": "Réponse : 70.",
+     "words": [
+      [
+       "Réponse",
+       0.138,
+       0.452
+      ],
+      [
+       ":",
+       0.716,
+       0.981
+      ],
+      [
+       "70.",
+       1.433,
+       1.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "19 + 26"
+   },
+   "answer": "45",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/14-a.mp3",
+     "sec": 1.978957,
+     "text": "Bravo si tu as dit 45.",
+     "words": [
+      [
+       "Bravo",
+       0.252,
+       0.302
+      ],
+      [
+       "si",
+       0.377,
+       0.528
+      ],
+      [
+       "tu",
+       0.578,
+       0.679
+      ],
+      [
+       "as",
+       0.705,
+       0.755
+      ],
+      [
+       "dit",
+       0.811,
+       0.981
+      ],
+      [
+       "45.",
+       1.208,
+       1.962
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "81 ÷ 9"
+   },
+   "answer": "9",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/15-a.mp3",
+     "sec": 1.564104,
+     "text": "Réponse : 9.",
+     "words": [
+      [
+       "Réponse",
+       0.112,
+       0.577
+      ],
+      [
+       ":",
+       0.841,
+       1.105
+      ],
+      [
+       "9.",
+       1.332,
+       1.558
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "7 × 8"
+   },
+   "answer": "56",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0e8964525b225b65.mp3",
+     "sec": 0.838073,
+     "text": "Je t'écoute.",
+     "words": [
+      [
+       "Je",
+       0.101,
+       0.151
+      ],
+      [
+       "t'écoute.",
+       0.189,
+       0.83
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/16-a.mp3",
+     "sec": 2.004807,
+     "text": "Eh oui, 56 !",
+     "words": [
+      [
+       "Eh",
+       0.108,
+       0.128
+      ],
+      [
+       "oui,",
+       0.222,
+       0.581
+      ],
+      [
+       "56",
+       0.807,
+       1.864
+      ],
+      [
+       "!",
+       1.939,
+       2.015
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "15 × 8"
+   },
+   "answer": "120",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/651ff52a4dfd5200.mp3",
+     "sec": 0.881882,
+     "text": "Regarde bien.",
+     "words": [
+      [
+       "Regarde",
+       0.198,
+       0.453
+      ],
+      [
+       "bien.",
+       0.498,
+       1.132
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/17-a.mp3",
+     "sec": 1.28229,
+     "text": "C'est 120.",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "120.",
+       0.377,
+       1.283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "6 + 9 + 8"
+   },
+   "answer": "23",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/18-a.mp3",
+     "sec": 1.704331,
+     "text": "Bravo si tu as dit 23.",
+     "words": [
+      [
+       "Bravo",
+       0.424,
+       0.512
+      ],
+      [
+       "si",
+       0.562,
+       0.663
+      ],
+      [
+       "tu",
+       0.713,
+       0.813
+      ],
+      [
+       "as",
+       0.839,
+       0.889
+      ],
+      [
+       "dit",
+       0.927,
+       1.04
+      ],
+      [
+       "23.",
+       1.115,
+       1.719
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "49 + 48"
+   },
+   "answer": "97",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/f249575593806a19.mp3",
+     "sec": 2.627392,
+     "text": "On passe la question 20. Compte bien tes points.",
+     "words": [
+      [
+       "On",
+       0.043,
+       0.054
+      ],
+      [
+       "passe",
+       0.117,
+       0.431
+      ],
+      [
+       "la",
+       0.457,
+       0.507
+      ],
+      [
+       "question",
+       0.541,
+       0.809
+      ],
+      [
+       "20.",
+       0.96,
+       1.186
+      ],
+      [
+       "Compte",
+       1.299,
+       1.79
+      ],
+      [
+       "bien",
+       1.835,
+       2.016
+      ],
+      [
+       "tes",
+       2.073,
+       2.243
+      ],
+      [
+       "points.",
+       2.275,
+       2.62
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/19-a.mp3",
+     "sec": 1.745442,
+     "text": "97 !",
+     "words": [
+      [
+       "97",
+       0.075,
+       1.132
+      ],
+      [
+       "!",
+       1.434,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "57 + 30"
+   },
+   "answer": "87",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/20-a.mp3",
+     "sec": 1.73127,
+     "text": "C'est 87.",
+     "words": [
+      [
+       "C'est",
+       0.17,
+       0.226
+      ],
+      [
+       "87.",
+       0.302,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "50 % de 50"
+   },
+   "answer": "25",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/68158192e987d94d.mp3",
+     "sec": 0.563152,
+     "text": "Tu l'as ?",
+     "words": [
+      [
+       "Tu",
+       0.102,
+       0.122
+      ],
+      [
+       "l'as",
+       0.16,
+       0.273
+      ],
+      [
+       "?",
+       0.462,
+       0.65
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/21-a.mp3",
+     "sec": 1.339274,
+     "text": "25 !",
+     "words": [
+      [
+       "25",
+       0.645,
+       0.796
+      ],
+      [
+       "!",
+       0.833,
+       0.871
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "20 % de 400"
+   },
+   "answer": "80",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a7d3a45a2475439.mp3",
+     "sec": 0.967596,
+     "text": "Et maintenant ?",
+     "words": [
+      [
+       "Et",
+       0.056,
+       0.066
+      ],
+      [
+       "maintenant",
+       0.1,
+       0.444
+      ],
+      [
+       "?",
+       0.708,
+       0.972
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/22-a.mp3",
+     "sec": 1.05449,
+     "text": "80 !",
+     "words": [
+      [
+       "80",
+       0.377,
+       0.679
+      ],
+      [
+       "!",
+       0.981,
+       1.057
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "66 ÷ 11"
+   },
+   "answer": "6",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/23-a.mp3",
+     "sec": 0.614898,
+     "text": "6 !",
+     "words": [
+      [
+       "6",
+       0.216,
+       0.367
+      ],
+      [
+       "!",
+       0.518,
+       0.669
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "10 % de 400"
+   },
+   "answer": "40",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/24-a.mp3",
+     "sec": 1.89254,
+     "text": "Eh oui, 40 !",
+     "words": [
+      [
+       "Eh",
+       0.128,
+       0.14
+      ],
+      [
+       "oui,",
+       0.216,
+       0.82
+      ],
+      [
+       "40",
+       0.895,
+       1.423
+      ],
+      [
+       "!",
+       1.574,
+       1.876
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "50 % de 1000"
+   },
+   "answer": "500",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/4b286127aadc1be5.mp3",
+     "sec": 0.983741,
+     "text": "Suivant !",
+     "words": [
+      [
+       "Suivant",
+       0.1,
+       0.346
+      ],
+      [
+       "!",
+       0.874,
+       0.95
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/25-a.mp3",
+     "sec": 1.713923,
+     "text": "Réponse : 500.",
+     "words": [
+      [
+       "Réponse",
+       0.165,
+       0.644
+      ],
+      [
+       ":",
+       0.908,
+       1.172
+      ],
+      [
+       "500.",
+       1.398,
+       1.7
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "20 % de 500"
+   },
+   "answer": "100",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3f3615a3e7c5b1ad.mp3",
+     "sec": 0.699206,
+     "text": "On continue.",
+     "words": [
+      [
+       "On",
+       0.026,
+       0.036
+      ],
+      [
+       "continue.",
+       0.086,
+       1.093
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/26-a.mp3",
+     "sec": 0.912857,
+     "text": "100 !",
+     "words": [
+      [
+       "100",
+       0.151,
+       0.226
+      ],
+      [
+       "!",
+       0.264,
+       0.302
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "10²"
+   },
+   "answer": "100",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/27-a.mp3",
+     "sec": 1.423832,
+     "text": "Réponse : 100.",
+     "words": [
+      [
+       "Réponse",
+       0.12,
+       0.586
+      ],
+      [
+       ":",
+       0.85,
+       1.114
+      ],
+      [
+       "100.",
+       1.227,
+       1.416
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "5 + 4 + 9"
+   },
+   "answer": "18",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/28-a.mp3",
+     "sec": 2.013356,
+     "text": "Eh oui, 18 !",
+     "words": [
+      [
+       "Eh",
+       0.227,
+       0.267
+      ],
+      [
+       "oui,",
+       0.343,
+       0.796
+      ],
+      [
+       "18",
+       0.947,
+       1.55
+      ],
+      [
+       "!",
+       1.588,
+       1.626
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "488 + 254"
+   },
+   "answer": "742",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6c46ef74da4efaac.mp3",
+     "sec": 2.505918,
+     "text": "Déjà la question 30 ! Tu tiens le rythme ?",
+     "words": [
+      [
+       "Déjà",
+       0.2,
+       0.313
+      ],
+      [
+       "la",
+       0.363,
+       0.464
+      ],
+      [
+       "question",
+       0.498,
+       0.766
+      ],
+      [
+       "30",
+       0.841,
+       1.219
+      ],
+      [
+       "!",
+       1.407,
+       1.596
+      ],
+      [
+       "Tu",
+       1.621,
+       1.671
+      ],
+      [
+       "tiens",
+       1.721,
+       1.898
+      ],
+      [
+       "le",
+       1.923,
+       1.973
+      ],
+      [
+       "rythme",
+       2.023,
+       2.351
+      ],
+      [
+       "?",
+       2.426,
+       2.502
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/29-a.mp3",
+     "sec": 2.417279,
+     "text": "Bravo si tu as dit 742.",
+     "words": [
+      [
+       "Bravo",
+       0.362,
+       0.441
+      ],
+      [
+       "si",
+       0.541,
+       0.742
+      ],
+      [
+       "tu",
+       0.792,
+       0.893
+      ],
+      [
+       "as",
+       0.919,
+       0.969
+      ],
+      [
+       "dit",
+       1.025,
+       1.195
+      ],
+      [
+       "742.",
+       1.346,
+       2.403
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "30 % de 640"
+   },
+   "answer": "192",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/0a25891246b62386.mp3",
+     "sec": 0.988481,
+     "text": "Celui-là ?",
+     "words": [
+      [
+       "Celui-là",
+       0.198,
+       0.453
+      ],
+      [
+       "?",
+       0.717,
+       0.981
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/30-a.mp3",
+     "sec": 1.486236,
+     "text": "C'est 192.",
+     "words": [
+      [
+       "C'est",
+       0.11,
+       0.133
+      ],
+      [
+       "192.",
+       0.208,
+       1.491
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "60 % de 360"
+   },
+   "answer": "216",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/31-a.mp3",
+     "sec": 2.236599,
+     "text": "Réponse : 216.",
+     "words": [
+      [
+       "Réponse",
+       0.158,
+       0.561
+      ],
+      [
+       ":",
+       0.938,
+       1.316
+      ],
+      [
+       "216.",
+       1.731,
+       2.221
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "40 + 16 + 10"
+   },
+   "answer": "66",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/903359a06dc52503.mp3",
+     "sec": 2.198662,
+     "text": "Prends ton temps, enfin, pas trop.",
+     "words": [
+      [
+       "Prends",
+       0.064,
+       0.151
+      ],
+      [
+       "ton",
+       0.208,
+       0.377
+      ],
+      [
+       "temps,",
+       0.453,
+       1.057
+      ],
+      [
+       "enfin,",
+       1.107,
+       1.509
+      ],
+      [
+       "pas",
+       1.566,
+       1.736
+      ],
+      [
+       "trop.",
+       1.796,
+       2.189
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/32-a.mp3",
+     "sec": 1.849728,
+     "text": "Eh oui, 66 !",
+     "words": [
+      [
+       "Eh",
+       0.076,
+       0.096
+      ],
+      [
+       "oui,",
+       0.153,
+       0.776
+      ],
+      [
+       "66",
+       0.851,
+       1.681
+      ],
+      [
+       "!",
+       1.757,
+       1.832
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "13²"
+   },
+   "answer": "169",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/33-a.mp3",
+     "sec": 1.65941,
+     "text": "169 !",
+     "words": [
+      [
+       "169",
+       0.064,
+       1.347
+      ],
+      [
+       "!",
+       1.384,
+       1.422
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "20²"
+   },
+   "answer": "400",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/34-a.mp3",
+     "sec": 1.128367,
+     "text": "C'est 400.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "400.",
+       0.302,
+       1.132
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "37 + 49 + 34"
+   },
+   "answer": "120",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6d760cdd0ca9cfe0.mp3",
+     "sec": 1.291497,
+     "text": "Encore un.",
+     "words": [
+      [
+       "Encore",
+       0.25,
+       0.302
+      ],
+      [
+       "un.",
+       0.377,
+       1.283
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/35-a.mp3",
+     "sec": 1.224331,
+     "text": "C'est 120.",
+     "words": [
+      [
+       "C'est",
+       0.234,
+       0.302
+      ],
+      [
+       "120.",
+       0.377,
+       1.509
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "441 ÷ 21"
+   },
+   "answer": "21",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3efc1bb55dc3456e.mp3",
+     "sec": 1.202834,
+     "text": "Peu de gens l'ont.",
+     "words": [
+      [
+       "Peu",
+       0.065,
+       0.151
+      ],
+      [
+       "de",
+       0.201,
+       0.302
+      ],
+      [
+       "gens",
+       0.347,
+       0.528
+      ],
+      [
+       "l'ont.",
+       0.566,
+       1.208
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/36-a.mp3",
+     "sec": 1.501769,
+     "text": "Eh oui, 21 !",
+     "words": [
+      [
+       "Eh",
+       0.072,
+       0.084
+      ],
+      [
+       "oui,",
+       0.159,
+       0.688
+      ],
+      [
+       "21",
+       0.763,
+       1.292
+      ],
+      [
+       "!",
+       1.518,
+       1.744
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "53 + 34 + 49"
+   },
+   "answer": "136",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2e3845a35466223f.mp3",
+     "sec": 1.666712,
+     "text": "Calcule en 5 secondes !",
+     "words": [
+      [
+       "Calcule",
+       0.199,
+       0.396
+      ],
+      [
+       "en",
+       0.446,
+       0.547
+      ],
+      [
+       "5",
+       0.622,
+       0.773
+      ],
+      [
+       "secondes",
+       0.827,
+       1.188
+      ],
+      [
+       "!",
+       1.207,
+       1.226
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/37-a.mp3",
+     "sec": 1.513152,
+     "text": "136 !",
+     "words": [
+      [
+       "136",
+       0.073,
+       1.13
+      ],
+      [
+       "!",
+       1.281,
+       1.432
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "455 + 236"
+   },
+   "answer": "691",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/2b76a4ce3cff8b7b.mp3",
+     "sec": 1.058776,
+     "text": "Et celui-ci ?",
+     "words": [
+      [
+       "Et",
+       0.065,
+       0.075
+      ],
+      [
+       "celui-ci",
+       0.125,
+       0.528
+      ],
+      [
+       "?",
+       0.604,
+       0.679
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/38-a.mp3",
+     "sec": 2.706939,
+     "text": "Bravo si tu as dit 691.",
+     "words": [
+      [
+       "Bravo",
+       0.355,
+       0.43
+      ],
+      [
+       "si",
+       0.506,
+       0.657
+      ],
+      [
+       "tu",
+       0.707,
+       0.808
+      ],
+      [
+       "as",
+       0.858,
+       0.959
+      ],
+      [
+       "dit",
+       1.015,
+       1.185
+      ],
+      [
+       "691.",
+       1.412,
+       2.695
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "21 + 57 + 31"
+   },
+   "answer": "109",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7be684c98837f952.mp3",
+     "sec": 2.762063,
+     "text": "On passe la question 40. Compte bien tes points.",
+     "words": [
+      [
+       "On",
+       0.052,
+       0.063
+      ],
+      [
+       "passe",
+       0.126,
+       0.44
+      ],
+      [
+       "la",
+       0.465,
+       0.515
+      ],
+      [
+       "question",
+       0.549,
+       0.817
+      ],
+      [
+       "40.",
+       0.893,
+       1.534
+      ],
+      [
+       "Compte",
+       1.581,
+       1.798
+      ],
+      [
+       "bien",
+       1.859,
+       2.1
+      ],
+      [
+       "tes",
+       2.157,
+       2.327
+      ],
+      [
+       "points.",
+       2.359,
+       2.78
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/39-a.mp3",
+     "sec": 1.915034,
+     "text": "Eh oui, 109 !",
+     "words": [
+      [
+       "Eh",
+       0.208,
+       0.246
+      ],
+      [
+       "oui,",
+       0.321,
+       0.623
+      ],
+      [
+       "109",
+       0.774,
+       1.378
+      ],
+      [
+       "!",
+       1.642,
+       1.906
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "31²"
+   },
+   "answer": "961",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/6477915e063378b9.mp3",
+     "sec": 1.274218,
+     "text": "Respect si tu l'as.",
+     "words": [
+      [
+       "Respect",
+       0.482,
+       0.597
+      ],
+      [
+       "si",
+       0.647,
+       0.748
+      ],
+      [
+       "tu",
+       0.798,
+       0.899
+      ],
+      [
+       "l'as.",
+       0.936,
+       1.578
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/40-a.mp3",
+     "sec": 1.571474,
+     "text": "961 !",
+     "words": [
+      [
+       "961",
+       0.212,
+       1.117
+      ],
+      [
+       "!",
+       1.306,
+       1.495
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "648 ÷ 27"
+   },
+   "answer": "24",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7c4d3be41931bc81.mp3",
+     "sec": 2.040408,
+     "text": "Celui-là, il est vicieux.",
+     "words": [
+      [
+       "Celui-là,",
+       0.257,
+       1.057
+      ],
+      [
+       "il",
+       1.107,
+       1.208
+      ],
+      [
+       "est",
+       1.264,
+       1.434
+      ],
+      [
+       "vicieux.",
+       1.491,
+       2.038
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/41-a.mp3",
+     "sec": 1.89161,
+     "text": "Eh oui, 24 !",
+     "words": [
+      [
+       "Eh",
+       0.113,
+       0.143
+      ],
+      [
+       "oui,",
+       0.2,
+       0.52
+      ],
+      [
+       "24",
+       0.747,
+       1.351
+      ],
+      [
+       "!",
+       1.804,
+       1.879
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "24²"
+   },
+   "answer": "576",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/5b74d8c4d33a1ad7.mp3",
+     "sec": 0.911179,
+     "text": "Tu le connais ?",
+     "words": [
+      [
+       "Tu",
+       0.015,
+       0.027
+      ],
+      [
+       "le",
+       0.053,
+       0.103
+      ],
+      [
+       "connais",
+       0.148,
+       0.405
+      ],
+      [
+       "?",
+       0.857,
+       0.933
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/42-a.mp3",
+     "sec": 1.536395,
+     "text": "C'est 576.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.226
+      ],
+      [
+       "576.",
+       0.377,
+       1.66
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "85 % de 2400"
+   },
+   "answer": "2 040",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/353e32743d4b4fc4.mp3",
+     "sec": 2.581247,
+     "text": "Attention, celui-là piège tout le monde.",
+     "words": [
+      [
+       "Attention,",
+       0.426,
+       0.981
+      ],
+      [
+       "celui-là",
+       1.031,
+       1.434
+      ],
+      [
+       "piège",
+       1.528,
+       1.887
+      ],
+      [
+       "tout",
+       1.917,
+       2.038
+      ],
+      [
+       "le",
+       2.063,
+       2.113
+      ],
+      [
+       "monde.",
+       2.163,
+       2.566
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/43-a.mp3",
+     "sec": 1.918209,
+     "text": "Eh oui, 2 040 !",
+     "words": [
+      [
+       "Eh",
+       0.016,
+       0.026
+      ],
+      [
+       "oui,",
+       0.083,
+       0.63
+      ],
+      [
+       "2",
+       0.705,
+       0.856
+      ],
+      [
+       "040",
+       0.932,
+       1.536
+      ],
+      [
+       "!",
+       1.837,
+       1.913
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "4818 − 516"
+   },
+   "answer": "4 302",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/7824a50440fc0e93.mp3",
+     "sec": 0.959456,
+     "text": "Accroche-toi.",
+     "words": [
+      [
+       "Accroche-toi.",
+       0.108,
+       0.583
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/44-a.mp3",
+     "sec": 1.733084,
+     "text": "C'est 4 302.",
+     "words": [
+      [
+       "C'est",
+       0.113,
+       0.151
+      ],
+      [
+       "4",
+       0.226,
+       0.453
+      ],
+      [
+       "302.",
+       0.679,
+       1.736
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "22²"
+   },
+   "answer": "484",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/3f3615a3e7c5b1ad.mp3",
+     "sec": 0.699206,
+     "text": "On continue.",
+     "words": [
+      [
+       "On",
+       0.026,
+       0.036
+      ],
+      [
+       "continue.",
+       0.086,
+       1.093
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/45-a.mp3",
+     "sec": 1.800317,
+     "text": "C'est 484.",
+     "words": [
+      [
+       "C'est",
+       0.132,
+       0.302
+      ],
+      [
+       "484.",
+       0.906,
+       1.811
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "prompt": {
+    "type": "text",
+    "value": "25²"
+   },
+   "answer": "625",
+   "level": "impossible",
+   "voice": {
+    "q": {
+     "src": "tts-cache/893175d7a9b04258.mp3",
+     "sec": 2.263515,
+     "text": "Allez, la dernière.",
+     "words": [
+      [
+       "Allez,",
+       0.139,
+       0.377
+      ],
+      [
+       "la",
+       0.478,
+       0.679
+      ],
+      [
+       "dernière.",
+       0.738,
+       2.264
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/46-a.mp3",
+     "sec": 1.4378,
+     "text": "C'est 625.",
+     "words": [
+      [
+       "C'est",
+       0.181,
+       0.226
+      ],
+      [
+       "625.",
+       0.377,
+       1.434
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "interludes": [
+  {
+   "type": "vf",
+   "q": "Le nombre 100 est un nombre carré.",
+   "answer": true,
+   "fact": "Un nombre carré, comme 1, 4, 9 ou 16, peut se dessiner avec des points rangés en carré.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-maths/i0-q.mp3",
+     "sec": 4.951746,
+     "text": "On souffle une seconde. Vrai ou faux : Le nombre 100 est un nombre carré.",
+     "words": [
+      [
+       "On",
+       0.029,
+       0.039
+      ],
+      [
+       "souffle",
+       0.096,
+       0.492
+      ],
+      [
+       "une",
+       0.549,
+       0.719
+      ],
+      [
+       "seconde.",
+       0.794,
+       1.323
+      ],
+      [
+       "Vrai",
+       1.549,
+       1.926
+      ],
+      [
+       "ou",
+       1.952,
+       2.002
+      ],
+      [
+       "faux",
+       2.062,
+       2.304
+      ],
+      [
+       ":",
+       2.492,
+       2.681
+      ],
+      [
+       "Le",
+       2.731,
+       2.832
+      ],
+      [
+       "nombre",
+       2.897,
+       3.285
+      ],
+      [
+       "100",
+       3.436,
+       3.738
+      ],
+      [
+       "est",
+       3.813,
+       4.039
+      ],
+      [
+       "un",
+       4.065,
+       4.115
+      ],
+      [
+       "nombre",
+       4.158,
+       4.417
+      ],
+      [
+       "carré.",
+       4.492,
+       4.945
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/i0-a.mp3",
+     "sec": 1.520363,
+     "text": "Eh oui, c'est vrai.",
+     "words": [
+      [
+       "Eh",
+       0.116,
+       0.146
+      ],
+      [
+       "oui,",
+       0.203,
+       0.448
+      ],
+      [
+       "c'est",
+       0.524,
+       0.75
+      ],
+      [
+       "vrai.",
+       0.795,
+       1.127
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-maths/i0-f.mp3",
+     "sec": 7.959819,
+     "text": "Et pour la culture : Un nombre carré, comme 1, 4, 9 ou 16, peut se dessiner avec des points rangés en carré.",
+     "words": [
+      [
+       "Et",
+       0.013,
+       0.024
+      ],
+      [
+       "pour",
+       0.054,
+       0.175
+      ],
+      [
+       "la",
+       0.2,
+       0.25
+      ],
+      [
+       "culture",
+       0.316,
+       0.778
+      ],
+      [
+       ":",
+       0.967,
+       1.156
+      ],
+      [
+       "Un",
+       1.206,
+       1.307
+      ],
+      [
+       "nombre",
+       1.35,
+       1.609
+      ],
+      [
+       "carré,",
+       1.684,
+       2.363
+      ],
+      [
+       "comme",
+       2.401,
+       2.59
+      ],
+      [
+       "1,",
+       2.816,
+       3.043
+      ],
+      [
+       "4,",
+       3.269,
+       3.684
+      ],
+      [
+       "9",
+       3.797,
+       4.024
+      ],
+      [
+       "ou",
+       4.099,
+       4.25
+      ],
+      [
+       "16,",
+       4.401,
+       4.778
+      ],
+      [
+       "peut",
+       4.899,
+       5.382
+      ],
+      [
+       "se",
+       5.432,
+       5.533
+      ],
+      [
+       "dessiner",
+       5.578,
+       6.061
+      ],
+      [
+       "avec",
+       6.137,
+       6.439
+      ],
+      [
+       "des",
+       6.477,
+       6.59
+      ],
+      [
+       "points",
+       6.633,
+       6.892
+      ],
+      [
+       "rangés",
+       6.967,
+       7.344
+      ],
+      [
+       "en",
+       7.394,
+       7.495
+      ],
+      [
+       "carré.",
+       7.541,
+       7.948
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Quel nombre est surnommé le nombre d'or ?",
+   "choices": [
+    "1,618",
+    "3,14",
+    "2,718"
+   ],
+   "correct": 0,
+   "fact": "Il est noté avec la lettre grecque phi et on le cherche dans l'art et l'architecture.",
+   "level": "moyen",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-maths/i1-q.mp3",
+     "sec": 9.559093,
+     "text": "Une question à côté, pour le plaisir : Quel nombre est surnommé le nombre d'or : 1,618, 3,14, ou 2,718 ?",
+     "words": [
+      [
+       "Une",
+       0.088,
+       0.111
+      ],
+      [
+       "question",
+       0.152,
+       0.488
+      ],
+      [
+       "à",
+       0.526,
+       0.564
+      ],
+      [
+       "côté,",
+       0.624,
+       0.941
+      ],
+      [
+       "pour",
+       0.956,
+       1.016
+      ],
+      [
+       "le",
+       1.042,
+       1.092
+      ],
+      [
+       "plaisir",
+       1.158,
+       1.62
+      ],
+      [
+       ":",
+       1.847,
+       2.073
+      ],
+      [
+       "Quel",
+       2.099,
+       2.224
+      ],
+      [
+       "nombre",
+       2.267,
+       2.526
+      ],
+      [
+       "est",
+       2.601,
+       2.828
+      ],
+      [
+       "surnommé",
+       2.884,
+       3.205
+      ],
+      [
+       "le",
+       3.255,
+       3.356
+      ],
+      [
+       "nombre",
+       3.41,
+       3.733
+      ],
+      [
+       "d'or",
+       3.809,
+       4.186
+      ],
+      [
+       ":",
+       4.413,
+       4.639
+      ],
+      [
+       "1,618,",
+       4.715,
+       5.922
+      ],
+      [
+       "3,14,",
+       6.299,
+       7.432
+      ],
+      [
+       "ou",
+       7.583,
+       7.884
+      ],
+      [
+       "2,718",
+       8.111,
+       9.469
+      ],
+      [
+       "?",
+       9.507,
+       9.545
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/i1-a.mp3",
+     "sec": 2.479456,
+     "text": "Eh oui : 1,618 !",
+     "words": [
+      [
+       "Eh",
+       0.047,
+       0.06
+      ],
+      [
+       "oui",
+       0.135,
+       0.361
+      ],
+      [
+       ":",
+       0.626,
+       0.89
+      ],
+      [
+       "1,618",
+       0.965,
+       2.399
+      ],
+      [
+       "!",
+       2.437,
+       2.475
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-maths/i1-f.mp3",
+     "sec": 5.418231,
+     "text": "Petit bonus : Il est noté avec la lettre grecque phi et on le cherche dans l'art et l'architecture.",
+     "words": [
+      [
+       "Petit",
+       0.097,
+       0.135
+      ],
+      [
+       "bonus",
+       0.21,
+       0.588
+      ],
+      [
+       ":",
+       0.776,
+       0.965
+      ],
+      [
+       "Il",
+       0.991,
+       1.041
+      ],
+      [
+       "est",
+       1.06,
+       1.116
+      ],
+      [
+       "noté",
+       1.173,
+       1.418
+      ],
+      [
+       "avec",
+       1.478,
+       1.72
+      ],
+      [
+       "la",
+       1.745,
+       1.795
+      ],
+      [
+       "lettre",
+       1.827,
+       2.022
+      ],
+      [
+       "grecque",
+       2.097,
+       2.399
+      ],
+      [
+       "phi",
+       2.512,
+       2.852
+      ],
+      [
+       "et",
+       2.977,
+       3.229
+      ],
+      [
+       "on",
+       3.255,
+       3.305
+      ],
+      [
+       "le",
+       3.33,
+       3.38
+      ],
+      [
+       "cherche",
+       3.427,
+       3.758
+      ],
+      [
+       "dans",
+       3.803,
+       3.984
+      ],
+      [
+       "l'art",
+       4.06,
+       4.361
+      ],
+      [
+       "et",
+       4.437,
+       4.588
+      ],
+      [
+       "l'architecture.",
+       4.607,
+       5.418
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Un pentagone a 6 côtés.",
+   "answer": false,
+   "fact": "Un pentagone a 5 côtés, et un hexagone en a 6 : penta veut dire 5 en grec.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-maths/i2-q.mp3",
+     "sec": 5.175057,
+     "text": "On souffle une seconde. Vrai ou faux : Un pentagone a 6 côtés.",
+     "words": [
+      [
+       "On",
+       0.032,
+       0.042
+      ],
+      [
+       "souffle",
+       0.099,
+       0.419
+      ],
+      [
+       "une",
+       0.438,
+       0.495
+      ],
+      [
+       "seconde.",
+       0.545,
+       1.099
+      ],
+      [
+       "Vrai",
+       1.551,
+       2.231
+      ],
+      [
+       "ou",
+       2.256,
+       2.306
+      ],
+      [
+       "faux",
+       2.367,
+       2.608
+      ],
+      [
+       ":",
+       2.835,
+       3.061
+      ],
+      [
+       "Un",
+       3.111,
+       3.212
+      ],
+      [
+       "pentagone",
+       3.272,
+       3.891
+      ],
+      [
+       "a",
+       4.08,
+       4.268
+      ],
+      [
+       "6",
+       4.495,
+       4.57
+      ],
+      [
+       "côtés.",
+       4.646,
+       5.174
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/i2-a.mp3",
+     "sec": 0.741406,
+     "text": "Faux !",
+     "words": [
+      [
+       "Faux",
+       0.108,
+       0.297
+      ],
+      [
+       "!",
+       0.485,
+       0.674
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-maths/i2-f.mp3",
+     "sec": 7.005782,
+     "text": "Petit bonus : Un pentagone a 5 côtés, et un hexagone en a 6 : penta veut dire 5 en grec.",
+     "words": [
+      [
+       "Petit",
+       0.096,
+       0.134
+      ],
+      [
+       "bonus",
+       0.197,
+       0.512
+      ],
+      [
+       ":",
+       0.662,
+       0.813
+      ],
+      [
+       "Un",
+       0.839,
+       0.889
+      ],
+      [
+       "pentagone",
+       0.949,
+       1.493
+      ],
+      [
+       "a",
+       1.606,
+       1.719
+      ],
+      [
+       "5",
+       1.945,
+       2.096
+      ],
+      [
+       "côtés,",
+       2.153,
+       2.549
+      ],
+      [
+       "et",
+       2.675,
+       2.927
+      ],
+      [
+       "un",
+       2.952,
+       3.002
+      ],
+      [
+       "hexagone",
+       3.078,
+       3.606
+      ],
+      [
+       "en",
+       3.707,
+       3.908
+      ],
+      [
+       "a",
+       3.945,
+       3.983
+      ],
+      [
+       "6",
+       4.134,
+       4.436
+      ],
+      [
+       ":",
+       4.7,
+       4.964
+      ],
+      [
+       "penta",
+       5.002,
+       5.342
+      ],
+      [
+       "veut",
+       5.402,
+       5.644
+      ],
+      [
+       "dire",
+       5.674,
+       5.795
+      ],
+      [
+       "5",
+       5.945,
+       6.247
+      ],
+      [
+       "en",
+       6.323,
+       6.474
+      ],
+      [
+       "grec.",
+       6.549,
+       7.002
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "qcm3",
+   "q": "Combien y a-t-il de nombres premiers ?",
+   "choices": [
+    "Mille",
+    "Une infinité",
+    "Un million"
+   ],
+   "correct": 1,
+   "fact": "Euclide a prouvé il y a plus de 2 000 ans qu'il y en a toujours un de plus à trouver.",
+   "level": "difficile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-maths/i3-q.mp3",
+     "sec": 7.439909,
+     "text": "Intermède ! Combien y a-t-il de nombres premiers : Mille, Une infinité, ou Un million ?",
+     "words": [
+      [
+       "Intermède",
+       0.153,
+       0.64
+      ],
+      [
+       "!",
+       0.678,
+       0.716
+      ],
+      [
+       "Combien",
+       0.912,
+       1.848
+      ],
+      [
+       "y",
+       1.886,
+       1.923
+      ],
+      [
+       "a-t-il",
+       1.961,
+       2.301
+      ],
+      [
+       "de",
+       2.326,
+       2.376
+      ],
+      [
+       "nombres",
+       2.433,
+       2.829
+      ],
+      [
+       "premiers",
+       2.874,
+       3.282
+      ],
+      [
+       ":",
+       3.584,
+       3.886
+      ],
+      [
+       "Mille,",
+       3.961,
+       4.603
+      ],
+      [
+       "Une",
+       4.687,
+       4.942
+      ],
+      [
+       "infinité,",
+       5.018,
+       6.15
+      ],
+      [
+       "ou",
+       6.251,
+       6.452
+      ],
+      [
+       "Un",
+       6.553,
+       6.753
+      ],
+      [
+       "million",
+       6.82,
+       7.282
+      ],
+      [
+       "?",
+       7.357,
+       7.433
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/i3-a.mp3",
+     "sec": 1.806349,
+     "text": "C'est Une infinité !",
+     "words": [
+      [
+       "C'est",
+       0.102,
+       0.367
+      ],
+      [
+       "Une",
+       0.461,
+       0.744
+      ],
+      [
+       "infinité",
+       0.838,
+       1.65
+      ],
+      [
+       "!",
+       1.725,
+       1.801
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-maths/i3-f.mp3",
+     "sec": 5.07737,
+     "text": "Tu savais ? Euclide a prouvé il y a plus de 2 000 ans qu'il y en a toujours un de plus à trouver.",
+     "words": [
+      [
+       "Tu",
+       0.01,
+       0.02
+      ],
+      [
+       "savais",
+       0.095,
+       0.397
+      ],
+      [
+       "?",
+       0.435,
+       0.473
+      ],
+      [
+       "Euclide",
+       0.624,
+       1.152
+      ],
+      [
+       "a",
+       1.19,
+       1.227
+      ],
+      [
+       "prouvé",
+       1.277,
+       1.605
+      ],
+      [
+       "il",
+       1.68,
+       1.831
+      ],
+      [
+       "y",
+       1.869,
+       1.907
+      ],
+      [
+       "a",
+       1.982,
+       2.058
+      ],
+      [
+       "plus",
+       2.088,
+       2.209
+      ],
+      [
+       "de",
+       2.284,
+       2.435
+      ],
+      [
+       "2",
+       2.51,
+       2.661
+      ],
+      [
+       "000",
+       2.737,
+       2.812
+      ],
+      [
+       "ans",
+       2.85,
+       2.963
+      ],
+      [
+       "qu'il",
+       3.039,
+       3.265
+      ],
+      [
+       "y",
+       3.303,
+       3.341
+      ],
+      [
+       "en",
+       3.366,
+       3.416
+      ],
+      [
+       "a",
+       3.529,
+       3.643
+      ],
+      [
+       "toujours",
+       3.684,
+       4.02
+      ],
+      [
+       "un",
+       4.045,
+       4.095
+      ],
+      [
+       "de",
+       4.145,
+       4.246
+      ],
+      [
+       "plus",
+       4.292,
+       4.473
+      ],
+      [
+       "à",
+       4.51,
+       4.548
+      ],
+      [
+       "trouver.",
+       4.595,
+       5.077
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "vf",
+   "q": "Le nombre pi commence par 3,14.",
+   "answer": true,
+   "fact": "On fête le jour de pi le 14 mars, car la date s'écrit 3/14 dans le calendrier américain.",
+   "level": "facile",
+   "voice": {
+    "q": {
+     "src": "tts/2026-12-31-maths/i4-q.mp3",
+     "sec": 5.930862,
+     "text": "Une question à côté, pour le plaisir : Vrai ou faux : Le nombre pi commence par 3,14.",
+     "words": [
+      [
+       "Une",
+       0.024,
+       0.036
+      ],
+      [
+       "question",
+       0.077,
+       0.413
+      ],
+      [
+       "à",
+       0.489,
+       0.564
+      ],
+      [
+       "côté,",
+       0.624,
+       1.017
+      ],
+      [
+       "pour",
+       1.032,
+       1.092
+      ],
+      [
+       "le",
+       1.118,
+       1.168
+      ],
+      [
+       "plaisir",
+       1.234,
+       1.696
+      ],
+      [
+       ":",
+       1.847,
+       1.998
+      ],
+      [
+       "Vrai",
+       2.036,
+       2.224
+      ],
+      [
+       "ou",
+       2.274,
+       2.375
+      ],
+      [
+       "faux",
+       2.436,
+       2.677
+      ],
+      [
+       ":",
+       2.791,
+       2.904
+      ],
+      [
+       "Le",
+       2.954,
+       3.055
+      ],
+      [
+       "nombre",
+       3.108,
+       3.432
+      ],
+      [
+       "pi",
+       3.533,
+       3.734
+      ],
+      [
+       "commence",
+       3.809,
+       4.413
+      ],
+      [
+       "par",
+       4.451,
+       4.564
+      ],
+      [
+       "3,14.",
+       4.715,
+       5.923
+      ]
+     ]
+    },
+    "a": {
+     "src": "tts/2026-12-31-maths/i4-a.mp3",
+     "sec": 1.473741,
+     "text": "Eh oui, c'est vrai.",
+     "words": [
+      [
+       "Eh",
+       0.157,
+       0.187
+      ],
+      [
+       "oui,",
+       0.244,
+       0.489
+      ],
+      [
+       "c'est",
+       0.527,
+       0.64
+      ],
+      [
+       "vrai.",
+       0.7,
+       1.47
+      ]
+     ]
+    },
+    "f": {
+     "src": "tts/2026-12-31-maths/i4-f.mp3",
+     "sec": 7.407483,
+     "text": "Détail amusant : On fête le jour de pi le 14 mars, car la date s'écrit 3/14 dans le calendrier américain.",
+     "words": [
+      [
+       "Détail",
+       0.068,
+       0.302
+      ],
+      [
+       "amusant",
+       0.352,
+       0.679
+      ],
+      [
+       ":",
+       0.83,
+       0.981
+      ],
+      [
+       "On",
+       1.031,
+       1.132
+      ],
+      [
+       "fête",
+       1.208,
+       1.434
+      ],
+      [
+       "le",
+       1.484,
+       1.585
+      ],
+      [
+       "jour",
+       1.63,
+       1.811
+      ],
+      [
+       "de",
+       1.861,
+       1.962
+      ],
+      [
+       "pi",
+       2.063,
+       2.264
+      ],
+      [
+       "le",
+       2.365,
+       2.566
+      ],
+      [
+       "14",
+       2.717,
+       3.094
+      ],
+      [
+       "mars,",
+       3.155,
+       3.623
+      ],
+      [
+       "car",
+       3.66,
+       3.774
+      ],
+      [
+       "la",
+       3.824,
+       3.925
+      ],
+      [
+       "date",
+       3.97,
+       4.151
+      ],
+      [
+       "s'écrit",
+       4.189,
+       4.528
+      ],
+      [
+       "3/14",
+       4.755,
+       5.962
+      ],
+      [
+       "dans",
+       5.992,
+       6.113
+      ],
+      [
+       "le",
+       6.163,
+       6.264
+      ],
+      [
+       "calendrier",
+       6.308,
+       6.792
+      ],
+      [
+       "américain.",
+       6.818,
+       7.396
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "timing": {
+  "question": 5,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Crée ton quiz gratuit sur youqwiz.com"
+ },
+ "meta": {
+  "description": "47 CALCULS à deviner en 5 secondes chacun, du plus facile au plus impossible. Niveaux : 17 facile, 12 moyens, 11 difficiles, 7 impossible. Compte tes points et dis ton score en commentaire 👇 Le meilleur score est félicité dès le lendemain 🏆\n\n🎮 Crée ton propre quiz gratuit en 2 minutes : https://youqwiz.com/quiz-du-jour/2026-12-31-maths\n🔔 Un nouveau quiz chaque jour, abonne-toi !\n\n#quiz #maths #youqwiz #quizfrancais\n\n⏱️ Chapitres\n00:00 Intro\n03:40 Niveau moyen\n06:07 Niveau difficile\n09:05 Niveau impossible\n10:48 Ton score\n11:00 Prochain quiz",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "maths",
+   "calcul mental",
+   "mathématiques",
+   "quiz maths",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "Reconnais",
+   "line2": "47 CALCULS",
+   "emoji": "🧮",
+   "sticker": "99 % ÉCHOUENT",
+   "layouts": [
+    1,
+    0
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "La 8e est impossible 😱 47 CALCULS en 5 secondes #Shorts",
+  "shortDescription": "La réponse + 47 questions dans la vidéo complète 🎬 {url}\n🎮 Crée gratuitement tes quiz à partager : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "3 SECONDES",
+   "line": "par question, pas une de plus ⏱️"
+  },
+  "short2": {
+   "title": "Mode EXPERT activé 🧠🔥 47 CALCULS en 5 secondes #Shorts",
+   "description": "Vidéo complète avec les 47 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "MODE EXPERT",
+   "line": "les 8 questions que personne n'a 👑"
+  },
+  "short3": {
+   "title": "Niveau moyen-difficile 🔥 47 CALCULS en 5 secondes #Shorts",
+   "description": "Vidéo complète avec les 47 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU PASSES LA 5e ?",
+   "line": "niveau moyen-difficile 😏"
+  },
+  "social": {
+   "caption": "Quiz du jour : 47 CALCULS en 5 secondes ⏱️ 3 secondes par question, personne ne finit 😱",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "maths",
+    "calculmental"
+   ]
+  },
+  "chapters": [
+   {
+    "at": 0,
+    "title": "Intro"
+   },
+   {
+    "at": 220.5,
+    "title": "Niveau moyen"
+   },
+   {
+    "at": 367.3666666666667,
+    "title": "Niveau difficile"
+   },
+   {
+    "at": 545.2666666666667,
+    "title": "Niveau impossible"
+   },
+   {
+    "at": 648.8666666666667,
+    "title": "Ton score"
+   },
+   {
+    "at": 660.0666666666667,
+    "title": "Prochain quiz"
+   }
+  ]
+ },
+ "voice": {
+  "level_facile": {
+   "src": "tts-cache/1dc6cc820acd47d2.mp3",
+   "sec": 2.192313,
+   "text": "Niveau facile. Tranquille pour commencer.",
+   "words": [
+    [
+     "Niveau",
+     0.221,
+     0.289
+    ],
+    [
+     "facile.",
+     0.354,
+     1.044
+    ],
+    [
+     "Tranquille",
+     1.104,
+     1.497
+    ],
+    [
+     "pour",
+     1.542,
+     1.723
+    ],
+    [
+     "commencer.",
+     1.738,
+     2.176
+    ]
+   ]
+  },
+  "level_moyen": {
+   "src": "tts-cache/7b9799f8be85d949.mp3",
+   "sec": 2.344853,
+   "text": "Niveau moyen. Les choses sérieuses commencent.",
+   "words": [
+    [
+     "Niveau",
+     0.06,
+     0.218
+    ],
+    [
+     "moyen.",
+     0.282,
+     0.671
+    ],
+    [
+     "Les",
+     0.765,
+     1.049
+    ],
+    [
+     "choses",
+     1.102,
+     1.426
+    ],
+    [
+     "sérieuses",
+     1.464,
+     1.803
+    ],
+    [
+     "commencent.",
+     1.833,
+     2.332
+    ]
+   ]
+  },
+  "level_difficile": {
+   "src": "tts-cache/ca1313e1df6c785d.mp3",
+   "sec": 1.969546,
+   "text": "Niveau difficile. Accroche-toi !",
+   "words": [
+    [
+     "Niveau",
+     0.068,
+     0.302
+    ],
+    [
+     "difficile.",
+     0.362,
+     1.17
+    ],
+    [
+     "Accroche-toi",
+     1.236,
+     1.811
+    ],
+    [
+     "!",
+     1.887,
+     1.962
+    ]
+   ]
+  },
+  "level_impossible": {
+   "src": "tts-cache/978dc0ef4036d7a4.mp3",
+   "sec": 3.086417,
+   "text": "Niveau impossible. Seuls les génies…",
+   "words": [
+    [
+     "Niveau",
+     0.051,
+     0.436
+    ],
+    [
+     "impossible.",
+     0.539,
+     1.832
+    ],
+    [
+     "Seuls",
+     1.92,
+     2.247
+    ],
+    [
+     "les",
+     2.304,
+     2.474
+    ],
+    [
+     "génies…",
+     2.568,
+     3.077
+    ]
+   ]
+  },
+  "score": {
+   "src": "tts-cache/ef37813bbe80df17.mp3",
+   "sec": 5.349977,
+   "text": "Compte tes points, écris ton score juste en dessous : le meilleur score est félicité dès demain !",
+   "words": [
+    [
+     "Compte",
+     0.046,
+     0.133
+    ],
+    [
+     "tes",
+     0.171,
+     0.284
+    ],
+    [
+     "points,",
+     0.327,
+     0.812
+    ],
+    [
+     "écris",
+     0.888,
+     1.114
+    ],
+    [
+     "ton",
+     1.152,
+     1.265
+    ],
+    [
+     "score",
+     1.328,
+     1.642
+    ],
+    [
+     "juste",
+     1.692,
+     1.944
+    ],
+    [
+     "en",
+     1.97,
+     2.02
+    ],
+    [
+     "dessous",
+     2.065,
+     2.397
+    ],
+    [
+     ":",
+     2.586,
+     2.774
+    ],
+    [
+     "le",
+     2.824,
+     2.925
+    ],
+    [
+     "meilleur",
+     2.967,
+     3.303
+    ],
+    [
+     "score",
+     3.366,
+     3.68
+    ],
+    [
+     "est",
+     3.774,
+     4.057
+    ],
+    [
+     "félicité",
+     4.083,
+     4.661
+    ],
+    [
+     "dès",
+     4.737,
+     4.963
+    ],
+    [
+     "demain",
+     5.001,
+     5.265
+    ],
+    [
+     "!",
+     5.303,
+     5.34
+    ]
+   ]
+  },
+  "subscribe": {
+   "src": "tts-cache/7ee645b26936998d.mp3",
+   "sec": 4.160771,
+   "text": "Abonne-toi et active la cloche, pour être prévenu gratuitement du prochain quiz !",
+   "words": [
+    [
+     "Abonne-toi",
+     0.064,
+     0.461
+    ],
+    [
+     "et",
+     0.511,
+     0.612
+    ],
+    [
+     "active",
+     0.666,
+     0.989
+    ],
+    [
+     "la",
+     1.015,
+     1.065
+    ],
+    [
+     "cloche,",
+     1.121,
+     1.518
+    ],
+    [
+     "pour",
+     1.548,
+     1.669
+    ],
+    [
+     "être",
+     1.729,
+     1.97
+    ],
+    [
+     "prévenu",
+     2.008,
+     2.348
+    ],
+    [
+     "gratuitement",
+     2.406,
+     3.102
+    ],
+    [
+     "du",
+     3.152,
+     3.253
+    ],
+    [
+     "prochain",
+     3.31,
+     3.631
+    ],
+    [
+     "quiz",
+     3.721,
+     4.084
+    ],
+    [
+     "!",
+     4.121,
+     4.159
+    ]
+   ]
+  },
+  "outro": {
+   "src": "tts-cache/d40eeb5c30cabbde.mp3",
+   "sec": 3.446077,
+   "text": "Merci d'avoir joué. Le prochain quiz arrive demain à la même heure.",
+   "words": [
+    [
+     "Merci",
+     0.157,
+     0.231
+    ],
+    [
+     "d'avoir",
+     0.25,
+     0.495
+    ],
+    [
+     "joué.",
+     0.533,
+     0.797
+    ],
+    [
+     "Le",
+     0.922,
+     1.174
+    ],
+    [
+     "prochain",
+     1.212,
+     1.476
+    ],
+    [
+     "quiz",
+     1.567,
+     1.929
+    ],
+    [
+     "arrive",
+     1.983,
+     2.306
+    ],
+    [
+     "demain",
+     2.344,
+     2.608
+    ],
+    [
+     "à",
+     2.722,
+     2.835
+    ],
+    [
+     "la",
+     2.885,
+     2.986
+    ],
+    [
+     "même",
+     3.016,
+     3.137
+    ],
+    [
+     "heure.",
+     3.174,
+     3.438
+    ]
+   ]
+  },
+  "cliff": {
+   "src": "tts-cache/e5dee535d923b871.mp3",
+   "sec": 3.411293,
+   "text": "La réponse est dans la vidéo complète, lien dans le commentaire épinglé !",
+   "words": [
+    [
+     "La",
+     0.131,
+     0.151
+    ],
+    [
+     "réponse",
+     0.208,
+     0.604
+    ],
+    [
+     "est",
+     0.623,
+     0.679
+    ],
+    [
+     "dans",
+     0.694,
+     0.755
+    ],
+    [
+     "la",
+     0.805,
+     0.906
+    ],
+    [
+     "vidéo",
+     0.956,
+     1.208
+    ],
+    [
+     "complète,",
+     1.258,
+     1.962
+    ],
+    [
+     "lien",
+     2.023,
+     2.264
+    ],
+    [
+     "dans",
+     2.279,
+     2.34
+    ],
+    [
+     "le",
+     2.365,
+     2.415
+    ],
+    [
+     "commentaire",
+     2.459,
+     2.943
+    ],
+    [
+     "épinglé",
+     2.981,
+     3.321
+    ],
+    [
+     "!",
+     3.358,
+     3.396
+    ]
+   ]
+  },
+  "preroll": {
+   "src": "tts-cache/c14b1324579c94db.mp3",
+   "sec": 3.584512,
+   "text": "Content de te revoir sur YouQwiz ! Échauffe tes neurones, c'est parti !",
+   "words": [
+    [
+     "Content",
+     0.194,
+     0.246
+    ],
+    [
+     "de",
+     0.272,
+     0.322
+    ],
+    [
+     "te",
+     0.372,
+     0.473
+    ],
+    [
+     "revoir",
+     0.523,
+     0.85
+    ],
+    [
+     "sur",
+     0.888,
+     1.001
+    ],
+    [
+     "YouQwiz",
+     1.058,
+     1.529
+    ],
+    [
+     "!",
+     1.643,
+     1.756
+    ],
+    [
+     "Échauffe",
+     1.831,
+     2.133
+    ],
+    [
+     "tes",
+     2.152,
+     2.209
+    ],
+    [
+     "neurones,",
+     2.254,
+     2.888
+    ],
+    [
+     "c'est",
+     2.926,
+     3.114
+    ],
+    [
+     "parti",
+     3.164,
+     3.416
+    ],
+    [
+     "!",
+     3.492,
+     3.567
+    ]
+   ]
+  },
+  "intro": {
+   "src": "tts/2026-12-31-maths/intro.mp3",
+   "sec": 3.740476,
+   "text": "47 Calculs en 5 secondes ! Prêt ? C'est parti !",
+   "words": [
+    [
+     "47",
+     0.034,
+     0.562
+    ],
+    [
+     "Calculs",
+     0.628,
+     1.166
+    ],
+    [
+     "en",
+     1.216,
+     1.317
+    ],
+    [
+     "5",
+     1.468,
+     1.695
+    ],
+    [
+     "secondes",
+     1.748,
+     2.147
+    ],
+    [
+     "!",
+     2.336,
+     2.525
+    ],
+    [
+     "Prêt",
+     2.55,
+     2.751
+    ],
+    [
+     "?",
+     2.94,
+     3.128
+    ],
+    [
+     "C'est",
+     3.166,
+     3.279
+    ],
+    [
+     "parti",
+     3.329,
+     3.581
+    ],
+    [
+     "!",
+     3.657,
+     3.732
+    ]
+   ]
+  },
+  "packshot": {
+   "src": "tts-cache/14d1c20211c61508.mp3",
+   "sec": 7.25424,
+   "text": "Teste tes amis : qui te connaît vraiment ? Crée ton quiz perso en deux minutes, gratuit, sur youqwiz point com.",
+   "words": [
+    [
+     "Teste",
+     0.191,
+     0.302
+    ],
+    [
+     "tes",
+     0.34,
+     0.453
+    ],
+    [
+     "amis",
+     0.513,
+     0.755
+    ],
+    [
+     ":",
+     0.943,
+     1.132
+    ],
+    [
+     "qui",
+     1.189,
+     1.358
+    ],
+    [
+     "te",
+     1.459,
+     1.66
+    ],
+    [
+     "connaît",
+     1.698,
+     2.038
+    ],
+    [
+     "vraiment",
+     2.079,
+     2.415
+    ],
+    [
+     "?",
+     2.755,
+     3.094
+    ],
+    [
+     "Crée",
+     3.12,
+     3.321
+    ],
+    [
+     "ton",
+     3.377,
+     3.547
+    ],
+    [
+     "quiz",
+     3.608,
+     3.849
+    ],
+    [
+     "perso",
+     3.937,
+     4.377
+    ],
+    [
+     "en",
+     4.453,
+     4.604
+    ],
+    [
+     "deux",
+     4.634,
+     4.755
+    ],
+    [
+     "minutes,",
+     4.792,
+     5.283
+    ],
+    [
+     "gratuit,",
+     5.34,
+     5.962
+    ],
+    [
+     "sur",
+     6.019,
+     6.189
+    ],
+    [
+     "youqwiz",
+     6.264,
+     6.717
+    ],
+    [
+     "point",
+     6.729,
+     6.792
+    ],
+    [
+     "com.",
+     6.887,
+     7.245
+    ]
+   ]
+  },
+  "nextQuiz": {
+   "src": "tts-cache/7b54f11b901372ae.mp3",
+   "sec": 4.389637,
+   "text": "Ne t'arrête pas là : ton prochain quiz est juste ici, clique sur une des vidéos !",
+   "words": [
+    [
+     "Ne",
+     0.131,
+     0.151
+    ],
+    [
+     "t'arrête",
+     0.189,
+     0.453
+    ],
+    [
+     "pas",
+     0.491,
+     0.604
+    ],
+    [
+     "là",
+     0.654,
+     0.755
+    ],
+    [
+     ":",
+     0.906,
+     1.057
+    ],
+    [
+     "ton",
+     1.094,
+     1.208
+    ],
+    [
+     "prochain",
+     1.264,
+     1.585
+    ],
+    [
+     "quiz",
+     1.675,
+     2.038
+    ],
+    [
+     "est",
+     2.094,
+     2.264
+    ],
+    [
+     "juste",
+     2.314,
+     2.566
+    ],
+    [
+     "ici,",
+     2.642,
+     3.245
+    ],
+    [
+     "clique",
+     3.289,
+     3.547
+    ],
+    [
+     "sur",
+     3.585,
+     3.698
+    ],
+    [
+     "une",
+     3.736,
+     3.849
+    ],
+    [
+     "des",
+     3.868,
+     3.925
+    ],
+    [
+     "vidéos",
+     3.978,
+     4.302
+    ],
+    [
+     "!",
+     4.34,
+     4.377
+    ]
+   ]
+  }
+ }
+}
