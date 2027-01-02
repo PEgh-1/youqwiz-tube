@@ -50,11 +50,11 @@ let ok = 0, ko = 0;
 for (const id of ids) {
   const r = queue.published.find((x) => x.id === id);
   const f = p("data/episodes", `${id}.json`);
-  if (!r || !r.longId || !existsSync(f)) { console.log(`${id} : pas encore publié ou épisode introuvable, ignoré`); continue; }
+  if (!r || (!r.longId && !r.siteOnly) || !existsSync(f)) { console.log(`${id} : pas encore publié ou épisode introuvable, ignoré`); continue; }
   const ep = readJson(f);
   for (const it of ep.items) delete it.voice;
   delete ep.voice; delete ep.variants;
-  const body = JSON.stringify({ episode: ep, longId: r.longId, shortId: r.shortId ?? "", publishAt: r.publishAt });
+  const body = JSON.stringify({ episode: ep, longId: r.longId ?? "", shortId: r.shortId ?? "", publishAt: r.publishAt });
   const sig = "sha256=" + createHmac("sha256", SITE_SYNC_KEY).update(body).digest("hex");
   try {
     // 3 tentatives : l'hébergeur (o2switch) renvoie parfois un 503 HTML passager

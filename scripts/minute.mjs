@@ -66,18 +66,22 @@ if (date) {
   const used = rj(usedFile, {});
   for (const k of Object.keys(used)) if (used[k] === date) delete used[k]; // re-rendu du même jour : mêmes sujets
   const pool = (b) => (rj(`data/interludes/${b}.json`, { items: [] }).items ?? []).filter((it) => it.type === "qcm3" && it.q.length <= 80 && it.fact.length <= 110 && !used[it.q]).map((it) => ({ ...it, bank: b }));
-  let items = pool(slug);
-  if (items.length < 2) items = items.concat(pool("culture-generale"));
+  // 02/01/2027 : toujours la culture française (écrivains, monuments, histoire), quel que soit le quiz du soir : ce sont les
+  // sujets des 4 Reels Facebook au-dessus de 5 000 vues. Repli : culture générale, puis thème du soir.
+  let items = pool("culture-francaise");
+  for (const b of ["culture-generale", slug]) if (items.length < 2) items = items.concat(pool(b));
+  const left = pool("culture-francaise").length;
+  if (left < 16 && process.env.GITHUB_ACTIONS) console.log(`::warning title=Minute culture::il reste ${left} questions de culture française (2 par jour)`);
   let seed = [...date].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
   const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
   items = items.map((it) => [rnd(), it]).sort((x, y) => x[0] - y[0]).map((x) => x[1]).slice(0, 2);
   const ANS = ["{a}, parfaitement !", "{a}, naturellement !", "{a}, bien sûr !", "Eh oui : {a} !"];
   const bare = (t) => t.replace(/^(Le |La |Les |L')/, (m) => m);
-  conf.jobs = items.map((it, i) => ({ name: `${date}-${i + 1}`, voice: "A", sayBaseline: true, cta: "youtube", hook: it.q, choices: it.choices, correct: it.correct, answer: ANS[Math.floor(rnd() * ANS.length)].replace("{a}", bare(it.choices[it.correct])), fact: it.fact, bank: it.bank }));
+  conf.jobs = items.map((it, i) => ({ name: `${date}-${i + 1}`, voice: "A", sayBaseline: true, cta: "site", hook: it.q, choices: it.choices, correct: it.correct, answer: ANS[Math.floor(rnd() * ANS.length)].replace("{a}", bare(it.choices[it.correct])), fact: it.fact, bank: it.bank }));
   for (const it of items) used[it.q] = date;
   writeFileSync(usedFile, JSON.stringify(used, null, 1) + "\n");
   const tags = ["culturegenerale", "quiz", "lesaviezvous", "minuteculture", "youqwiz", "shorts"];
-  writeFileSync(`data/minutes/${date}.json`, JSON.stringify({ date, episode: entry?.id ?? null, longId: entry?.longId ?? null, minutes: conf.jobs.map((j, i) => ({ slot: i + 1, file: `${j.name}.mp4`, url: `https://github.com/PEgh-1/youqwiz-tube/releases/download/minute-${date}/${j.name}.mp4`, question: j.hook, choices: j.choices, correct: j.correct, answer: j.choices[j.correct], fact: j.fact, title: (`${j.hook} | La minute culture générale`.length <= 92 ? `${j.hook} | La minute culture générale` : j.hook.slice(0, 92)), caption: `🎙️ La minute culture générale, offerte par YouQwiz.com\n${j.hook}\nA) ${j.choices[0]}  B) ${j.choices[1]}  C) ${j.choices[2]}\n\nVous en voulez encore ? Abonnez-vous : chaque soir à 17 h 30, le grand quiz sur la chaîne YouTube YouQwiz. La réponse et tous nos quiz, gratuits : youqwiz.com/minute`, hashtags: tags })) }, null, 1) + "\n");
+  writeFileSync(`data/minutes/${date}.json`, JSON.stringify({ date, episode: entry?.id ?? null, longId: entry?.longId ?? null, minutes: conf.jobs.map((j, i) => ({ slot: i + 1, file: `${j.name}.mp4`, url: `https://github.com/PEgh-1/youqwiz-tube/releases/download/minute-${date}/${j.name}.mp4`, question: j.hook, choices: j.choices, correct: j.correct, answer: j.choices[j.correct], fact: j.fact, title: (`${j.hook} | La minute culture générale`.length <= 92 ? `${j.hook} | La minute culture générale` : j.hook.slice(0, 92)), caption: `🎙️ La minute culture générale, offerte par YouQwiz.com\n${j.hook}\nA) ${j.choices[0]}  B) ${j.choices[1]}  C) ${j.choices[2]}\n\nVous en voulez encore ? Abonnez-vous pour la prochaine question. La réponse et tous nos quiz, gratuits : youqwiz.com/minute`, hashtags: tags })) }, null, 1) + "\n");
   console.log(`minutes du ${date} : thème ${slug}, ${conf.jobs.length} sujets`);
 }
 

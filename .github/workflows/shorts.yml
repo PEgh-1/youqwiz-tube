@@ -6,9 +6,7 @@ name: Shorts extraits (quotidien)
 # (YouTube, Instagram, Facebook, TikTok à 12 h, 16 h et 19 h) est programmée par la tâche planifiée Claude de midi
 # via Metricool, comme pour la Minute culture : aucun quota d'envoi YouTube consommé ici. Pilier émojis : pas de Short.
 on:
-  schedule:
-    - cron: "23 5 * * *"
-    - cron: "23 8 * * *" # rattrapage : ne fait rien si la fiche du jour existe déjà
+  # 02/01/2027 : planification arrêtée (2 publications par jour seulement, les Minutes culture) ; lancement manuel possible.
   workflow_dispatch:
     inputs:
       date:

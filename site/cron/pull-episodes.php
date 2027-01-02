@@ -45,7 +45,7 @@ if (!is_array($queue) || empty($queue['published'])) { fwrite(STDERR, date('c') 
 $now = time();
 $written = [];
 foreach ($queue['published'] as $r) {
-    if (empty($r['id']) || empty($r['longId']) || empty($r['publishAt'])) continue;
+    if (empty($r['id']) || (empty($r['longId']) && empty($r['siteOnly'])) || empty($r['publishAt'])) continue;
     $id = preg_replace('/[^a-z0-9-]/', '', strtolower((string)$r['id'])) ?? '';
     if ($id === '' || $id !== $r['id']) continue;
     $pub = strtotime((string)$r['publishAt']);
@@ -53,7 +53,7 @@ foreach ($queue['published'] as $r) {
     $f = "$dir/$id.json";
     $local = is_file($f) ? json_decode((string)file_get_contents($f), true) : null;
     $sameRecord = $local
-        && ($local['longId'] ?? '') === $r['longId']
+        && ($local['longId'] ?? '') === (string)($r['longId'] ?? '')
         && ($local['shortId'] ?? '') === (string)($r['shortId'] ?? '')
         && ($local['publishAt'] ?? '') === $r['publishAt'];
     // Déjà publié et même enregistrement : rien à faire (le contenu d'un épisode public ne change plus).
@@ -73,7 +73,7 @@ foreach ($queue['published'] as $r) {
     unset($it);
     $rec = [
         'episode' => $ep,
-        'longId' => preg_replace('/[^A-Za-z0-9_-]/', '', (string)$r['longId']),
+        'longId' => preg_replace('/[^A-Za-z0-9_-]/', '', (string)($r['longId'] ?? '')),
         'shortId' => preg_replace('/[^A-Za-z0-9_-]/', '', (string)($r['shortId'] ?? '')),
         'publishAt' => (string)$r['publishAt'],
         'receivedAt' => gmdate('c'),

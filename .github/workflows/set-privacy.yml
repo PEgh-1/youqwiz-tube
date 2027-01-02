@@ -1,0 +1,38 @@
+name: Visibilité d'une vidéo
+# 02/01/2027 : passe une longue en non répertoriée (le quiz du site garde son lecteur, la chaîne ne la montre pas).
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Identifiant YouTube"
+        required: true
+      status:
+        description: "public, unlisted ou private"
+        required: true
+        default: "unlisted"
+concurrency:
+  group: video-du-jour
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund --ignore-scripts
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VID: ${{ inputs.id }}
+          ST: ${{ inputs.status }}
+        run: node scripts/set-privacy.mjs --id "$VID" --status "$ST"
+      - name: Enregistrer l'état
+        run: |
+          node scripts/save-state.mjs --paths "data/state" --message "visibilité : ${{ inputs.id }} ${{ inputs.status }}"

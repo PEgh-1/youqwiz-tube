@@ -371,4 +371,9 @@ for (const it of items) state.items[`${bankName}:${key(it)}`] = date;
 state.banks[bankName] = date;
 writeJson(p("data/state/used.json"), state);
 writeJson(p("data/state/current.json"), { id: episode.id, file: out, date, pillar, bank: bankName });
+// 02/01/2027 : rotation.videoDays = jours (0 = dimanche) où l'épisode est rendu en vidéo ; les autres jours, quiz du site seul.
+if (Array.isArray(rotation.videoDays) && !rotation.videoDays.includes(dow) && !process.env.FORCE_VIDEO && !process.env.REUSE_EPISODE) {
+  console.log(`${date} : jour sans vidéo (rotation.videoDays), quiz du site seul`);
+  if (process.env.GITHUB_OUTPUT) (await import("node:fs")).appendFileSync(process.env.GITHUB_OUTPUT, "novideo=true\n");
+}
 console.log(`épisode : ${episode.id} — ${count} items (${facts} faits, ${interludes?.length ?? 0} intermèdes), cible ${TARGET} s, ${themeName}/${style.pattern}/${style.timer}/${style.reveal} — ${title}`);
