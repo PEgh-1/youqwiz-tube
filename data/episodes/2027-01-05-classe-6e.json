@@ -1,0 +1,741 @@
+{
+ "id": "2027-01-05-classe-6e",
+ "pillar": "classe",
+ "template": "QuizQCM",
+ "fx": {
+  "finish": true,
+  "sync": true,
+  "rig": true,
+  "fast": true
+ },
+ "theme": 6,
+ "style": {
+  "pattern": "dots",
+  "timer": "bar",
+  "reveal": "flip",
+  "card": "square",
+  "music": 0
+ },
+ "variants": {
+  "preroll": {
+   "text": "Content de te revoir sur YouQwiz ! 👋",
+   "line": "Bon mardi ! On joue ?",
+   "voice": "Content de te revoir sur YouQwiz ! Bon mardi ! On joue ?"
+  },
+  "baseline": "Tu joues, tu apprends.",
+  "introCta": "🧠 Sans tricher, sans pause, on y va",
+  "subscribe": {
+   "title": "Rejoins les joueurs YouQwiz",
+   "sub": "abonne-toi, le prochain quiz arrive demain 🔔",
+   "voice": "Rejoins les joueurs YouQwiz : abonne-toi, le prochain quiz arrive demain."
+  },
+  "levels": {
+   "facile": {
+    "card": "Premier niveau, zéro pression 🙂",
+    "voice": "Premier niveau, zéro pression. On démarre."
+   },
+   "moyen": {
+    "card": "Les choses sérieuses commencent 💪",
+    "voice": "Niveau moyen. Les choses sérieuses commencent."
+   },
+   "difficile": {
+    "card": "Respect si tu continues 🔥",
+    "voice": "Niveau difficile. Respect si tu continues sans faute."
+   },
+   "impossible": {
+    "card": "Dernier niveau : le boss 👑",
+    "voice": "Dernier niveau : le boss. Bonne chance."
+   }
+  },
+  "scoreVoice": "Compte tes points et écris ton score en commentaire : le meilleur score est félicité dès demain !",
+  "outro": {
+   "title": "Bravo d'être allé jusqu'au bout 🏁",
+   "voice": "Bravo d'être allé jusqu'au bout. Abonne-toi et à demain !"
+  },
+  "packshot": {
+   "headline": "Défie tes proches sur youqwiz.com",
+   "sub": "le quiz du jour, en version interactive 🎮",
+   "cta": "👉 youqwiz.com",
+   "voice": "Défie tes proches sur youqwiz point com : le quiz du jour, en version interactive."
+  },
+  "rule": "Programme de 6e, toutes matières 🎒 4 réponses, une seule bonne ⭐",
+  "ruleVoice": "Le programme de sixième, toutes matières confondues. Quatre réponses, une seule bonne : compte tes points !",
+  "nextQuizVoice": "Et maintenant ? Un autre quiz t'attend : clique sur une des vidéos !"
+ },
+ "title": "Quiz NIVEAU 6e : aurais-tu la moyenne ? 🎒📚✏️ 35 questions de Facile à Impossible",
+ "question": "",
+ "intro": {
+  "hook": "As-tu le NIVEAU 6e ?",
+  "sub": "4 réponses, une seule bonne 🧠"
+ },
+ "items": [
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quels sont les trois états de l'eau ?",
+    "choices": [
+     "Chaud, tiède, froid",
+     "Glace, neige, pluie",
+     "Doux, salé, pétillant",
+     "Solide, liquide, gazeux"
+    ],
+    "correct": 3
+   },
+   "answer": "Solide, liquide, gazeux",
+   "level": "facile",
+   "fact": "La vapeur d'eau est invisible : la « fumée » d'une casserole est faite de gouttelettes.",
+   "subject": "Sciences"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la moitié de 250 ?",
+    "choices": [
+     "120",
+     "150",
+     "115",
+     "125"
+    ],
+    "correct": 3
+   },
+   "answer": "125",
+   "level": "facile",
+   "fact": "Diviser par 2 revient à multiplier par 0,5 : c'est exactement le même calcul.",
+   "subject": "Maths"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel océan borde l'ouest de la France ?",
+    "choices": [
+     "L'océan Arctique",
+     "L'océan Atlantique",
+     "L'océan Indien",
+     "L'océan Pacifique"
+    ],
+    "correct": 1
+   },
+   "answer": "L'océan Atlantique",
+   "level": "facile",
+   "fact": "Atlantique vient d'Atlas, le géant de la mythologie grecque qui portait le ciel.",
+   "subject": "Géographie"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on le roi de l'Égypte ancienne ?",
+    "choices": [
+     "Le consul",
+     "Le pharaon",
+     "Le sultan",
+     "Le tsar"
+    ],
+    "correct": 1
+   },
+   "answer": "Le pharaon",
+   "level": "facile",
+   "fact": "Le mot pharaon signifie « grande maison » : il désignait d'abord le palais royal.",
+   "subject": "Histoire"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle ligne imaginaire sépare l'hémisphère Nord de l'hémisphère Sud ?",
+    "choices": [
+     "Le tropique du Cancer",
+     "L'équateur",
+     "Le cercle polaire",
+     "Le méridien de Greenwich"
+    ],
+    "correct": 1
+   },
+   "answer": "L'équateur",
+   "level": "facile",
+   "fact": "L'équateur mesure environ 40 000 km : c'est le tour complet de la Terre.",
+   "subject": "Géographie"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien font 7 × 8 ?",
+    "choices": [
+     "63",
+     "56",
+     "54",
+     "48"
+    ],
+    "correct": 1
+   },
+   "answer": "56",
+   "level": "facile",
+   "fact": "Astuce : 5, 6, 7, 8. Les chiffres se suivent, donc 56 = 7 × 8. Impossible de l'oublier !",
+   "subject": "Maths"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la devise de la République française ?",
+    "choices": [
+     "Unité, Travail, Progrès",
+     "Paix, Justice, Liberté",
+     "Un pour tous, tous pour un",
+     "Liberté, Égalité, Fraternité"
+    ],
+    "correct": 3
+   },
+   "answer": "Liberté, Égalité, Fraternité",
+   "level": "facile",
+   "fact": "Cette devise est inscrite sur le fronton des mairies et des écoles publiques.",
+   "subject": "EMC"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans quelle ville actuelle se trouve le Colisée ?",
+    "choices": [
+     "Athènes",
+     "Rome",
+     "Le Caire",
+     "Istanbul"
+    ],
+    "correct": 1
+   },
+   "answer": "Rome",
+   "level": "facile",
+   "fact": "Le Colisée pouvait accueillir environ 50 000 spectateurs.",
+   "subject": "Histoire"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Combien de planètes compte le système solaire ?",
+    "choices": [
+     "9",
+     "7",
+     "12",
+     "8"
+    ],
+    "correct": 3
+   },
+   "answer": "8",
+   "level": "moyen",
+   "fact": "Pluton a été reclassée en planète naine en 2006 : on comptait 9 planètes auparavant.",
+   "subject": "Sciences"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel jour de la semaine est « Wednesday » ?",
+    "choices": [
+     "Jeudi",
+     "Mardi",
+     "Mercredi",
+     "Vendredi"
+    ],
+    "correct": 2
+   },
+   "answer": "Mercredi",
+   "level": "moyen",
+   "fact": "Wednesday signifie « jour de Woden », un dieu des anciens peuples germaniques.",
+   "subject": "Anglais"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans « Elle mange une pomme », quelle est la fonction de « une pomme » ?",
+    "choices": [
+     "Complément de lieu",
+     "Complément d'objet direct",
+     "Sujet",
+     "Attribut du sujet"
+    ],
+    "correct": 1
+   },
+   "answer": "Complément d'objet direct",
+   "level": "moyen",
+   "fact": "Le COD répond à la question « quoi ? » ou « qui ? » posée juste après le verbe.",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel mot complète : « Ils … mangé toute la tarte » ?",
+    "choices": [
+     "ont",
+     "sont",
+     "son",
+     "on"
+    ],
+    "correct": 0
+   },
+   "answer": "ont",
+   "level": "moyen",
+   "fact": "Astuce : si tu peux remplacer par « avaient », c'est le verbe avoir, donc « ont ».",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Dans un circuit électrique, quel composant ouvre ou ferme le circuit ?",
+    "choices": [
+     "Le fil",
+     "La lampe",
+     "La pile",
+     "L'interrupteur"
+    ],
+    "correct": 3
+   },
+   "answer": "L'interrupteur",
+   "level": "moyen",
+   "fact": "Circuit fermé, le courant passe et la lampe brille ; circuit ouvert, elle s'éteint.",
+   "subject": "Sciences"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui a écrit la fable « Le Corbeau et le Renard » ?",
+    "choices": [
+     "Molière",
+     "Charles Perrault",
+     "Jean de La Fontaine",
+     "Victor Hugo"
+    ],
+    "correct": 2
+   },
+   "answer": "Jean de La Fontaine",
+   "level": "moyen",
+   "fact": "La Fontaine a publié environ 240 fables, souvent inspirées du fabuliste grec Ésope.",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "À quel temps est conjugué « je finirai » ?",
+    "choices": [
+     "Le futur simple",
+     "L'imparfait",
+     "Le passé simple",
+     "Le conditionnel présent"
+    ],
+    "correct": 0
+   },
+   "answer": "Le futur simple",
+   "level": "moyen",
+   "fact": "Au futur, « je finirai » se termine par -ai ; avec -ais, ce serait le conditionnel.",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui représente les élèves au conseil de classe ?",
+    "choices": [
+     "Le professeur principal",
+     "Le principal",
+     "Les délégués de classe",
+     "Les surveillants"
+    ],
+    "correct": 2
+   },
+   "answer": "Les délégués de classe",
+   "level": "moyen",
+   "fact": "Chaque classe élit deux délégués et leurs suppléants en début d'année.",
+   "subject": "EMC"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel mot complète : « She … two brothers » ?",
+    "choices": [
+     "has",
+     "is",
+     "have",
+     "am"
+    ],
+    "correct": 0
+   },
+   "answer": "has",
+   "level": "moyen",
+   "fact": "À la troisième personne du singulier, have devient has : he has, she has, it has.",
+   "subject": "Anglais"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Qui a peint « La Joconde » ?",
+    "choices": [
+     "Claude Monet",
+     "Pablo Picasso",
+     "Michel-Ange",
+     "Léonard de Vinci"
+    ],
+    "correct": 3
+   },
+   "answer": "Léonard de Vinci",
+   "level": "moyen",
+   "fact": "La Joconde est exposée au musée du Louvre, à Paris, derrière une vitre blindée.",
+   "subject": "Arts et musique"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel gaz de l'air est indispensable à notre respiration ?",
+    "choices": [
+     "L'hélium",
+     "Le dioxyde de carbone",
+     "Le diazote",
+     "Le dioxygène"
+    ],
+    "correct": 3
+   },
+   "answer": "Le dioxygène",
+   "level": "moyen",
+   "fact": "Le dioxygène ne représente qu'environ 21 % de l'air : le reste est surtout du diazote.",
+   "subject": "Sciences"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment s'appelle l'hymne national français ?",
+    "choices": [
+     "La Parisienne",
+     "L'Hymne à la joie",
+     "Le Chant du départ",
+     "La Marseillaise"
+    ],
+    "correct": 3
+   },
+   "answer": "La Marseillaise",
+   "level": "moyen",
+   "fact": "Écrite en 1792 à Strasbourg par Rouget de Lisle, elle doit son nom à des volontaires marseillais.",
+   "subject": "EMC"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le périmètre d'un carré de 6 cm de côté ?",
+    "choices": [
+     "12 cm",
+     "18 cm",
+     "24 cm",
+     "36 cm"
+    ],
+    "correct": 2
+   },
+   "answer": "24 cm",
+   "level": "moyen",
+   "fact": "Attention au piège : 36 est l'aire en cm². Le périmètre, lui, mesure le tour de la figure.",
+   "subject": "Maths"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelles sont les trois couleurs primaires en peinture ?",
+    "choices": [
+     "Vert, orange, violet",
+     "Noir, blanc, gris",
+     "Rose, vert, marron",
+     "Bleu, jaune, rouge"
+    ],
+    "correct": 3
+   },
+   "answer": "Bleu, jaune, rouge",
+   "level": "moyen",
+   "fact": "En mélangeant deux couleurs primaires, on obtient une secondaire : bleu + jaune = vert.",
+   "subject": "Arts et musique"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle figure de style rapproche deux éléments avec « comme » ?",
+    "choices": [
+     "La métaphore",
+     "La personnification",
+     "L'hyperbole",
+     "La comparaison"
+    ],
+    "correct": 3
+   },
+   "answer": "La comparaison",
+   "level": "difficile",
+   "fact": "Sans outil de comparaison tel que « comme », on parle de métaphore.",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle invention marque la fin de la Préhistoire ?",
+    "choices": [
+     "L'écriture",
+     "L'imprimerie",
+     "Le feu",
+     "La roue"
+    ],
+    "correct": 0
+   },
+   "answer": "L'écriture",
+   "level": "difficile",
+   "fact": "Les plus anciennes traces d'écriture ont été trouvées en Mésopotamie, vers 3300 avant J.-C.",
+   "subject": "Histoire"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment s'appelle la place publique au cœur d'une cité grecque ?",
+    "choices": [
+     "L'agora",
+     "Le gymnase",
+     "Le forum",
+     "L'acropole"
+    ],
+    "correct": 0
+   },
+   "answer": "L'agora",
+   "level": "difficile",
+   "fact": "À Rome, l'équivalent de l'agora s'appelle le forum.",
+   "subject": "Histoire"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle fraction est égale à 3/4 ?",
+    "choices": [
+     "3/8",
+     "6/8",
+     "4/3",
+     "9/16"
+    ],
+    "correct": 1
+   },
+   "answer": "6/8",
+   "level": "difficile",
+   "fact": "Multiplier le numérateur et le dénominateur par un même nombre ne change pas la fraction.",
+   "subject": "Maths"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel texte de 1989 protège les droits des enfants dans le monde ?",
+    "choices": [
+     "La Charte olympique",
+     "La Déclaration des droits de l'homme",
+     "La Convention des droits de l'enfant",
+     "Le Code civil"
+    ],
+    "correct": 2
+   },
+   "answer": "La Convention des droits de l'enfant",
+   "level": "difficile",
+   "fact": "Adoptée par l'ONU le 20 novembre 1989, elle est célébrée chaque année à cette date.",
+   "subject": "EMC"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment s'appelle la fabrication de matière par les plantes grâce à la lumière ?",
+    "choices": [
+     "La germination",
+     "La photosynthèse",
+     "La digestion",
+     "La respiration"
+    ],
+    "correct": 1
+   },
+   "answer": "La photosynthèse",
+   "level": "difficile",
+   "fact": "Pendant la photosynthèse, la plante absorbe du dioxyde de carbone et rejette du dioxygène.",
+   "subject": "Sciences"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quelle est la classe grammaticale du mot « mais » ?",
+    "choices": [
+     "Une conjonction de coordination",
+     "Une préposition",
+     "Un pronom",
+     "Un adverbe"
+    ],
+    "correct": 0
+   },
+   "answer": "Une conjonction de coordination",
+   "level": "difficile",
+   "fact": "La phrase « Mais où est donc Ornicar ? » aide à retenir la liste traditionnelle des conjonctions.",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on l'écriture en forme de clous de Mésopotamie ?",
+    "choices": [
+     "Le sanskrit",
+     "Le cunéiforme",
+     "Les hiéroglyphes",
+     "L'alphabet grec"
+    ],
+    "correct": 1
+   },
+   "answer": "Le cunéiforme",
+   "level": "difficile",
+   "fact": "Cunéiforme vient du latin cuneus, le coin : on gravait l'argile avec un roseau taillé.",
+   "subject": "Histoire"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel est le pluriel de « un bijou » ?",
+    "choices": [
+     "Des bijoux",
+     "Des bijouxs",
+     "Des bijous",
+     "Des bijoues"
+    ],
+    "correct": 0
+   },
+   "answer": "Des bijoux",
+   "level": "difficile",
+   "fact": "Sept noms en -ou prennent un x : bijou, caillou, chou, genou, hibou, joujou et pou.",
+   "subject": "Français"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Comment appelle-t-on une région urbaine géante formée de plusieurs métropoles ?",
+    "choices": [
+     "Une mégalopole",
+     "Une banlieue",
+     "Une mégapole",
+     "Une capitale"
+    ],
+    "correct": 0
+   },
+   "answer": "Une mégalopole",
+   "level": "impossible",
+   "fact": "La mégalopole japonaise s'étire sur plus de 1 000 km, de Tokyo à Fukuoka.",
+   "subject": "Géographie"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "En quelle année Jules César remporte-t-il le siège d'Alésia ?",
+    "choices": [
+     "52 avant J.-C.",
+     "476 après J.-C.",
+     "753 avant J.-C.",
+     "27 avant J.-C."
+    ],
+    "correct": 0
+   },
+   "answer": "52 avant J.-C.",
+   "level": "impossible",
+   "fact": "À Alésia, le chef gaulois Vercingétorix se rend à César après un long siège.",
+   "subject": "Histoire"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel phénomène est dû à l'inclinaison de l'axe de la Terre ?",
+    "choices": [
+     "Les éclipses",
+     "Les saisons",
+     "Le jour et la nuit",
+     "Les marées"
+    ],
+    "correct": 1
+   },
+   "answer": "Les saisons",
+   "level": "impossible",
+   "fact": "Les saisons ne dépendent pas de la distance au Soleil : début janvier, la Terre en est au plus près.",
+   "subject": "Sciences"
+  },
+  {
+   "prompt": {
+    "type": "qcm",
+    "value": "Quel réseau commercial reliait la Chine des Han à l'Empire romain ?",
+    "choices": [
+     "La route du sel",
+     "La voie Appienne",
+     "La route des épices",
+     "La route de la soie"
+    ],
+    "correct": 3
+   },
+   "answer": "La route de la soie",
+   "level": "impossible",
+   "fact": "Les Romains raffolaient de la soie, mais ignoraient comment les Chinois la fabriquaient.",
+   "subject": "Histoire"
+  }
+ ],
+ "timing": {
+  "question": 5,
+  "reveal": 2
+ },
+ "cta": {
+  "url": "youqwiz.com",
+  "text": "Défie tes proches sur youqwiz.com"
+ },
+ "meta": {
+  "description": "35 questions tirées du programme de 6e : maths, français, histoire-géo, sciences, anglais. As-tu encore le niveau ? Niveaux : 8 facile, 14 moyens, 9 difficiles, 4 impossible. 35 anecdotes « le savais-tu » glissées après les réponses.\n\n🎮 Le même quiz, en version jouable : https://youqwiz.com/quiz-du-jour/2027-01-05-classe-6e\n🔔 Un nouveau quiz chaque jour, abonne-toi !\n\n#quiz #classe6e #youqwiz #quizfrancais",
+  "tags": [
+   "quiz",
+   "quiz français",
+   "quizz",
+   "youqwiz",
+   "classe 6e",
+   "quiz niveau 6e",
+   "as-tu le niveau 6e",
+   "quiz collège",
+   "programme de 6e",
+   "révision 6e",
+   "quiz toutes matières",
+   "devinette",
+   "facile à impossible",
+   "culture générale",
+   "quiz en français",
+   "jeu"
+  ],
+  "thumbnail": {
+   "line1": "As-tu le niveau",
+   "line2": "6e",
+   "emoji": "🎒",
+   "sticker": "99 % ÉCHOUENT",
+   "layouts": [
+    0,
+    1
+   ]
+  },
+  "shortItems": 5,
+  "shortTitle": "Personne n'a la dernière 🤯 As-tu le NIVEAU 6e ? #Shorts",
+  "shortDescription": "Tu veux la réponse ? Elle est dans la vidéo complète (35 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+  "shortHook": {
+   "sticker": "99 % ÉCHOUENT",
+   "line": "à la 8e question 😱"
+  },
+  "short2": {
+   "title": "Le boss final de niveau 6e 👑 #Shorts",
+   "description": "Vidéo complète avec les 35 questions 👉 {url}\n🎮 Défie tes amis sur https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "NIVEAU IMPOSSIBLE",
+   "line": "personne ne finit ce Short 😱"
+  },
+  "short3": {
+   "title": "Personne ne finit celui-là 😱 As-tu le NIVEAU 6e ? #Shorts",
+   "description": "Tu veux la réponse ? Elle est dans la vidéo complète (35 questions) 🎬 {url}\n🎮 Ton quiz perso gratuit : https://youqwiz.com\n#shorts #quiz #youqwiz",
+   "sticker": "TU PASSES LA 5e ?",
+   "line": "niveau moyen-difficile 😏"
+  },
+  "social": {
+   "caption": "Seuls les vrais experts passent la 8e 😏 As-tu le NIVEAU 6e ?",
+   "hashtags": [
+    "quiz",
+    "quizfrancais",
+    "culturegenerale",
+    "jeu",
+    "challenge",
+    "devinette",
+    "youqwiz",
+    "pourtoi",
+    "classe6e",
+    "quizniveau6e"
+   ]
+  }
+ }
+}
